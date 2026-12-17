@@ -7,7 +7,7 @@
 | ![长风](Review/20_ev221b02_mugai_a2/cover.webp) | ![回环](Review/44_shion_15_bow/cover.webp) | ![笑意](Review/52_shion_26_sit/cover.webp) |
 | [透明预览](https://github.com/Daoge622/sion-puppet-animation/releases/download/films-v1/20_ev221b02_mugai_a2_watch.webm) | [透明预览](https://github.com/Daoge622/sion-puppet-animation/releases/download/films-v1/44_shion_15_bow_watch.webm) | [透明预览](https://github.com/Daoge622/sion-puppet-animation/releases/download/films-v1/52_shion_26_sit_watch.webm) |
 
-**[52 镜逐项索引](catalog/README.md)**　·　[制作流程](制作流程.md)　·　[操作手册](使用说明.md)　·　[验收与局限](验收记录.md)
+**[52 镜逐项索引](catalog/README.md)**　·　[下载与校验](下载与校验.md)　·　[制作流程](制作流程.md)　·　[操作手册](使用说明.md)　·　[验收与局限](验收记录.md)
 
 ### 从哪里开始
 
@@ -16,6 +16,18 @@
 - **换一组画**　[查看 52 套分层](Layers) · [下载原始分层包合集](https://github.com/Daoge622/sion-puppet-animation/releases/download/workshop-v1/Layer_Packages_52.zip) · [换图模板](https://github.com/Daoge622/sion-puppet-animation/releases/download/workshop-v1/Sion_Next.zip) · [完整诗音工作流](https://github.com/Daoge622/sion-puppet-animation/releases/download/workshop-v1/sion-puppet.zip)。
 - **剪辑合成**　[HD 母版](https://github.com/Daoge622/sion-puppet-animation/releases/tag/masters-hd-v1) 和 [4K 母版](https://github.com/Daoge622/sion-puppet-animation/releases/tag/masters-4k-v1) 分卷发布。每镜的 `.mov.json` 在其全部分卷通过校验后出现。按直通 Alpha 解释还原后的 QuickTime Animation MOV。大尺寸从原有笔触重采样，51 是竖幅特例。
 - **追踪迭代**　[原型](prototypes) · [拆层与补画工具](preproduction) · [制作和检查脚本](Work) · [镜头数据](Review) · [历史包和参考片](https://github.com/Daoge622/sion-puppet-animation/releases/tag/workshop-v1)。原始 `SHA256.txt` 记录了三个交付 ZIP 的文件指纹。
+
+### 按编号下载
+
+从仓库根目录运行以下命令。例如取回第 03 镜的 HD 透明母版，或直接下载 52 镜的离线选集。
+
+```powershell
+python -m pip install zstandard
+python tools/fetch.py hd 03
+python tools/fetch.py preview52
+```
+
+输出在 `downloads` 目录，程序会验证分卷和原件 SHA-256。解压离线选集后，打开里面的 `index.html`。更多命令见[下载与校验](下载与校验.md)。
 
 ### 打开编辑器
 
