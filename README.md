@@ -39,6 +39,8 @@ python -m pip install -r requirements.txt
 python editor.py 20
 ```
 
+在仓库根目录运行 `python tools/check_frames.py` 可复核 52 组的 520 个抽样帧，详见[还原验证](制作流程.md)。
+
 编辑器会把试调保存到单独的 Takes 目录。重新渲染前先看[详细命令和覆盖选项](使用说明.md)。现成工程的编辑和导出可在本地完成，无需申请拆层服务密钥。
 
 ### 素材与使用范围
