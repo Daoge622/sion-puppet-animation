@@ -1,0 +1,237 @@
+[
+ {
+  "name": "Sion_Preview_32.zip",
+  "sha256": "1fd0b659fae26d990dd0c8f7652f4b7a1aab119257ed8957f2019a82fad865d9",
+  "size": 2537238393,
+  "tag": "workshop-v1",
+  "path": "Sion_Preview_32.zip",
+  "encoding": "concat",
+  "parts": [
+   {
+    "name": "Sion_Preview_32.zip.001",
+    "sha256": "ee296ba116ce6e056b443fbdc36fa697ad89f03687829588038e40737c5c1bb6",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_32.zip.002",
+    "sha256": "fd24cda53d94bb57493f6d68cdebd34d7c392f76c557db6a449a51a89a3e5819",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_32.zip.003",
+    "sha256": "5c0fb3c8e46b99ae487d7d03679fcbd02b24879c4bb81b0ce6bd9f681608f1cd",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_32.zip.004",
+    "sha256": "d15b42782437ee3e2b9871bc3e9a7a4ce63ed24c1663238ba03f45b361a3b556",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_32.zip.005",
+    "sha256": "ad4947d0ecddefc9fb28394585039c199d1a0e02f6ef1b6c2a47ec14744bbf97",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_32.zip.006",
+    "sha256": "d6e6faff1114f8838042c0ca31eb4fc481fe473de10909d5cf42567ba6edfcdc",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_32.zip.007",
+    "sha256": "d560d29a5d3b4bf6ac74f7cf052b84a460a14758c2589af8c2fb62318d422fc4",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_32.zip.008",
+    "sha256": "6a2e1b3b6f47891a882d6ee5eaf9c5cf2c8e7800707d03a7ec7d6613a83ea2f5",
+    "size": 188428153
+   }
+  ]
+ },
+ {
+  "name": "Sion_Preview_52.zip",
+  "sha256": "ecf2e53c6110ae41b7584bbdcd901df7afe3f3d0d88c46eff6553849a6b03f5a",
+  "size": 3595823687,
+  "tag": "workshop-v1",
+  "path": "Sion_Preview_52.zip",
+  "encoding": "concat",
+  "parts": [
+   {
+    "name": "Sion_Preview_52.zip.001",
+    "sha256": "4b32b1c55332d95b3e2ab078c4e582092c65b9c784eb5ed1adea23b7b95abcb7",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.002",
+    "sha256": "c418cb08263dc3c5a5e05c27c61da2218b0ec3ebb7700bdb3c74eef826cba492",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.003",
+    "sha256": "96fca92a5f6063904a75424638ffc894eca7f26cbc25f6c62fcf623d94e19ed9",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.004",
+    "sha256": "487fc32cebe52852c789b350484d4f1a81d48ec0f77c34023effa4ffc93ec409",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.005",
+    "sha256": "e4481b08c23cb5d95c6fda0a6bffb0736027746e0bba8f29d2c9799ef3db5a86",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.006",
+    "sha256": "962f7b8ba3700bdb0f249729295c24b268f64e8c15bb05b9199c61058bcae2d9",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.007",
+    "sha256": "c255c1fb6418fe646843865f384f0610ad92c062cebb3bc2f8db329a53655916",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.008",
+    "sha256": "716e084dbbed0a6b68718e86a550c4b82daa7786b621e2c24a8aeeb010c4cf21",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.009",
+    "sha256": "b8d59edc13721ecbc6857d521c19248a1fba2340579a02a47cdaeb39f5ab30f2",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.010",
+    "sha256": "d64213829961f826dfa83d31f5ddc5bdcd880a4727c3fa8966614c0d3c51d4de",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Preview_52.zip.011",
+    "sha256": "9f0d8466f0df1f6222bc08d83cc86fc58168fbc3a665d700c9d29b6cd946498f",
+    "size": 240380487
+   }
+  ]
+ },
+ {
+  "name": "Sion_Production_History.zip",
+  "sha256": "8b29bbfbaa723c06759e8a00cc683c7211de07ef38d56a8548a97d624e089a5c",
+  "size": 7346358233,
+  "tag": "workshop-v1",
+  "path": "history/Sion_Production_History.zip",
+  "encoding": "concat",
+  "parts": [
+   {
+    "name": "Sion_Production_History.zip.001",
+    "sha256": "9282d18234dc97b15f5dc4a874b0891fec979f5dc8ba3fbd8dc94e1a347b3fd5",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.002",
+    "sha256": "0484ee611b4fa989a1e66743d10b53f60258a10dfd2b663e23f58c6d3fd0245c",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.003",
+    "sha256": "7baf6f1d94e91bc293a967d5975558e2d1100f3b4876ffa193555dbe79be0d94",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.004",
+    "sha256": "33185f7a3606d7f308a362410d1fcc3c631fa82582544bcd1f9d40b2a0ce0e50",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.005",
+    "sha256": "deff6575946667bbc891e776aa36a636da4811c0d0c45f70c1ebd79a1b0d8e61",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.006",
+    "sha256": "6d9eeedcab7d6afdb095c80cf0bc95b409f4e2be694e32423a72b5909f3e58f6",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.007",
+    "sha256": "460690d60bfedf97f9791421316c271d210b61b86d516e85fc2bc55c87b81f1f",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.008",
+    "sha256": "939d804c0dc1481364f89741fcb9df4ad9d2fe7127336df70d9fbdce5d355a8b",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.009",
+    "sha256": "74a53264487e8b326759dde8a39752aad6b204d42139ec65d3a92ee4fe5a9d15",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.010",
+    "sha256": "40965a3aaf74b3af366268de81b55485c909f14a986ca6a4d94dd7285462c24f",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.011",
+    "sha256": "92ab211f4b9a2169724cabb31be3c11bd86f4e942b2b972bdf20a7e05d5b3043",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.012",
+    "sha256": "08517effe31d447446d33098e7c40e6884c8899943e0f2a17805096a2ae5f5f5",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.013",
+    "sha256": "14a42765bf14736b9b0eff4c83d716ae53d79d98f607e37ad51f1ac0f1acf20f",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.014",
+    "sha256": "354cbfd5e4200635bf14ec691ec2b371cdf84b5ca39016cf8fc0c09e84e1ffbd",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.015",
+    "sha256": "d21413c34b64dc84c9b6f7e74782c7dd17de5faac9f64e4893dc67d74b96a5b1",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.016",
+    "sha256": "94d89549b1f6f6a2ed080b61469f7527e5dd07999cf33ba6a19b4b43676b0871",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.017",
+    "sha256": "b4108e98ee937b23ca2b9830d4474ccbdeae380f39052220624d9ab4835b382f",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.018",
+    "sha256": "eec30c853d35289f5aba5bbe05033d61bdd9a570b663d7b25f3d3e7098971db2",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.019",
+    "sha256": "dd98969b896e8a85533660404bd419144bc7beafdd43dea7d99aa4f067087456",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.020",
+    "sha256": "6046e57d5945e99813ab39441cac28a3fd878dd21a9e0800d6c4ac1e9052e27e",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.021",
+    "sha256": "3ff66af6c82c68e40a75499007b98af927ba3d454152d852334fea59c83abb06",
+    "size": 335544320
+   },
+   {
+    "name": "Sion_Production_History.zip.022",
+    "sha256": "1102b5d8faca03977db45c48270f2f9988da0d3d605a643fc467b07b33699f98",
+    "size": 299927513
+   }
+  ]
+ }
+]
