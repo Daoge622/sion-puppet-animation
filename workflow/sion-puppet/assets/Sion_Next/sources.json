@@ -1,0 +1,981 @@
+{
+ "C003_0003_0015": {
+  "fingerprint": "7641156ba6a7f9a7d7e66e33860766dc06329b0565831e4b68a1b52da9428f5d",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 17,
+  "missing": [],
+  "hashes": {
+   "layers.json": "7f6fc75e3c99b2b852e955697032865a03c106c45d5686662b58b910500741df",
+   "original/original.png": "d85ebf781f3b8c76615ceac36d4ca011602024097a5aaf42792ead175b9b1c9b",
+   "layers/body/base_detail_patch.png": "75dc2c1344785e2bc88d246dfa5d115dde8d84b06d8daa8cf4f557fc06d8df1c",
+   "layers/hair/hair_back_main.png": "2bf4a9ecd8b85a07cbe98d197c6bd449378145ff1e80f955f0106d8f46d82ede",
+   "layers/hair/hair_back_strands.png": "c3af222e7c62850bb697ac00debec3b45bd295f86b7bfbc2f04197a565b07caf",
+   "layers/body/body_and_inner_dress.png": "e7e664c6f81c9036e72c41ba15dac0f36b9c2eb8233fc3009688bf3183f5536e",
+   "layers/clothing/cloth_skirt_flow.png": "74f29ca67a0fa65913a926b5abfbc6e79c4867b447fceacf505bf3ab3e6822a3",
+   "layers/clothing/cloth_cardigan_sleeves.png": "3f42c115b04957f806743dd75007ff41cc4056e8bd97a0a1294809e31fc467f6",
+   "layers/clothing/cloth_ribbons_bow.png": "b295c0f22fc53ef8ae7c686bbd240d8e512db75bcf3860a1deb560854e47cb98",
+   "layers/face/head_base.png": "fb38202938a5a414b03b413af379724225044cb74e36874e9275c3ccf040f580",
+   "layers/eyes/char_eye_R_white.png": "b29838aa591eade5f8d9551a764b709fce14f6028a880254f0e9c4219b38872d",
+   "layers/eyes/char_eye_L_white.png": "3ef5b4d279e93fd5470892a1726428f54188403b0c1cdb97cfe1afe0c8df609d",
+   "layers/eyes/char_eye_R_iris.png": "8878499966899f8b3f38ba26ed723c550722de4006306c366bc47574e242a42a",
+   "layers/eyes/char_eye_L_iris.png": "e45bad56e0186c12c5e106db4ff534d87a12323fac6d794836c927b27177ee9b",
+   "layers/eyes/char_eye_R_lids.png": "be436a0b7f193b5b91c9dd4eac039ef1dd3f5d6bab1507df962895053e6d760f",
+   "layers/eyes/char_eye_L_lids.png": "5cd22ae01e41cff11a9ea0dfc53f09045a469d0d9d64338566979f9aa4ba88b7",
+   "layers/hair/hair_side_R.png": "2755ce8ef088c844a34a3335e746c79ff085bd9e214c0bc064acabab4a1d4b12",
+   "layers/hair/hair_side_L.png": "ebb344672f9e4705d5454605224083ee284ce671f267253a838f6ac0fc1d7211",
+   "layers/hair/hair_front_bangs.png": "c3754b90a0f7d2cf00a191e3c4299e6c388e3e03d1c164dc539b38aa70170daa",
+   "expressions/blink/eyes_half.png": "880bbb9535aac15ac50b3e88d17f9c4ee08167d87cd72b3b9873d69efa42990f",
+   "expressions/blink/eyes_closed.png": "2cd6997131634804d4e3bcf2814c7e219d4b6391bfcadd1b38046f542d3b4b6f"
+  },
+  "key": "01",
+  "zip_matches": true,
+  "pixels_checked": 18,
+  "expression_files": 2
+ },
+ "C013_0007_0015": {
+  "fingerprint": "1e51d2fefb68381611005fb5a179ccb21edc2f395b7e699eb738f20fefa0dc2f",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 11,
+  "missing": [],
+  "hashes": {
+   "layers.json": "da60059bd5c6b4a9da9f8ca1fe80cb59142fc3b57a245f7ae3b91232d9357765",
+   "original/original.png": "c5197b7b95f7acbbde7cc1dcaa06de034d592b13dcdfc44c2f9f8f39381ddafe",
+   "layers/hair/hair_back_L_flow.png": "ed5686d8590498c51f484adbe405da57cb0eb7feb58bd05b456ca8b8a876c6cf",
+   "layers/hair/hair_back_main.png": "0bc6e499a84a09eb3d0c6dbca5987f988400a74373513d81fe08bfebb01bf187",
+   "layers/hair/hair_back_R_flow.png": "2671f4cc54b69151aa810aa744f8ae2b7a1570bbdb37df4c03b260121f575589",
+   "layers/body/body_and_clothes.png": "f12e7bbd155b6901c4f120610629eb5a0a8a4ff58b9a21553e3a904cb561d039",
+   "layers/clothing/cloth_ribbon_bow.png": "6c1571dc67258956df41565c48c16ca7225684c4e3f3e062a90c0f508d24e2e2",
+   "layers/face/head_face.png": "8f6b4db866fdc77fa412460efd5bca86cf816d377c4e4985d4252a9b06b4f28b",
+   "layers/hair/hair_side_R_outer.png": "59c49abdf072a5e8c7f2aa79a1c1ee14c03ee236bdcd71b04d96a987e03e6839",
+   "layers/hair/hair_side_R_inner.png": "1f236d982f8af06621a3942cd8f7aa0fdf8f82c805b3578c9ad873ebef77ecf6",
+   "layers/hair/hair_side_L_inner.png": "349fcb1eb740c27b6226aab1ed668e4304004a45f3b713a56fd66d7847b0c6ec",
+   "layers/hair/hair_side_L_outer.png": "0cc8e8e2f088dfb373e38a32b6d518594a85c6415ada23825b044f82cf476cb2",
+   "layers/hair/hair_front_bangs.png": "c449fb3b879e0d9f7b267d86eb2993678f06bfd2daf514c4619c2e3e72b94e8f",
+   "expressions/blink/eyes_half.png": "8a5faacdc6e452c658e20607558fe8c1588bf4ba971d23eea466a5b24c2e9e34",
+   "expressions/blink/eyes_closed.png": "c21fad8ac4241e589bf780a7c8adb1e93821a36a6d7e4373576e630e07ac4385",
+   "expressions/other/mouth_smile.png": "6c6c4f4bb5e16ae29a6b4d4895f02f27b649c7bda43304ffbb2c672a67bf98e5"
+  },
+  "key": "02",
+  "zip_matches": true,
+  "pixels_checked": 12,
+  "expression_files": 3
+ },
+ "ev007a05": {
+  "fingerprint": "8b097a0362c574dafe2d3f1fa6a0c24f7f051f46a82b2ae647a9d4885eaa4421",
+  "canvas": [
+   1024,
+   1696
+  ],
+  "layers": 16,
+  "missing": [],
+  "hashes": {
+   "layers.json": "eed83f709d00fd22c0c87b7eb899dcde32c558258b5899bc96eada70624129fc",
+   "original/original.png": "5ec54a588bad44477d91ca340575a534a63cda207709a25ef1bffb60af43a9ae",
+   "layers/body/base_detail_patch.png": "189e7cc68e14c96bb8147a78d0c1fbe77315b96a181fda0f199bb9f9c5f87208",
+   "layers/hair/hair_back_main.png": "e2e3edc6bd505f27807830a210551d1f849577177b9ca3665a1a62eb721743fb",
+   "layers/body/body_and_inner_dress.png": "daa8a4ecc7df706f3ab9bfcda989dc765184571090579b9494f4de39cdd008f1",
+   "layers/clothing/cloth_skirt_flow.png": "ca4d0114edfeb70e9bf8e79bb079ad82ac15f37291425feb6e7b62123efe2577",
+   "layers/clothing/cloth_cardigan_sleeves.png": "e0f71917e189ae9f29d9288986a649669c39cc5d4cf4222d4543f669b977906f",
+   "layers/clothing/cloth_ribbons_bow.png": "d5da1713ac4bdcd0ce075c5f9abc80648c1c23ccf3addb97a02203a3f86cdf99",
+   "layers/face/head_base.png": "49bfd0bf92d5d3d7f580d8f3f92ad5708bf577bbb72b6e88578693473f942877",
+   "layers/eyes/char_eye_R_white.png": "36d52a2848a15edbcf6b4810bb122fdc3449ff21567c8ba9b75d9ae5a62dc59a",
+   "layers/eyes/char_eye_L_white.png": "600f20b3dffc58b256bc6808630b9b0a086af53c3ed35a7f47ab98f1a2b5d9fc",
+   "layers/eyes/char_eye_R_iris.png": "318864890495a53db812b2b0be8d4a09ffb43c1c67eff36e7bcb1881d4f8ce26",
+   "layers/eyes/char_eye_L_iris.png": "699914606c57213b24fd1419e4cbbf7fced85dbfbe1a27f17a024dd1e67c5327",
+   "layers/eyes/char_eye_R_lids.png": "c1a18c67f9eb9761b755fbae4ccd749ce4926d548b95ddc23f0ab9577f9a3750",
+   "layers/eyes/char_eye_L_lids.png": "e0c2a30a06bff920dd1074700cb894908a64ef118af567bdb0147fc67a2357eb",
+   "layers/hair/hair_side_R.png": "e994f901a15ae62840f7befa360e701b8194fe6add95bd072f3387d45002249e",
+   "layers/hair/hair_side_L.png": "3fae7a4db43ac9c36482ccd7d46a2942545f564de300a177ac5832a860402ed0",
+   "layers/hair/hair_front_bangs.png": "2e56710bfd857f9c13e7f617d59e3079abc9fdc9fe1d90589eb3df012b7e2152",
+   "expressions/blink/eyes_half.png": "2d34d6ff34cc2b9de11c4464b139ab6c937c8e67b1b2cb489f9d5dbcfb48110d",
+   "expressions/blink/eyes_closed.png": "18681cc5d702a7033f5c2b3ec4698e43f4ae0f3bd6a72b9c9617a7ac76d5ebcf"
+  },
+  "key": "03",
+  "zip_matches": true,
+  "pixels_checked": 17,
+  "expression_files": 2
+ },
+ "ev055a51": {
+  "fingerprint": "77cad31bdb5225444d0b0e65aa49111a1e905e3eac08e09e97c7545562917959",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 8,
+  "missing": [],
+  "hashes": {
+   "layers.json": "8e87c3b4805d300eb3c10a6ecfd65c6e9644f4707dad0aced00e3d0f5091f918",
+   "original/original.png": "d9db4c72244643f0b167d17f20f40dc16f195339d8a48d4a4b6f3b47dee57206",
+   "layers/body/base_detail_patch.png": "5688bd96d66b9e6487a91617594b7e993a23a986522094530ae844f8ffd29b2e",
+   "layers/char_girl/girl_hair_back.png": "2b642b2d7ea8a7368cbccdd47e7a1544e0422cd5f48031f0e6ec84df5b63e735",
+   "layers/char_girl/girl_body_uniform.png": "fb76dea382ca9696b5d7b968082846748b66de437a7b8e0bf80d6203f1f4ddb9",
+   "layers/char_girl/girl_head_base.png": "db57d4d759284fb6563e0a91a8eb7e57579f7a6b9cf4745e9bd5af9e8a497219",
+   "layers/char_girl/girl_hair_sides.png": "535f644741afb934fb1c50f07ef0728ec7bb2bb39e02888802c87ad980033ab1",
+   "layers/char_girl/girl_hair_front.png": "faada0bfab89c72b74365c6339303ce79082cd3157e6f0520b30b40176d9cfbc",
+   "layers/char_boy/boy_head_hair_fg.png": "ca39e8a5e9e76b61f77b939fec30b4ed99e66d2eef99ee57fdfde6ca1f9e42bd",
+   "layers/char_girl/girl_hands_arms_fg.png": "3c141173ff3c0c9a6d7c9d57993ae9f87c3e875c522b5974e9f79c72df43d9a9"
+  },
+  "key": "04",
+  "zip_matches": true,
+  "pixels_checked": 9,
+  "expression_files": 0
+ },
+ "ev062a02": {
+  "fingerprint": "8c0a3a61a5a2bd429375b7d7c977a55ff9ab15f6c814c17050561ca01cfbf950",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 17,
+  "missing": [],
+  "hashes": {
+   "layers.json": "3cc238635d457c5f53380eeaea8d987a77811109b9f0113abfb329f7db2a00b1",
+   "original/original.png": "79920cc737f81fbb942f2840fd6cf44dfb3c04b50f76a5778ab20a4f329402d7",
+   "layers/hair/hair_back_main.png": "8512da6b3da3e52a8f69407c9c09365cb41a543afdc082e8d11a84139e8f8a63",
+   "layers/hair/hair_back_strands.png": "7b1b126184845ec1932f459540bd555e2c3c7008f60177705d865e5f7e8d020c",
+   "layers/body/body_and_inner_dress.png": "f07ae004a36d47c06a58b993548f09ede3036c7bcd11f2ac570123dea1aa65e1",
+   "layers/clothing/cloth_skirt_flow.png": "a12f395266e30853f986a0ca4df69d79c5e078ddb4ccd51baf90ff6d18517156",
+   "layers/clothing/cloth_cardigan_sleeves.png": "1fe9695361bd09abf63bb00c0d5503b35e721ea9e6c8a20a2ff5a35e96682567",
+   "layers/clothing/cloth_ribbons_bow.png": "55cd88dfd5996124ae3a06c85ce5108b8ec4757a3b1de9edbe296f2f45be9cc3",
+   "layers/face/head_base.png": "ae77774d7f06ce92771dd291540f0c195ed1c84e5dca21ac3ffab81f4cfe847c",
+   "layers/eyes/eye_R_white.png": "b991ad95938fb7629255daea79b9e371045d73f77ad0faa54f8f3ced4320dcb0",
+   "layers/eyes/eye_L_white.png": "c36ae997d5690a1ef3c76a73033ce147c7437112a5020db0529849d430ed96c3",
+   "layers/eyes/eye_R_iris.png": "bd7e47419cba08ad28b6cdb1e53fc5b88f67c07768517a90db8cc63c6e3b1103",
+   "layers/eyes/eye_L_iris.png": "b6040b9a4899ee84f2b37a0a2af55ae90adb16aa12021f2c4a10cfa7ebe55a2a",
+   "layers/eyes/eye_R_lids.png": "86f846ca1eebe220fd100c1a012c5b03e3fd905a2538bb788ed06fb21599f814",
+   "layers/eyes/eye_L_lids.png": "dc9f5d6a2c8da23875c9c0376a12a3ae4a38331d2486025ba57744b0ff7df84c",
+   "layers/face/eyebrow_R.png": "374733ab08d9f8a8d56a89d2a0fb00a31bf948a79335ed66572a4b3890189e1d",
+   "layers/hair/hair_side_R.png": "ea02bf507fbf866dcd73d7b15ebf6d57a3a10da4804b2e7ef9ed9c065a81db76",
+   "layers/hair/hair_side_L.png": "581c7b192cee9ff71d72089229ef8aa10129fb5548e0783cc458c8c39ac0412a",
+   "layers/hair/hair_front_bangs.png": "50f9e2fa0bf87df4f380178687b543b8fb12c77981fabdf87ae26e9bc04373dc",
+   "expressions/blink/eyes_half.png": "63cfcb65f1797a07a65f6bcbeb5684d73b18047054643d2b03de7d19f0720d0b",
+   "expressions/blink/eyes_closed.png": "155df3467e727cbf1d1a5b0c02e21cfdde542449abda5c7104d85a989179000b"
+  },
+  "key": "05",
+  "zip_matches": true,
+  "pixels_checked": 18,
+  "expression_files": 2
+ },
+ "ev081b02": {
+  "fingerprint": "462f03503e463ed37fe2e83e7a7c3b54b814b357624c73aedbcb686fdefc4480",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 7,
+  "missing": [],
+  "hashes": {
+   "layers.json": "ee751bc7d4d397cf214d8fd6c1db0c3e36ddfc2724f056bc5e1d07a60c38a12a",
+   "original/original.png": "51a4482dcd5c3415fac8d0327ebc3e04dda6d760d4d6b482ede178f69b349b5d",
+   "layers/clothing/coat_back.png": "4a5178f523dd81557fdbb191b630ad0887ccdab73e573bb4b608115fa362ba2a",
+   "layers/body/body_torso.png": "17f2b3ca452d5f0ad8d3c3406ae803e540d336f2a84b9ec42f0321a8f12ec2b0",
+   "layers/clothing/arm_R_and_card.png": "5da0baac28c98ce94257bd8a2be997418cc5507929128d3d1bd82b955bd732a5",
+   "layers/clothing/coat_front_flaps.png": "f5ee0917ececbb5965e94942a12a2c919f2483fcc2de4d82f4dff94eebeb5f60",
+   "layers/hair/hair_back.png": "803e8f30d7dd91904bd6e7b9913eb43f151a9db9ff68b8d75bd30c7422e102f7",
+   "layers/face/head_base.png": "487522d70a7cae73773b824eb68bb478c705feb170b8b4f5957157474e24030a",
+   "layers/hair/hair_front.png": "ea3a47a30dc09ad6e80c566f983db7d99e794bf1ea351741b3fc2ab7f28ef9ee"
+  },
+  "key": "06",
+  "zip_matches": true,
+  "pixels_checked": 8,
+  "expression_files": 0
+ },
+ "ev085a02_open": {
+  "fingerprint": "7e428a58c24673aabf3ab6ca9ca93f205062d18eb61047539919e4853c45af6f",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 18,
+  "missing": [],
+  "hashes": {
+   "layers.json": "f3dc0f0f10f38c7f5cb5e73d2e453af5eb96a24e8530fc92bc15e7798f992aab",
+   "original/original.png": "5f1fa6fe9894033d7447f243835e5124fc119b5de677b0b375e329df82bc8f66",
+   "layers/body/base_detail_patch.png": "bb70515c912316c249e68c40aad0704b826905597634543c2bfd320beeabb072",
+   "layers/hair/hair_back_main.png": "8ee0caf5611d442a39aa984afc20a6f7e091594015c4ca1268380cbe1ffda2d6",
+   "layers/hair/hair_back_strands.png": "9c077243f5037cdab45ae7d7056d6134460837a67939024af4fbca14d531fa14",
+   "layers/body/body_and_inner_dress.png": "8df3301b6914ad900521f711291c730f66fb526912778af6829e5a373a1cad05",
+   "layers/clothing/cloth_skirt_flow.png": "7c9af9f88715663186d2334d67af076a6c97cd494bbaeb913994029ad07effff",
+   "layers/clothing/cloth_cardigan_sleeves.png": "2dbed154253643cb9bb03a5eeeddff7034b1b2f6df71723f80535f3c02e89b70",
+   "layers/clothing/cloth_ribbons_bow.png": "d9f2cfb93956578b0cea314d22e320770fd698f12e909848e511761d6ca3f9d8",
+   "layers/face/head_base.png": "a0264d565d5ab45dbcc857886860b6d1325bb30c304f51dc636fdec81bb55bdc",
+   "layers/eyes/char_eye_R_white.png": "4340346683228aec071f01173877bf0ad2b28fc3dbd6ba14bbb8e5657e123a21",
+   "layers/eyes/char_eye_L_white.png": "ab8e0d4c32927926827262fb807d4764bf8480cf3ab06c71e480ea940fa4ace6",
+   "layers/eyes/char_eye_R_iris.png": "64c8e2ec7b7b9bd12e5af3f00ea45f5958ad07b9a6eaa40b21ed91b3c7cfa31e",
+   "layers/eyes/char_eye_L_iris.png": "2464eae7c2516ee7fd2fb97c113781afea44f60da4003bce297b2b12153bcf89",
+   "layers/eyes/char_eye_R_lids.png": "7a7c4e2ab3c3a37b88ecbc60ee2f26a7c9d7b13ea3786a1c91ae6f22b082fb43",
+   "layers/eyes/char_eye_L_lids.png": "4c5de2c9da2f3b28f7fd561327b072ec392c7a6ea2be744200b11f284493fda0",
+   "layers/face/char_eyebrow_R.png": "c94231615a969f5b9df6b6d6eb9e3b517c0c5f2c6a9779a5f43fddec03f53c9d",
+   "layers/hair/hair_side_R.png": "3db995583b2a94aff95e7c2d376169aeb7975658f965799ffbd164562cb12427",
+   "layers/hair/hair_side_L.png": "f953989cb8db4ad053bf76a286d92d56ffc22c9875aecde63c4e93be3c1f60b2",
+   "layers/hair/hair_front_bangs.png": "b8f488757f542a7d24465f22568b81d437b5449c28f610ce4b1e49c3e579ee74",
+   "expressions/blink/eyes_half.png": "9bb200ed0c300b66b0db50e88f2ce81a8376fb4822227e8bcd4c5d5c0960a8bb",
+   "expressions/blink/eyes_closed.png": "c3f6e691a25f18416a3662c33021eb470d68872f46dd30be6bb4308e3626b06c"
+  },
+  "key": "07",
+  "zip_matches": true,
+  "pixels_checked": 19,
+  "expression_files": 2
+ },
+ "ev109b04": {
+  "fingerprint": "ffd42e1f81d6e894ed4e8c0c18241b868b8c5e50e9a416f8dd6c913041de7b5e",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 14,
+  "missing": [],
+  "hashes": {
+   "layers.json": "826b05f3442d7655f57e800a5f3a73f58521f05ae78c939ae7f4bc188b3af913",
+   "original/original.png": "219f4e8c40ea541de58565f6c704418d5cb45cccb8b26401a491de7e04f59772",
+   "layers/body/base_detail_patch.png": "0b727e764663d4b573fd8cb00eeeb81920ab03e1350ec93fa6b9c9e84fcf1854",
+   "layers/char_girl/girl_hair_back.png": "3987bb031bac374ae127e34fb67d9eb4b4aba3b37ea523dc54b856b8fdc58ef9",
+   "layers/char_girl/girl_body_dress.png": "b967a81b624430d8a0eef799fe61004c2387291dc2f2ff6455e77f15dc6dfc28",
+   "layers/char_girl/girl_skirt_flow.png": "c23f1b1b5196af3fa55ba6036b22c85273dbf0821fe030112075a04998a726cc",
+   "layers/char_girl/girl_head_base.png": "525a48abf8f625f187c08c89a6a0dfee36a0b3295f43b5b2771ef5593aca5df6",
+   "layers/eyes/girl_eye_R_white.png": "405249188236574818a4aa6dcff23960fb7ae5bdf7d5caab0fdedcab5dfff5c7",
+   "layers/eyes/girl_eye_L_white.png": "1b77627bdfcc9a6c83e3a96d4b682ba0d917c34b55bddae289101bc625d37219",
+   "layers/eyes/girl_eye_R_iris.png": "afdb9d7efdaf91fec24d801145d2907c192f837ee28f8eeaad18cb63d98e546a",
+   "layers/eyes/girl_eye_L_iris.png": "d6d6c97662d92d764470feed64d86c2f7df4a3856dc3e399be67958e4d7c8d80",
+   "layers/eyes/girl_eye_R_lids.png": "fe1d4cd3afa1955b666a7a5c0ce20e27a4b0ebd32b3c659c3cae052142be7ccc",
+   "layers/eyes/girl_eye_L_lids.png": "f28a1b66a4b3db7c1e0a7e829eb2274d12ea22eb405b480ee7b2e465b3d00ac5",
+   "layers/char_girl/girl_hair_front.png": "83bdea6906fa1813d0a0fb153e51c29b4a0d486fb97fc6a4c4ffc3ab7ff6827b",
+   "layers/char_boy/boy_fg_arm.png": "8823ef5ce0988a017eea5c8a00e1a424a1fc608b0799e2076b3685c755f4b20b",
+   "layers/char_boy/boy_fg_hand.png": "0a56a8a61cf060fc16571358daa8019be9b9f9ec556dd62670be26fe83c267a3",
+   "expressions/blink/eyes_closed.png": "93e872212563b7ea0284c4d3eb28034430d11d3e8dfb0e4015188fe60ff06343"
+  },
+  "key": "08",
+  "zip_matches": true,
+  "pixels_checked": 15,
+  "expression_files": 1
+ },
+ "ev120a05": {
+  "fingerprint": "d38fcb3298e57e76fecca85db29e02feaeafbb41eecc71cedcaf6e083ccba0be",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 18,
+  "missing": [],
+  "hashes": {
+   "layers.json": "744f2ee7ee5c8564bcec4deecb93f83804e6c2f20acaf33bb4e4648aaa093313",
+   "original/original.png": "95e8ad754b56d66c2876be3aca83cd1bbb38cf8b8acac8d76023c14c216dc66f",
+   "layers/hair/hair_back_main.png": "cd897bb5e2b6e6610e84845220a66583df2f254e17e7135b83794074030981a8",
+   "layers/hair/hair_back_strands.png": "141a8d31e30f5ddc87600b035596c02c912a9ab0e8c1ae6cb0f4600899b78759",
+   "layers/body/body_and_inner_dress.png": "6996a123e6617a6c4b83cc272c2529d67984d4cf14644bddfd9d47aa8ddf9ca9",
+   "layers/clothing/cloth_skirt_flow.png": "b970580241e7b83cc183fe62888bdb66a1b5868b90263577f258d645c6296bad",
+   "layers/clothing/cloth_cardigan_sleeves.png": "23e9511df4fba39bbf4ed26191a09538286fbfbd68ee882d13ec9ff0f9e0338e",
+   "layers/clothing/cloth_ribbons_bow.png": "a8dfc2511f09aec1ee776e1f3eee25a2c3bbdb32c133fd49b3f57efded2d4de6",
+   "layers/face/head_base.png": "d7b29eb75e28dbb815efba3f9d0ff849988840941c59718fa7f3e542083d663e",
+   "layers/eyes/eye_R_white.png": "526141f0145ec564fe55742db80d329db67e92ccc794653973b56c0e5c4c90e7",
+   "layers/eyes/eye_L_white.png": "3b0438aea707dccd0742cd0f3c64e98652dde765c0ee87247edb765227d1471d",
+   "layers/eyes/eye_R_iris.png": "9fef791c824b75e3e2d414dddcdb0e8fcd3b1f5d8b807d34c67237a44a98ce90",
+   "layers/eyes/eye_L_iris.png": "091e8e1ebba69803c47a52d27ba526bbe74fae282eb02236e3874bbebb627870",
+   "layers/eyes/eye_R_lids.png": "21bc9688a7be0197e2a0457f6ddef8fb1e8dd47ae94f57ec04d1e1ee32b5862c",
+   "layers/eyes/eye_L_lids.png": "711338dca9e6187679440af7d6b8863db98155caf7f1d8ac455f01a18235da1d",
+   "layers/face/eyebrow_R.png": "46d4dfcf76fe00c8c6d5a2e6c28b75daca8a46df291b5be0860db314e25e948b",
+   "layers/face/eyebrow_L.png": "4caba75bc6b037c5fba1f5e6e63b8271bbe0a1112d5362395c945b1b2ee46f1f",
+   "layers/hair/hair_side_R.png": "dee7969099d41009fe23cf80071e7199c1fe85f37ebded10676a042553471abe",
+   "layers/hair/hair_side_L.png": "eaa55a545f227242c3225523f0c62c76a0fca4b3b3ade1593064e10e353cbf09",
+   "layers/hair/hair_front_bangs.png": "ea54a32df5445b68c610e3f2c7c2df624c272a09149c8c8334966dc3d74f7a93",
+   "expressions/blink/eyes_half.png": "4e31b0b713ecef555c010726dcf63c5daba1551a677dde6668841906dfd86c78",
+   "expressions/blink/eyes_closed.png": "5db42597da2188ae0f1525bce09b06507c6360e0de9eee2e1d2c745aedf4d9fc"
+  },
+  "key": "09",
+  "zip_matches": true,
+  "pixels_checked": 19,
+  "expression_files": 2
+ },
+ "ev122a51": {
+  "fingerprint": "7aa72269c57de8aa190b51274e7fb2890b494198c2892e4b31414d9220e6520a",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 17,
+  "missing": [
+   "expressions/blink/eyes_closed.png"
+  ],
+  "hashes": {
+   "layers.json": "f2c28e94949c937de57335202e8d33ef38852df4b1ee0bf3ebb79ae047c153e6",
+   "original/original.png": "cdb304a068d3ba0bdd5d0259c7276ba75c762f3d6be31c9a3aa1b0b81c87be0b",
+   "layers/hair/hair_back_main.png": "70563ccd566510f3fdb87755c432629baf2d7e4c656e9ff385fd65763ac0f233",
+   "layers/hair/hair_back_strands.png": "44de9c4fa2ab30365c05b21a03ab340cc4ceb5c97888c20324ea34859b7d09db",
+   "layers/body/body_and_inner_dress.png": "92403626ff324b8f13248530adc7a21b3f949d4f2bd4d9878bbc5696d43912e8",
+   "layers/clothing/cloth_skirt_flow.png": "ccd101c4b1737fc98d1cf6bd2acb9c42c2aaeec436ae9508955c7ab8c7df491c",
+   "layers/clothing/cloth_cardigan_sleeves.png": "047fb39b21a4c24b6453db213026c17b67241df455c656aba4d6ea908c6d26bc",
+   "layers/clothing/cloth_ribbons_bow.png": "4c457a7b6b713c7ac5ade3cd7395d77723c5d726d01271a49b9af429e6462ac7",
+   "layers/face/head_base.png": "9ef74d0f1aaefaf00216e4f4a18eb8c44d9af003cd0d2730b61902a8cabc2433",
+   "layers/eyes/eye_R_white.png": "1130a1b2d61e8c5a75656ef0ed0cd9c265549e484db3f80f83d0a333a2bf08de",
+   "layers/eyes/eye_L_white.png": "f0e938647c6ab963dfcb65173d1c1600842c8a5f5f9b7b8c652acfaac80c801b",
+   "layers/eyes/eye_R_iris.png": "9d43e5bf3a42f97337ac47392792458829b4500f8b06982738547487bed2e1ee",
+   "layers/eyes/eye_L_iris.png": "8caa0897f15b6bfe54a49064e9d838b7c67e4257b0de7e7d6828d18c13766198",
+   "layers/eyes/eye_R_lids.png": "1acd7dd289533f726a7e73548f3a598a2abb0f93082f7fafd4bb8b8c4a8f94cf",
+   "layers/eyes/eye_L_lids.png": "281815fff1baf35e666c2f5f58b566f5122528285aa36f3cb6d7381126622ec9",
+   "layers/face/eyebrow_R.png": "871deb14836fd80c82bb04617a3b7e0aa0e583651cbe7ca4456013e1b43f0083",
+   "layers/face/eyebrow_L.png": "c0f29b58f37801f77dafce33e60e2860191ebbf54f293b04905bfefefc2f9dd7",
+   "layers/hair/hair_side_R.png": "8f86f1ed89ba2f1881539e24af32e323c45d4025ecfcfbd42f85b69b3e812ffc",
+   "layers/hair/hair_side_L.png": "24d3a1e7782a999df4089006d4d9071c6e5c4a96159e7fec8201b91168e0f291",
+   "expressions/blink/eyes_half.png": "11f3039402946eb5cb08af1edbcf799f4acf61bb5620f020c87af41b8bf1de40"
+  },
+  "key": "10",
+  "zip_matches": true,
+  "pixels_checked": 18,
+  "expression_files": 1
+ },
+ "ev125a01": {
+  "fingerprint": "3fdca658c9bb743bf3d2a4f74adfb6ec296897d549c42050a296c76f9839658b",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 7,
+  "missing": [],
+  "hashes": {
+   "layers.json": "ef4be5c52453362eeead1c0f71d20d431845921a9e045c7150c5c6ebfa0d0100",
+   "original/original.png": "f122499314e501f371b9710b8445a60fbe4b08f1c194a6f0e6088b341cd779ac",
+   "layers/char_boy/boy_body_full.png": "d83f85a4c0932351455c20f5e127ee3500f053bf236bc2c167f9ff5869d3affc",
+   "layers/char_boy/boy_head_hair.png": "7c453b216cf08bf7cc9ad1a699768b0635b363ec4543560ce97f90eb9f7624ac",
+   "layers/char_girl/girl_hair_back.png": "03f32ce0bbfbcaccbedf487e1be11b92fabad789da0c73a4bbb5296daf071b79",
+   "layers/char_girl/girl_legs.png": "0c34f5779c4f929d05572bc3a86b75228690887c06211e6a099556e9cfd78622",
+   "layers/char_girl/girl_dress.png": "f4cd580daeac7d29f190bc6c65c2d5c31aa5338373f85213f0f23ba938def24a",
+   "layers/char_girl/girl_head_face.png": "2db7373b6cdbdc45ae3e2305df66da0cd627599228e232d97424ddc66bf2c8ed",
+   "layers/char_girl/girl_hair_front.png": "c8f14db7c20c9d526f93d4132b1a848ab0571bffe068e05bf1004539d81f5850"
+  },
+  "key": "11",
+  "zip_matches": true,
+  "pixels_checked": 8,
+  "expression_files": 0
+ },
+ "ev128a03": {
+  "fingerprint": "cd899e4a88f5874aa50aeb4745691efe6ee1b05216ee39dd44075cb6a4a88d76",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 17,
+  "missing": [],
+  "hashes": {
+   "layers.json": "49e66e982898226fc591f461ce1aba6801d2b426bfd23dd0c95c5cc1f9e0ad5a",
+   "original/original.png": "8f2aab77aed75e86413b51e7b53ed41440ee586357172eb7b90d281cb19563c5",
+   "layers/hair/hair_back_main.png": "3a86c6731ed75f05be73c9efc29a827204f3e8e819e616ca64e6485a260b5458",
+   "layers/hair/hair_back_strands.png": "78e8b044472966aad54d999b69ff01ecdfaaad99678222b78dbd4dd4ddc2ab9a",
+   "layers/body/body_and_inner_dress.png": "e94e96901909500b867b9306fee7f75b046c876e43aecaf8881859efeba8d6aa",
+   "layers/clothing/cloth_skirt_flow.png": "6c3a7c2bd7644ffcc1fcbb1ae3ba6ae806b76a17861348269c2a888c45e59d2c",
+   "layers/clothing/cloth_cardigan_sleeves.png": "8c3416bb52aa718c89f304563a9c4a94a69c9b8db2af46fd1a9595180ad888bf",
+   "layers/clothing/cloth_ribbons_bow.png": "23070fd7a52d95a26dc84ae92498293a9b3145c0d2b9a1887680384108b9a683",
+   "layers/face/head_base.png": "fd0c37a4bac3889d2892ea0a40e5d687803eabdf77c7213d5c9fe114b98c0ccd",
+   "layers/eyes/eye_R_white.png": "08835c0dff40aef8da107f535835aea4e3fc0b3c0742c232659180981591798e",
+   "layers/eyes/eye_L_white.png": "902b8b4b7dd4b1a59847fa574daefab39fb6e36727ae80f17c2165c08ce24880",
+   "layers/eyes/eye_R_iris.png": "cf89972c5794dfeffbaa9e8c46aa6d8053daee324b5591860691e6ce863bfbf6",
+   "layers/eyes/eye_L_iris.png": "13f0d936f907e191c07aa2c3f73255b2cf9f2da828f73ce280639352272927c5",
+   "layers/eyes/eye_R_lids.png": "f47389deae3f8ac5018dadff0a265e28b13a244eb8b419a5932d6721189cd5d1",
+   "layers/eyes/eye_L_lids.png": "6be350408a9ff7cefaab7e6f89b2165dbbbd8f87921c978668e59a926a33342c",
+   "layers/face/eyebrow_R.png": "56ca7be36ee871722c716195bca60deafba90829c5ba062cf839950462ef55d0",
+   "layers/hair/hair_side_R.png": "57dd9f809f258ef9051a546b488515590bc70dd7dc7a2487bd536b8dd7a3fe5a",
+   "layers/hair/hair_side_L.png": "f612b005fd9a9adef42c713332ab363d13df93c5aee1acbd288788660f3b27c5",
+   "layers/hair/hair_front_bangs.png": "c62b4f03f08f32127098ce619478e8b64f9e63dffd7918e97ef36e8656811952",
+   "expressions/blink/eyes_half.png": "0edbf57aa42aced397cfdb323844130e0176e635e11998c85648d2f99ab16e88",
+   "expressions/blink/eyes_closed.png": "cf2586feb808297743354116acb44ee9559b2bd8fb8adcd11c3d674bf218cc23"
+  },
+  "key": "12",
+  "zip_matches": true,
+  "pixels_checked": 18,
+  "expression_files": 2
+ },
+ "ev131c01": {
+  "fingerprint": "de177f973b183e56f3b2406578af01ecb7661fa6fbb7957c0151f9e137114a1f",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 17,
+  "missing": [],
+  "hashes": {
+   "layers.json": "8db45a77580e213d4f62550cf82112ee0ba0cf36612d49f3f29c612b249dcba4",
+   "original/original.png": "f20949a93ab65fda54b8afda6dea4e5e55132d6ffb3aea7defb86bb5b5a7b99c",
+   "layers/char_boy/boy_body_torso.png": "8f02cd40262ac5600b2f4d2a3e007944cd8b0d26265cfe79978156108f683a37",
+   "layers/char_boy/boy_head_face.png": "04dda089e9a23c02d4d057ef1f1f7219776410f00d619aee84f8dd3a0cecbc1f",
+   "layers/char_boy/boy_hair.png": "033f648a733e3a786088ee5bce96d79fc7c6ffca338f9e102130d1b3c91403d8",
+   "layers/char_girl/girl_hair_back.png": "042987476a68e53721372bab2f4a9e56d851b21baed56d5ec806cdc892d47a0c",
+   "layers/char_girl/girl_body_dress.png": "542c9070de349b8d628ad9946e435dc518ed8b71a8e2b8c70dbaf3ea2079a9e9",
+   "layers/char_girl/girl_skirt_flow.png": "71bbff794b030cfb540c11c7932499bed82ee4811bbb3f0835c83a5167fb933e",
+   "layers/char_girl/girl_head_base.png": "17da893eb400d3242c2a511b2cfff1589de04862a15cb8eb0eccb0914d5157cf",
+   "layers/eyes/girl_eye_R_white.png": "c7aa3c0724d3b3b9fa86d19eb27b3abbb46397633d85f72f717c6d1ca223a4fa",
+   "layers/eyes/girl_eye_L_white.png": "d94dd787c769e926791d9c254d32790fbcfd0d29a9757b96a9930e9f339f2d2e",
+   "layers/eyes/girl_eye_R_iris.png": "256f4cd566822fb8b6e011c5dfb2941121ba06cde07b031eb5829000d9e813db",
+   "layers/eyes/girl_eye_L_iris.png": "e0d173160e22dbc9b2396ca446dd6d73a91564a7e1072d492a87e6ac6c3f6f47",
+   "layers/eyes/girl_eye_R_lids.png": "9702fb0ee602939c389a65aa3759c164e59c74bc3c6f28cf913fb6dc58624683",
+   "layers/eyes/girl_eye_L_lids.png": "e90e5a05c230247b56627f9348816d4e479ed56832baebfd4c67dc3e6b090cc0",
+   "layers/face/girl_eyebrow_R.png": "5ea9d6c8cba1434bfef569944b720e207fb769bd431aebb2a442b96507cb9dfb",
+   "layers/face/girl_eyebrow_L.png": "79867802896c530d9d637f7425803d20423319e72811b340cdb0de5bc08a5c86",
+   "layers/char_girl/girl_hair_front.png": "fb1e5c16ffff29f7e69c35f2d15411760d353e0b08222e8631b0cf4166351b72",
+   "layers/char_boy/boy_arm_front.png": "7b4cf36ca1cf1c2c0e371dd4bf17de1f4891cb815fe610b9faa24ab4e4241fe8",
+   "expressions/blink/eyes_closed.png": "0baca3ccfafb3ee3842decb93affc91e910663269a5419405df0e057d6cb25cd"
+  },
+  "key": "13",
+  "zip_matches": true,
+  "pixels_checked": 18,
+  "expression_files": 1
+ },
+ "ev132a02_open": {
+  "fingerprint": "e9dc3314636b5b2ab929f4b99bf67ef6b853f96de2b785d18214b599e6987b9f",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 18,
+  "missing": [],
+  "hashes": {
+   "layers.json": "eb10b209726f7d565aa206faeb3d327df35dff3073255c71c2ffc540199ca179",
+   "original/original.png": "96da8140795b68f63077f6bfdc365418c915a3d17e95e1df645819dc1d757298",
+   "layers/hair/hair_back_main.png": "c26c8486870b97893bec33b208718fb0185902c326053b0d30cafe3adf5e7d2a",
+   "layers/hair/hair_back_strands.png": "34755bcfec6a3af3f1ec92c236911d1516f90651ca5a272974813dde1aa8795a",
+   "layers/body/body_and_inner_dress.png": "312c48672981139fb3734b34c85bb54c76771ae356a60713224d961ad8bb2d28",
+   "layers/clothing/cloth_skirt_flow.png": "e0ea87c8c142e3c9a99c647356d069622ceb5421137e5f7bf55c75a956b7a4b9",
+   "layers/clothing/cloth_cardigan_sleeves.png": "cbe75914a799676806ab5e43a89c4d264cc95376e87b85f03f03175d7bd5214c",
+   "layers/clothing/cloth_ribbons_bow.png": "086fef2ac245bd6c07779832a884956a6ed4e383a3f78c84fc207d5417ed5aba",
+   "layers/face/head_base.png": "4108afd968bd10616638a683dce8152bcd86dd897d2edc48c5a8c4bfd44f5927",
+   "layers/eyes/eye_R_white.png": "22837916c41e49627d7e4d04c85cd9165a348a17dcb0329c6934a1964705872d",
+   "layers/eyes/eye_L_white.png": "2e94c8c261766069fea5efcc21804ed4ec143156b798bd725af1fa9286ea494a",
+   "layers/eyes/eye_R_iris.png": "c67d0cbb415149af3ff70a62e79940f665aafc51bbacd209ffb86adda54c3c62",
+   "layers/eyes/eye_L_iris.png": "fdad4a9af5417b0b465598623347092cdbcac3723c7e05febbf99cfe72e78b9e",
+   "layers/eyes/eye_R_lids.png": "8276ff04d1ebcab1d9bb88c02c133e1c21e91f4e7c908267ad722acffce49359",
+   "layers/eyes/eye_L_lids.png": "d1618b03b612a5da7091c7fca89be4f54943636b45ab3f1c37e8b63b3c3cffca",
+   "layers/face/eyebrow_R.png": "b8ab5d64c29a81b59cf79bdd946642de57168e362d9db3c8122708f1f34298c5",
+   "layers/face/eyebrow_L.png": "c1072d71063d4a42ff32b116dc444b7c3218d9ee2f68f5a4077ee258a8196d7b",
+   "layers/hair/hair_side_R.png": "38caa625d1b206a2e6c0654c3795143fd493386b7be89cfd00c3f9b2aed827e4",
+   "layers/hair/hair_side_L.png": "cc6748423c71746513240a2d91e1df5c9d921822be7aa4789b5d0863273f35f6",
+   "layers/hair/hair_front_bangs.png": "dee55710a35d01bac3a323f10c84ed783dec936995ebf9034d7f243696154f1e",
+   "expressions/blink/eyes_half.png": "4712ad7b73e2d0e364f7b82866d1939faafb9de583bca21a4faecb3c2b3c3400",
+   "expressions/blink/eyes_closed.png": "79861a1013428b583392984148b39014b9b16d780cd3ca34b13f637ce3e12554"
+  },
+  "key": "14",
+  "zip_matches": true,
+  "pixels_checked": 19,
+  "expression_files": 2
+ },
+ "ev142a02": {
+  "fingerprint": "d8990fcec3b0a6b76c96752d744112e57a60e730ae29d926baf0efd686fcc9a0",
+  "canvas": [
+   1993,
+   2990
+  ],
+  "layers": 17,
+  "missing": [],
+  "hashes": {
+   "layers.json": "27e266ad60867a22248aa08a7be4b1a25eccbbf37fd77f7be4fc089ffcc09fb4",
+   "original/original.png": "42198c09f1ee3d3be0c4f8034c2b90ef5b9e3dfcfc41088151594eb90256be55",
+   "layers/hair/hair_back_main.png": "64d52cff140b56eef61b0dff215e54c08ed936f12c14381060dab969014a0655",
+   "layers/hair/hair_back_strands.png": "22ffa38e84f657233857f14173aed88aca29a5b11eaeabc4763bb7b4f2a6bd2c",
+   "layers/body/body_and_inner_dress.png": "fc207363fbb997166c3f3f47d0423912529ed64b3127dd73060ec8bf36dc309b",
+   "layers/clothing/cloth_skirt_flow.png": "e67335698671f5af2cf3148cb55e62fe5b8b095a4deedfc3419a4824ab4d5f70",
+   "layers/clothing/cloth_cardigan_sleeves.png": "b890f6ab1098f5a41ada17051c4970f10a673a3d6c4cc7ce6cf52327abf7327e",
+   "layers/clothing/cloth_ribbons_bow.png": "7dfa76f271d6d937c32f8cc13f12a07124a767f3adf305263d5ddcc6a3aba653",
+   "layers/face/head_base.png": "c9f7f58c65a9ed3ab73730fba03b5aaf8e1f338787788eca99a61521a297982e",
+   "layers/eyes/eye_R_white.png": "49feb1a7277de8575766478175d8bcb8a17ff93a9213d230075ad434048087bd",
+   "layers/eyes/eye_L_white.png": "0e7fbf157ee9299b7586f091caf5662ea0141aa77246550d03a5ed3d174d88b4",
+   "layers/eyes/eye_R_iris.png": "e9f95417a3830498bd0439d253530fc5c16798bf96041aeed3a7caa988bf5fce",
+   "layers/eyes/eye_L_iris.png": "55a21851cd2a1014995a74acee35fd746e6fb5e77492fb57e517365a2d408019",
+   "layers/eyes/eye_R_lids.png": "88435357872c134c513ee83421878fcbbb3ac7d67e5ad83ffd7c05e3b73f4aa2",
+   "layers/eyes/eye_L_lids.png": "efa19d4f80fc039bb86844a8814aa1b301a1eb5fb0e72f4499dde9e0eb6e79b2",
+   "layers/hair/hair_side_R.png": "dbd4e1ac2bc95da98d4f6830a104da9e490655d89787071ab6a39fdecd95ee11",
+   "layers/hair/hair_side_mid_1.png": "c664733441558b83891f525c00f3feaa7af272d307d9a7cdc70843c15fc45e4c",
+   "layers/hair/hair_side_L.png": "a7140d6f5a57e75d607a19503442933f725fc8af683b9d6b638441728beaaad4",
+   "layers/hair/hair_front_bangs.png": "a6f32f25470e69eecc5b78556e4899effbc292a83e1d57e9e51342dcf3fdf09d",
+   "expressions/blink/eyes_half.png": "add105bfc3435201310fef1bd109e91912cc1a953b47be04a17ba696ab803b5c",
+   "expressions/blink/eyes_closed.png": "84605bf9e0939368377e5a2dad5ddb21467bdf3a6108f5e6865d1d5d9d864e56"
+  },
+  "key": "15",
+  "zip_matches": true,
+  "pixels_checked": 18,
+  "expression_files": 2
+ },
+ "ev144a01": {
+  "fingerprint": "9c0d9b4bb0b42b2586e170d90624af9d08fd5481ef86919a66d1a72f72507696",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 16,
+  "missing": [],
+  "hashes": {
+   "layers.json": "ece902255917a0eb30f98019aa05786f01eeafd529cc64f468b39866d149bf8d",
+   "original/original.png": "73800f8a287af2d873a7a726b1ad344a11f5b65381fd8e0e36839c8b228e5a4e",
+   "layers/hair/hair_back_main.png": "f822eff5c527dd5e1197300bb2943ba8c94126cfb3bfffc434c8f8d6a6dcde1e",
+   "layers/hair/hair_back_strands.png": "a77d271b9ae9e5dbc79559a139e6744ab4099b1d5e66e302bb2e5e01876995ed",
+   "layers/body/body_and_inner_dress.png": "acb9b102c1a035c15834dee6ca2d195b9bd9454d327c8affe87b8083a8b8035a",
+   "layers/clothing/cloth_skirt_flow.png": "b9119e11d6e3323d9d073f8334eeb1be8546a605505a8cdc122a544e2e4c9231",
+   "layers/clothing/cloth_cardigan_sleeves.png": "55d4e12b0c74658da1f519a3b4cf454d135823c6bf24e3ca75125a044b47327a",
+   "layers/clothing/cloth_ribbons_bow.png": "a44c186fc71dbc3a8a2556dbf6b6999a2111fcba08cc3f76ab8785a534f2441e",
+   "layers/face/head_base.png": "ecc7ac635fac6f03e25ee07203a115561f115ffc130f3504b7f76585ae00366e",
+   "layers/eyes/char_eye_R_white.png": "e98d29b46ce1400aa9cd9ceda27cc32010b4c5f288d9cebdc5ee2e3831b4f33c",
+   "layers/eyes/char_eye_L_white.png": "734a3655095744e87c9df0244c4ba97f6965963a20c1b6b7c90f611f0b5c89f7",
+   "layers/eyes/char_eye_R_iris.png": "f7953a122aa782b64dfa3897eb1addaa2812f081c6cb29813334d7b81e58ed34",
+   "layers/eyes/char_eye_L_iris.png": "4f645335aec92631ed441558d9102e1ee18add1dd6553e8aedda8d993240b026",
+   "layers/eyes/char_eye_R_lids.png": "ac53c769d58349887f2eb752a25f78589c4db8e3650f89f59ba79b995315f884",
+   "layers/eyes/char_eye_L_lids.png": "5b1bcc1b135f1273a981d33297e8aef63bca777b3987a2c784f4c7e37d787874",
+   "layers/hair/hair_side_R.png": "335a23774e7635ff522d3f1f4cfc38d0fbcecea834eea2ec1f5a059a8c9fe1fb",
+   "layers/hair/hair_side_L.png": "7d47814ffc7ed63e6d76ea080e0128b1e59d767c5034d6cf0e9126ba3a68fa3d",
+   "layers/hair/hair_front_bangs.png": "29498edd7df699614c6c93d192f5cbefb134e89a54c0db24cd5584448209433e",
+   "expressions/blink/eyes_half.png": "6f598d8f889b5642e1daa0b1f424e0c2cfc40c2d0aa1bc958e1f81e86ddd1f3c",
+   "expressions/blink/eyes_closed.png": "9d2450b16c3285e8915751a5d80171b123a5679eff62aa1ab92e36cac9491d22"
+  },
+  "key": "16",
+  "zip_matches": true,
+  "pixels_checked": 17,
+  "expression_files": 2
+ },
+ "ev153b03": {
+  "fingerprint": "ff50b17f7e3ea2c90b95367a824b2bd20c42237b26e18bb759c4fa817602ddc1",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 18,
+  "missing": [],
+  "hashes": {
+   "layers.json": "9ff7598201a8bc4e8d6aa3057a8e4f1a11dd663c72093d8f78d5eef28ff32f18",
+   "original/original.png": "89e443e1f9710622777162b23dfa54cba1a06599e3a70eef36f54e0f25bc9cac",
+   "layers/hair/hair_back_main.png": "2fbb429760067d6948533d3b3a9f91759b5c98ed4a93761aa5c7c899b5c96712",
+   "layers/body/body_and_inner_dress.png": "c0edda5b688c3858ff633837deac32e50061dc634494c91035b9edd048954ef7",
+   "layers/clothing/cloth_skirt_flow.png": "6c86e17411d250a297fb272f4da86c7b0c9ae2a6abcae2210462ece90753eb85",
+   "layers/clothing/cloth_cardigan_sleeves.png": "6f4964fb3d9cb0bdb06d0d0c65a9f114011b121dd7ebbcdc73d71b72f902b14f",
+   "layers/clothing/cloth_ribbons_bow.png": "01d7761f040313dd37f4fc653cbc63c381ca4878fddfd62e135a338f1449d7bf",
+   "layers/face/head_base.png": "e70009d0e52914b6e5f540c6ba2d2ace1cd9af09267a8b2e42ec7162cd1473ee",
+   "layers/eyes/eye_R_white.png": "a258b45ed7840d0962f8e1869fc7ff67568a31ca9844fa6e8cd223a98345dbd0",
+   "layers/eyes/eye_L_white.png": "ba94dd709664f1bb580d9f7ecab8918ada8825b54c3387376f4a0895226256a3",
+   "layers/eyes/eye_R_iris.png": "91a6bcf818a8553ea6bc9926a109aa46610ac52c2ec1a476f8542f23bc729af4",
+   "layers/eyes/eye_L_iris.png": "e18ca32e57055a4dd1839b111801c4c5266f4647953f7e704f1f50f441f4a70e",
+   "layers/eyes/eye_R_lids.png": "f0e3206d5492c4a2be82e579534d856b036cd6efb10a32ead488f58bdadd40a9",
+   "layers/eyes/eye_L_lids.png": "27c5f44390522a574b6b905387c934410035ddfb60127148dc31670fe3a396c5",
+   "layers/face/eyebrow_R.png": "1235a927d9ea3cbc96655520c9f3c6e426d8c22faddad938ee398d270a2e8b37",
+   "layers/face/eyebrow_L.png": "8aadac65da55b3a27ffa968b795a27a24124fd74b59e6338722c67d158b9ae22",
+   "layers/hair/hair_side_R.png": "13f12c9774c5de10dc0b84a4f8fb173f462bbf4225994b63741cb79b257867a9",
+   "layers/hair/hair_side_mid_1.png": "9d7e1195aa9519622564dcaefef7ca37fd7e84194f5df31041c7ba40e9a4460d",
+   "layers/hair/hair_side_L.png": "689a519864012ae71a9f5184d8ddf912f62310b296274b9c3812238c4aa779aa",
+   "layers/hair/hair_front_bangs.png": "ad5d4823d061f8bf3ac1011229683c5615cc8c48f154a0a566ac8247df8d927c",
+   "expressions/blink/eyes_half.png": "073159e41a16b2519ebef4a6fadc3c936ee1f7cb377ba0612cbb1bc77acf09ac",
+   "expressions/blink/eyes_closed.png": "f2140f503c29e83a3abe57b52f98b8bdc6ed55a8b78d05442b19ee1fcc496925"
+  },
+  "key": "17",
+  "zip_matches": true,
+  "pixels_checked": 19,
+  "expression_files": 2
+ },
+ "ev153d01": {
+  "fingerprint": "ce9fe7747ce34c80b08f1a37e2e05962766561a0c84a024a7dd72ffc79ba24cc",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 19,
+  "missing": [],
+  "hashes": {
+   "layers.json": "c8d599b17c3f9cbdcb8a10abe6eeeefe206f374bc700b7a011920446ebae2fd8",
+   "original/original.png": "88055dd88f4af0d965597d5f451d14d69404eb9044d26c320d31dae6e876323b",
+   "layers/hair/hair_back_main.png": "663a03477503bd6ca609d67f96164f788538857fb8a0f47c23ace10f8742eb1a",
+   "layers/hair/hair_back_strands.png": "7bd54c47b48f4dd658b1413572be7135eb683890bb35ba8d98e84e42a99d1259",
+   "layers/body/body_and_inner_dress.png": "c2fab549a450bdb22f08c32c526b4b624379f7be95e741328bf27ba26efce048",
+   "layers/clothing/cloth_skirt_flow.png": "241e075ec0f9b749e574a0edadc830e891d94f086dd994273121a7b0da03b647",
+   "layers/clothing/cloth_cardigan_sleeves.png": "1e9ff1449c2f307858c6ee493888c5ec5b8f0c1f8222e7570fee2c6a419b0e99",
+   "layers/clothing/cloth_ribbons_bow.png": "1bba6f0a9a7fb0f31c38f8e4f01a06f3d2c7e2950ca47652cad446f864e15dee",
+   "layers/face/head_base.png": "c237396dd24f09c542b0de2eefa931192f097b6a245e4a64f7680339b7e582e3",
+   "layers/eyes/eye_R_white.png": "4a0fe71cf1e9bb773ff2cbc8bf93dd39133ade124415f10839f9c0af63c6f27d",
+   "layers/eyes/eye_L_white.png": "16a8d30a0ee37b62e03e6eac1e6baef01d87cc04feacd0ea686dd50bea338619",
+   "layers/eyes/eye_R_iris.png": "1585349cc5cef75049b306e53312bf811d60d207fb191c68e4273530250aacd9",
+   "layers/eyes/eye_L_iris.png": "a4d036dba5ae533820a904ef85d513d42d3ac1eef31ca7b7309385ad9350d2ca",
+   "layers/eyes/eye_R_lids.png": "672d86bab31da5ec1fd0b097982b468293a0f393836ae00e329d03280177ef67",
+   "layers/eyes/eye_L_lids.png": "03b39917c3886bcf5db9b3e5d39f16f4347695ff7180f2bb04951b52bbcd702c",
+   "layers/face/eyebrow_R.png": "d060c180a6c400b535db91a106f55797ef521f477239760edb19b0e49377d8a0",
+   "layers/face/eyebrow_L.png": "28e2d2c9d1f10fd2d36e45cb354718c5e15ce8cdca936a9a019caaad82f297fa",
+   "layers/hair/hair_side_R.png": "158e10097b7a85268f933d320a6c52108f65a9ecbea4bc86ab3c81da7d3a3e56",
+   "layers/hair/hair_side_mid_1.png": "47e2062868d9baea2f106483c3ef0b9802d7f64d4123ee5d584b07a3f4e37bdc",
+   "layers/hair/hair_side_L.png": "6410fd3e63a6d7d8eae9a287650e711605b7de951619ea56405526ff661dd040",
+   "layers/hair/hair_front_bangs.png": "3cf0d6ac42a26c10e28ccd3e6096e3cf3ff64d79d6d86edbd4dcd92146336970",
+   "expressions/blink/eyes_half.png": "0f654ef10c66765631b1d6b682a10bad913d427a1a649550099a985e44e52434",
+   "expressions/blink/eyes_closed.png": "12866e424dd03ac709fd057fb7a714d260f403e444fd1bea870259c95635acf2"
+  },
+  "key": "18",
+  "zip_matches": true,
+  "pixels_checked": 20,
+  "expression_files": 2
+ },
+ "ev203b01": {
+  "fingerprint": "91b2e124955e944c86af405fca75fc6339651c422eb00139322f67fe9131ad5e",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 18,
+  "missing": [],
+  "hashes": {
+   "layers.json": "85ccbc92f763ed9ce3c3950d21aa2c89f5d7eb363564afa5f351691c615ad8d4",
+   "original/original.png": "d5f7e20fb2933fcc5f03e22697e923f1093e4e7c4fada01f4cce8d6c09c7e01a",
+   "layers/hair/hair_back_main.png": "7922f0c0d15d690be539f127dabe0e363692169e3d9e389a0f07c332ce31260d",
+   "layers/hair/hair_back_strands.png": "35315e51439206f1cafa74e427f841d9ae68589b96275b57e08040f070da7133",
+   "layers/body/body_and_inner_dress.png": "b3a8c9b25c166eaf5bd772b822ae13475d09c055bcee9747e35919cae7bd74a5",
+   "layers/clothing/cloth_skirt_flow.png": "c2f4cd6bdaafbd83c93ba88d4e0a0c7e1cae42dbb6d8dd9d1460297032628a5c",
+   "layers/clothing/cloth_cardigan_sleeves.png": "36d0bd35fe5730d6fac8a45d4f28cb2cdfca37753b79d126e39ee5973f58114e",
+   "layers/clothing/cloth_ribbons_bow.png": "00401e80afe46bb76a55496dd4766d3d28d4f5b5342b2b10eb0541ada8d70409",
+   "layers/face/head_base.png": "ec3c9938bd128c2d08601ab15ee59033166eb526676c7f4274103fc4bd6acdf5",
+   "layers/eyes/eye_R_white.png": "ef8093edae844dbe73b4c3d01863344c3e202aa7443b86b9462da5cc4dc2b605",
+   "layers/eyes/eye_L_white.png": "49eee5023c5c3257dc87998b64bb1f602859dc86cf0a4ab428e10fccc4e5e283",
+   "layers/eyes/eye_R_iris.png": "026aec3ac0ebf69434c191d3baed7da381cbc3c91e63fca2d8d47ee53592a099",
+   "layers/eyes/eye_L_iris.png": "31e95e1b4a9d0e7cb5c33b47822fa811eb347e4c69b2ae75bd2ba1a6daa7548e",
+   "layers/eyes/eye_R_lids.png": "9d09b080d3751f7f33128d10afe73b3e40474f84f2fa8a87aebd5fc2d7b4643a",
+   "layers/eyes/eye_L_lids.png": "be1d21da9261c806c2b52b898a99cc3d0db6ff04deb8890dab1ac7eddf1c467f",
+   "layers/face/eyebrow_R.png": "9d766ee0480021d192888794109f1c7aadfffef5bc4943027ead5eeca3d0ac4e",
+   "layers/face/eyebrow_L.png": "eae5762adbcfe2cfc5b61d4edc34cdea31d3091c5a8fe36c5fe8d7e2b27ed65e",
+   "layers/hair/hair_side_R.png": "481d6da8013cb1e69913e7384ff30959b743e6d7396589c0a5807278f3c9ea9b",
+   "layers/hair/hair_side_L.png": "8c7cbd2809a071a75a4e20a1aeef402c260591e7172eacac1a0506829caac027",
+   "layers/hair/hair_front_bangs.png": "8134c0f33c73f0371e044f74fcb696349907894c7282066f233e8e3e0a4d6a8b",
+   "expressions/blink/eyes_half.png": "5e17a4299ca6e969d1d80f3f4f840cbde21eff46bd5ab6c1739f7a9108279831",
+   "expressions/blink/eyes_closed.png": "69402540ca5caddd20e1b333d8d345b438b71cfe7f85d1f5e45b06fe5ed7f871"
+  },
+  "key": "19",
+  "zip_matches": true,
+  "pixels_checked": 19,
+  "expression_files": 2
+ },
+ "ev221b02_mugai_a2": {
+  "fingerprint": "4077371257506fca52e9cd53acc2ba3271931ec34d8830555d7a4f0a0d52c199",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 15,
+  "missing": [],
+  "hashes": {
+   "layers.json": "0c38af8254cc505afb711d0c9fda5a9f7cc0d7b4bd001453307452ed3dc12c00",
+   "original/original.png": "249c5c79462ab944fa7d4aa95d2297e293a3a2905aa2875af647de2fe7845903",
+   "layers/hair/hair_back_main.png": "606ec57ddb01c40f004d4fb565a9c320398bafc3a8b35717cba74a70f03f0ab3",
+   "layers/body/body_and_inner_dress.png": "5f451fb9e041c8bc435c2f9c30d598480002deebb490fb97504d793a9e87b729",
+   "layers/clothing/cloth_skirt_flow.png": "8cb6ec2405b4b1fcac13047feaaff4ef11b12bae051af37bfc509333e75b0f7a",
+   "layers/clothing/cloth_cardigan_sleeves.png": "c1cef524167e3582ae81490d7af8f7329a60d8da55463cadb1da595def39927a",
+   "layers/clothing/cloth_ribbons_bow.png": "19f1a347b6c755bc489a7fe474adb6d36449da568fa42ca6267e34ee6e537a59",
+   "layers/face/head_base.png": "ebd98d34d85e83a5a9896e3bf50bea74d5032f2c36df2350fb53377d149e8ade",
+   "layers/eyes/char_eye_R_white.png": "1a27d72a5349b571cd41c21c6b621c897ec0f9cb0c9ccd8d38e1c6a4421ccf49",
+   "layers/eyes/char_eye_L_white.png": "9d1c56e8a36dfad345ca83f352522af80c5915ef7c3c494c628bc9fae84c348f",
+   "layers/eyes/char_eye_R_iris.png": "45551b92222cf79291cd4bb1031202ace3542f5100cbb5ab18434552f8bfc177",
+   "layers/eyes/char_eye_L_iris.png": "7b5302722a8ead758983264c1f44c0a1110a924ca46a90f5759bc824c59e17f5",
+   "layers/eyes/char_eye_R_lids.png": "44f5390c128cd573b447c1eca16382f16acf7b17603c4f9ff3e05b58e8be9a05",
+   "layers/eyes/char_eye_L_lids.png": "1b355d54807663442feefec3dc214aec204cc109c3bd37baf3d9f2061295ee79",
+   "layers/hair/hair_side_R.png": "d45a787b235bcaccf9c134792d48a4ec26b743ae67f004310ad6c65a10e9d4c6",
+   "layers/hair/hair_side_L.png": "7d9a041db27de67a1f00c1f1303ef1ae2aceef6bd6c253c385cd9fae45bb5a91",
+   "layers/hair/hair_front_bangs.png": "bd4088558464ed60e9147cae29d457280ac331d38cfc9300015087c7c67b830d",
+   "expressions/blink/eyes_half.png": "89c580c5502920af019f760c96a89db88ae9db5fb7d8a6f6ff5d1ffbfbf0a9b8",
+   "expressions/blink/eyes_closed.png": "950dd320b98b953a2913e38aee59e8bb46997354b713fa53b8aaf98bba781ca6"
+  },
+  "key": "20",
+  "zip_matches": true,
+  "pixels_checked": 16,
+  "expression_files": 2
+ },
+ "ev224a01": {
+  "fingerprint": "7add57b96e33c43431831a3cd1e2e385ca6495792a908573cd1dc413a9223c7c",
+  "canvas": [
+   2048,
+   1280
+  ],
+  "layers": 19,
+  "missing": [],
+  "hashes": {
+   "layers.json": "1801c2b0bb57acb8ceddbeba3f7dc84c88fe48128c32ded14a27d6d87ca40b2b",
+   "original/original.png": "56a59575e91f57e47d2332542318b7c581f369a053cfd681c331fd1befa6c773",
+   "layers/hair/hair_back_main.png": "7fa8768bc84782cce733532f16a1f56f949f0ffcfe2a537c35ad3893890b6748",
+   "layers/hair/hair_back_strands.png": "2786ead0dffd491a1ced87af3ebf7a2129195fcfd8bccc2351a739881b93c963",
+   "layers/body/body_and_inner_dress.png": "60a489cf5a4d6526ce046207cb80068670f41d1afd1c6512d3a0bfc1f0e4bc60",
+   "layers/clothing/cloth_skirt_flow.png": "6ca937c72413fe2b2601c0232d3d5e87ca9baeb1ab1d1bd1618b58c0cc97b690",
+   "layers/clothing/cloth_cardigan_sleeves.png": "5ff16f083ad6766df0514fd9e6e5cfdb7b284322b8517b765ce310d80589e46a",
+   "layers/clothing/cloth_ribbons_bow.png": "1d0147958ddac4085f322056a54f346ba543b14d055851b26a83f3b74fbfeb28",
+   "layers/face/head_base.png": "61f2c5f1ac294d91b9bc2f0ca8db1f157aa1307cdba2541f71a757e883314d01",
+   "layers/eyes/eye_R_white.png": "4614c79b1ba4fd05aa3e94a1b59e6cbb420a12882e878ce2823d86c3aa4d6bdb",
+   "layers/eyes/eye_L_white.png": "7814afad5a0dca1245cada29123144276a4658554708061627a9dfa8595bbe89",
+   "layers/eyes/eye_R_iris.png": "d974d44ab3bc231cbcbb0a748923f84f0bed5460248e48d7abb1f82194606e2c",
+   "layers/eyes/eye_L_iris.png": "ad0136020eb72720ab3467245d8e8da71c6efecc582b3016b68b5a804d33ccfb",
+   "layers/eyes/eye_R_lids.png": "44eec9f60152af4be792e02f010e06c5fbf6645cfdf28fc7650e59bb55161caa",
+   "layers/eyes/eye_L_lids.png": "ac884856bd9c1245ac112649eecd40568297f394d4a439c67759dcfa5643ae85",
+   "layers/face/eyebrow_R.png": "73409e318a4b11ef6960c20d566abeeef2de9da4c8784b879c6d51770633429e",
+   "layers/face/eyebrow_L.png": "d1587124739da99a16d56f29efb75eb8974aaba4aae4818e05841c9c6764d4ca",
+   "layers/hair/hair_side_R.png": "1f150bbad1073854546fafd640d469e983579eebf59f52773eb028e42c25b826",
+   "layers/hair/hair_side_mid_1.png": "5fbed670ea2cc770f553c4d3673619179ee9bf7dcec6423ea62165ba6539fd5c",
+   "layers/hair/hair_side_L.png": "27b159293b4822018664d94327c4f7c804d562de6e6da3373cad0adcccc34aea",
+   "layers/hair/hair_front_bangs.png": "0f53f2daa99a409094300b3e1352d7771d27f5a5bfa653c042aaa239743dc54c",
+   "expressions/blink/eyes_half.png": "f626b09b5979f85261294b4ded197f823e045064a367afe69eadcbecfa9056d3",
+   "expressions/blink/eyes_closed.png": "ab23bd51cfbacc56ad157d05981e8e5ca6c9d8c3b4cacc37c9656993644afd20"
+  },
+  "key": "21",
+  "zip_matches": true,
+  "pixels_checked": 20,
+  "expression_files": 2
+ },
+ "ev244b06": {
+  "fingerprint": "7b6296267ae3c973ade2bdffa3a99e91d964209c44d5311b551c278479fbd82c",
+  "canvas": [
+   1024,
+   1581
+  ],
+  "layers": 17,
+  "missing": [],
+  "hashes": {
+   "layers.json": "30fefb95d3ec69721f60448e0867a51492fbc661fb5bb56e295269505c3cb8c2",
+   "original/original.png": "337900bbfbc6263bedfb648c70c1c451b67018d34f4ca1cce56d05a44aa4dfda",
+   "layers/body/base_detail_patch.png": "845be7a44d7d9a057fb794bc08741bea5f7eca431d1eba21692dc13cf7555eb5",
+   "layers/hair/hair_back_main.png": "9b04704e9f881db00f5333cc84388bcb5d422ab7dc11d163dc12d6fac50e6b12",
+   "layers/hair/hair_back_strands.png": "5940fdc3216cf9af3be48a221b2a2496eab01c0d2a471b2ae9ea6d6558717978",
+   "layers/body/body_and_inner_dress.png": "c00f020def6a0dc6eba642f179657651a248f937625871e56e1fecb444f365bb",
+   "layers/clothing/cloth_skirt_flow.png": "f0204b017ec93807f8ce755229945e7b6380b9e6cd0d09696d71967a01ca5c98",
+   "layers/clothing/cloth_cardigan_sleeves.png": "7a265e24eace0242af5b24edb01affb2ff1997fac1a6cf8431956cabe8631f8a",
+   "layers/clothing/cloth_ribbons_bow.png": "9056e6ae44ca1c037ef0adabc706e9926b434314a1cb0ccbc1ecf703002f3b28",
+   "layers/face/head_base.png": "752b967da82eac24a2ad388c76ba196941eab835734ca98e96967d0570ef94fb",
+   "layers/eyes/char_eye_R_white.png": "8b79911978a6105fa7c3bb4ec1b6c9d4bd87e5eb86e696558d46194fc36d13f8",
+   "layers/eyes/char_eye_L_white.png": "03096039eafbbb4031d18bce7377a58594592f4cbad48df0a43b2133c639079e",
+   "layers/eyes/char_eye_R_iris.png": "527725d7270bf2241328c4c778c6c758a62831842a549814bb8738f5e580e4e2",
+   "layers/eyes/char_eye_L_iris.png": "1d47674b30a1b0d01f2ee6be935071789df42f4c2769141aee2e9b307e69ce3d",
+   "layers/eyes/char_eye_R_lids.png": "93eec29c73df47bc0293e6a6d3e42d43cacd126795454dffe8a5c4644f9092a8",
+   "layers/eyes/char_eye_L_lids.png": "16c3644518073fc7b7ff567673f77ca14953e12d6601d3758f281b6c97ae1b3c",
+   "layers/hair/hair_side_R.png": "bd9dda7b9f7080c0fda9ce2b633ddde726af5411978b3ce51ded42c28b02fdb0",
+   "layers/hair/hair_side_L.png": "abd585ac63c0826deeeb289ad97f5a943dfb0623a5a002f550d68ccb10f3b69a",
+   "layers/hair/hair_front_bangs.png": "4eb911662f7b28904516d7b78108df2ee673426780fc4049e60f6f934571e56f",
+   "expressions/blink/eyes_half.png": "2fe42ee7d5b033759150ab12391e1d744af8422e6e99f389935610ca064fc88f",
+   "expressions/blink/eyes_closed.png": "c2937be90277775af6c510c27b4d22741b0b4716ae884d8ac710bd5f70018e82"
+  },
+  "key": "22",
+  "zip_matches": true,
+  "pixels_checked": 18,
+  "expression_files": 2
+ },
+ "hands_hold_01": {
+  "fingerprint": "265ec85f94da191a062f46fa3aea152f2844946156918da4a40c883a0264f8f7",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 3,
+  "missing": [],
+  "hashes": {
+   "layers.json": "705c319e312d033b764bd8872b2beeb72051f07f6455d1924ee6a0ef53369c20",
+   "original/original.png": "76ce73c5c9c4577a299629d4f7fb12d19b75e14198cb8d5804d553af28a68b99",
+   "layers/body/hand_bg_arm.png": "026e27463d12c85da6bf257647a7c8a81a11f3cacc02ad58074c372e03d51980",
+   "layers/body/hand_fg_arm.png": "945bf35926f3a3d3551743994808033132a2b0f755c73707458d6aa49bc53b67",
+   "layers/clothing/sleeve_cuff.png": "039ca16e30510acd9d607f189ac2a6951c74a851a763094663afcb93118d6218"
+  },
+  "key": "23",
+  "zip_matches": true,
+  "pixels_checked": 4,
+  "expression_files": 0
+ },
+ "hands_hold_02": {
+  "fingerprint": "80ecb3163c2b149590be26ef9c3ad36b6ddfdaaaeb9dc535d22dafd6114881fb",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 4,
+  "missing": [],
+  "hashes": {
+   "layers.json": "da26f28e17b213dd8e33b1369070ae69d2436ac2c5d2753ed8db7458d2bcf90d",
+   "original/original.png": "13c055ea715dbb046e34405ce89c7c6419af290136427ade4fb98f8e421f6393",
+   "layers/body/base_detail_patch.png": "fc627efdb52e3196bc8ad14a26f1e8fb345f34ba3e3a231f25037513fb8d9f8a",
+   "layers/body/hand_bg_arm.png": "89d664c45837e1a18f294155a8909bf4a2789d8f59d4f43dd4a004be3a55a3fe",
+   "layers/body/hand_fg_arm.png": "3690fe95087c835a8fc0827af17526a8aab782e46e61b2358cc3794287fbe990",
+   "layers/clothing/sleeve_cuff.png": "3d0e035506c49e99c1783d0b4540e62f91e1e8ad94c5071c824f9d88bf27874b"
+  },
+  "key": "24",
+  "zip_matches": true,
+  "pixels_checked": 5,
+  "expression_files": 0
+ },
+ "ryo_01_back": {
+  "fingerprint": "fc5e813ea049ea632e1bc80679661fdb5492d824716b622a6106cddcd48392c4",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 5,
+  "missing": [],
+  "hashes": {
+   "layers.json": "749f4737c8a6b2bdefae997995eb04b8b9a674496d751c78532ecdcff5857865",
+   "original/original.png": "ba43390b7c93fa36c5dcb2f84a6a857da1a03e1f78c23c51a52194c274e81662",
+   "layers/body/base_detail_patch.png": "9d3b7c715085c0b6dbd0db4c5e09cb57183fcb3ef236b7801c818aaa4a524342",
+   "layers/hair/hair_back_main.png": "7dc0e46aea8b81dc229ad647106eb4e7a13e44392a4be4adae4b1f2fad88b34a",
+   "layers/hair/hair_back_strands.png": "40a6a0691f16f0fb4bece3fd474b4eb21948dace5b2f14f8c2dd78c425261e68",
+   "layers/body/body_and_clothes.png": "ad70b58e45b73b85e7dfc058df685d2f45f9852cda5f76032cdcc46c3705beb5",
+   "layers/clothing/cloth_skirt_or_coat.png": "e1a72ec2407e5f76f0143090d5d085c18baaea0660f2ce179b74f77d4fc5c47c"
+  },
+  "key": "25",
+  "zip_matches": true,
+  "pixels_checked": 6,
+  "expression_files": 0
+ },
+ "ryo_02_back": {
+  "fingerprint": "2123d6705ca5d1e299120a1f802b3ef7a4075ea3a22c7d52ca909d45476ade63",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 4,
+  "missing": [],
+  "hashes": {
+   "layers.json": "5aa470be115c54ddb62e1406cbe473d2bf5d7566b390fd3f9273441131e7107a",
+   "original/original.png": "79dd13d77c02e128d2d8b054e8f825dc94da6b2dcf27ac634880eed81d09a4ed",
+   "layers/hair/hair_back_main.png": "717e4fd2a6c8280834fff1e09f0ac6ec7e3c0485fe1dfcadb4c65ddbbfa503a9",
+   "layers/hair/hair_back_strands.png": "faf820c8f98018e63f3547248aa17bc6b001b597e1734192ecb6cf4ecf100363",
+   "layers/body/body_and_clothes.png": "b3c42e02840e8ca64774a1c7c9a182764cd7cc61a713c428839436ffe79b40d4",
+   "layers/clothing/cloth_skirt_or_coat.png": "678d9235ab85a92ebedc2ad01cddd4ec972259f1c502cb1b899eb8a46ce266b3"
+  },
+  "key": "26",
+  "zip_matches": true,
+  "pixels_checked": 5,
+  "expression_files": 0
+ },
+ "ryo_03_hand": {
+  "fingerprint": "97d4ab14ac4f3222c53c6a04ca3eaccce36c6ab2b7a067dfec3146f36982dac6",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 3,
+  "missing": [],
+  "hashes": {
+   "layers.json": "0ee64e7c3f16c0835635d5ce77ada813696d371acc1ba236c6aa9e6e7d7569a0",
+   "original/original.png": "16c55eef5c6f154592a8736242e430c89dbde88222c14c30f0a2c76832961a60",
+   "layers/body/hand_bg_arm.png": "0e0c3e0ceb8e9d42e70c766de0ab313057efeea3e20ccf82af0058ea8fb071f1",
+   "layers/body/hand_fg_arm.png": "b21a76e3dfef1255f9ec99a80d724ac431d0295df3afa3df8fb2a9340dbbf996",
+   "layers/clothing/sleeve_cuff.png": "f0a2806a6db6cd44aa1a2f5434f95871b362f7c38bed65e6888dae288a85723f"
+  },
+  "key": "27",
+  "zip_matches": true,
+  "pixels_checked": 4,
+  "expression_files": 0
+ },
+ "ryo_04_bust": {
+  "fingerprint": "e0279b10856ff45c6e50ddc579c3390e449b286930e346cea9615ac8e8d5dc55",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 4,
+  "missing": [],
+  "hashes": {
+   "layers.json": "8bd66192b1fd563da092a55321c4867f1a327bbdf9fa28a84121992d448c07aa",
+   "original/original.png": "3b35eed90a7fe765f7a90f1befe689513612aafb0a6ba5aa80537e92a2a72ce8",
+   "layers/hair/hair_back.png": "e53dc05dcf5139928a7aa43a9b33482a7daf7527dea30ca586c08cf2a8bed593",
+   "layers/body/body_clothes.png": "c493768afb002aaf95c227c98cef266d9dd6ef001314146bdfc06562fcd7a2f0",
+   "layers/face/head_base.png": "f5e7cda9f33c0950f279ef3e1096ef4feb6f7893cad39bae91791be1709f665f",
+   "layers/hair/hair_front.png": "3df004e7a668a1f2817f5d8d8517be1c568122abe20354a63bcca91d0c75f566",
+   "expressions/blink/eyes_closed.png": "c2cea7e74513f133d624686118b897978079ab79d7c85fd872fc0c0d3762c9bd"
+  },
+  "key": "28",
+  "zip_matches": true,
+  "pixels_checked": 5,
+  "expression_files": 1
+ },
+ "shion_01_full": {
+  "fingerprint": "3c43482c5655a9dfad4c212845053082dc922e96b9042a621c6763439f5c7467",
+  "canvas": [
+   1024,
+   1536
+  ],
+  "layers": 5,
+  "missing": [],
+  "hashes": {
+   "layers.json": "80ac0d954f3ded483ef92ec2d521c7a6d05be127ce3d94ede0dbc206ce49dcca",
+   "original/original.png": "12995f90451eb255b4d605aaf80470adb447f21818a19fc885b0f75b8199f86a",
+   "layers/body/base_detail_patch.png": "11e0332b84074b2e25e710894714bfbfe943c61ed9aae4a611f3120e966b08d1",
+   "layers/hair/hair_back_main.png": "562dfddc86c1a4ae3632a668e87279eadfdffdc6f65e0f6742f12d805c0f94ed",
+   "layers/hair/hair_back_strands.png": "6ac90f6ea6b6b619553add2be72d58d2010662af7c92e59d3d7d2fb5fcb25ba4",
+   "layers/body/body_and_inner_dress.png": "d0357f12f43b2093fc21cd2c05c7c01528389e003e5b19c90e6638dc469a1b3d",
+   "layers/clothing/cloth_ribbons_bow.png": "0829a3bf5464fb4eabaa00116b226f7fa5a6e771e241df8539e51922c6e23f61"
+  },
+  "key": "29",
+  "zip_matches": true,
+  "pixels_checked": 6,
+  "expression_files": 0
+ },
+ "shion_hand_01": {
+  "fingerprint": "ed7b3a89ccad096aee441b76a06c2356131bf8e204fadeef2485700b88d611b6",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 3,
+  "missing": [],
+  "hashes": {
+   "layers.json": "e1b2e8f8d629417ac63c458fb25dc099cc89592c95ba5dc3dfe04735ba97299f",
+   "original/original.png": "fe55f111c3ee3206eb41d9e2f32408b55cf80fda50b4c89890202533dba629f7",
+   "layers/body/hand_bg_arm.png": "17a52addf600633f2547bcda12e46fbcd75ddd6be58b02dafcc73de187b15dbb",
+   "layers/body/hand_fg_arm.png": "d96dac07e8bca1b6415ad386b367e53d1a03d80332aa02f8bea789c0b8d7a1c7",
+   "layers/clothing/sleeve_cuff.png": "fb5897e16ee32f3941d61fdf6e0393c69bdce06edcc6772fd16d06df1bda5173"
+  },
+  "key": "30",
+  "zip_matches": true,
+  "pixels_checked": 4,
+  "expression_files": 0
+ },
+ "twilight_01_couple": {
+  "fingerprint": "2c7b366e79c4f4de26aa468e6e68e1775779785eaa86d3be3b60481b322fa96c",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 6,
+  "missing": [],
+  "hashes": {
+   "layers.json": "06abd94ba02527796cddd41cdc7f6a97048fc1495442c086fbe6b8d149e9a153",
+   "original/original.png": "6b1c95774cf09079d651922e2772e0c30743f8e3f643883a1b365523e31d377b",
+   "layers/body/base_detail_patch.png": "719c9da8e96f2e26f3450fee59448507257fc971d6f9e5628bf3a5a65b1bc5b9",
+   "layers/char_boy/boy_body.png": "b4922b13cc35d7e4d3898e0685752ada00ed321360dda974052b3cbfa51fa3bf",
+   "layers/char_boy/boy_head_hair.png": "510a3204468673afaf907b15fcf0456b32335b5dd60dac59863e8e213fef3c61",
+   "layers/char_girl/girl_body.png": "12751c66c01cd77518c003d7d3183c24dcaf7a2a2270bb63c6cb64465a0ba0d0",
+   "layers/char_girl/girl_hair_main.png": "b6a28f815d7b74d58784e4f1cc86dbea6eb8c6a8f397036718b182147877ed7a",
+   "layers/char_girl/girl_hair_strands.png": "ab8b108af30d190143a14c53c38d217b01f7f6ccac297130e5722f055dd3392c"
+  },
+  "key": "31",
+  "zip_matches": true,
+  "pixels_checked": 7,
+  "expression_files": 0
+ },
+ "twilight_02_side": {
+  "fingerprint": "9f452439a14fc79cdc7c8f3542b81a24a1ab3895ba1755a0d84ea76451fc013a",
+  "canvas": [
+   1024,
+   640
+  ],
+  "layers": 16,
+  "missing": [],
+  "hashes": {
+   "layers.json": "d5d2d01f6ae94aa645fb70c030d6dea29404dad7c2d5db38da1fe300bc02245f",
+   "original/original.png": "c02fbc60a549a86ce5f835a48712eb803bab2c9b6947a7cc8c2d2131aa585106",
+   "layers/hair/hair_back_main.png": "67dc5c8c7db5950a514ea894aa8a20cf4f8625b370443b2ab5973d1ba1ccbab6",
+   "layers/hair/hair_back_strands.png": "25686cef5062d93b5b3bd08d10a81d42d6cbb39d4777241eee65e1cabca4c495",
+   "layers/body/body_and_inner_dress.png": "e73b79b3f8d4a413efc84452dd71b4fd74e433a8716bc9249afd5c41a8329195",
+   "layers/clothing/cloth_skirt_flow.png": "65e89c57cbe407af161c8e62b9aab10dac478316f3191071eeb0a0905e4ab9b7",
+   "layers/clothing/cloth_cardigan_sleeves.png": "bd58aa552c2916a6cefcd558df699fd8c32fcf3840ba04bb505f7a7eb50ed281",
+   "layers/clothing/cloth_ribbons_bow.png": "0fd6cd70e8c0c6d3879552f138cb1bd9ccaa0e3787c4df0452753d9caa0f1e9a",
+   "layers/face/head_base.png": "79893f445bed02a662413f509d129cc08f86a0924ca229ec037b66b2c78f2eb1",
+   "layers/eyes/char_eye_R_white.png": "4160825dfc6f1c6a7950bf273d0a2a667087e48b3e1b949be994ff71c050c806",
+   "layers/eyes/char_eye_L_white.png": "0e75e5b616908469b0e56837f5e1e9b1da188dbfb8b69bcc5264a0abba49b159",
+   "layers/eyes/char_eye_R_iris.png": "a3eddf3df9cce7d9d1a8793df78591dd8b0f08406ba18ced4d69eb5673742cfe",
+   "layers/eyes/char_eye_L_iris.png": "3b0dbca1c11f35f608ecfa4bddef78a3ed3c68f5a3d88f7cf4012c95bb931be6",
+   "layers/eyes/char_eye_R_lids.png": "a3c375962d1d67caabbe80837181024cf470317b195d2f65986d0af52ee96228",
+   "layers/eyes/char_eye_L_lids.png": "9b4ba59aac77c3cc4ff87f3d3471a842f52dfe5df792df9dbe6bb95a7bf83b89",
+   "layers/hair/hair_side_R.png": "4432d014dd1e6c988b277b7cdbb4513ad2b6db1bf9e00b5abf098ca3fa1d2850",
+   "layers/hair/hair_side_L.png": "a8dfd85a05ebbb0bb2bbb2c5f086f46fa10866c2d93fd8852e5d5df9ea2f5495",
+   "layers/hair/hair_front_bangs.png": "6455cefa06972719af05bbc6d6279034e74c2a19b138e148baabc16e3f2c40eb",
+   "expressions/blink/eyes_half.png": "c5b2f83d442a9ae89c5d2088b0db192d25b898376d4a2678e3d615894aa4b6b4",
+   "expressions/blink/eyes_closed.png": "167eb3b91ff240e7473e255f5348826ef267484920eac02ecaeb185c67f5cf8b"
+  },
+  "key": "32",
+  "zip_matches": true,
+  "pixels_checked": 17,
+  "expression_files": 2
+ }
+}

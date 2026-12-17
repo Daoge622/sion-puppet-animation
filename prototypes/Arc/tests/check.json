@@ -1,0 +1,94 @@
+{
+  "rest_premul_mae": [
+    0.1135650634765625,
+    0.132757568359375,
+    0.12135009765625,
+    0.04158477783203125
+  ],
+  "loop_max": 0,
+  "Arc_HD.mov": {
+    "codec_name": "qtrle",
+    "width": 1920,
+    "height": 1200,
+    "pix_fmt": "argb",
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720",
+    "tags": {},
+    "first_corner_alpha": 0,
+    "frames_checked": 720,
+    "step": [
+      0.2752960205078125,
+      0.26798095703125,
+      0.267034912109375
+    ]
+  },
+  "Arc_watch.webm": {
+    "codec_name": "vp9",
+    "width": 1280,
+    "height": 800,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "tags": {
+      "alpha_mode": "1"
+    },
+    "first_corner_alpha": 0,
+    "frames_checked": 720,
+    "step": [
+      0.294091796875,
+      0.5160430908203125,
+      0.25034942626953127
+    ]
+  },
+  "Arc_mesh.webm": {
+    "codec_name": "vp9",
+    "width": 1280,
+    "height": 800,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "tags": {
+      "alpha_mode": "1"
+    },
+    "first_corner_alpha": 0,
+    "frames_checked": 720,
+    "step": [
+      0.60299072265625,
+      0.8615463256835938,
+      0.5301010131835937
+    ]
+  },
+  "Arc_compare.webm": {
+    "codec_name": "vp9",
+    "width": 1792,
+    "height": 560,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "tags": {
+      "alpha_mode": "1"
+    },
+    "first_corner_alpha": 1,
+    "frames_checked": 720,
+    "step": [
+      0.2288543701171875,
+      0.5054550170898438,
+      0.20532379150390626
+    ]
+  },
+  "Arc_4K.mov": {
+    "codec_name": "qtrle",
+    "width": 3840,
+    "height": 2400,
+    "pix_fmt": "argb",
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720",
+    "tags": {},
+    "first_corner_alpha": 0,
+    "frames_checked": 720,
+    "step": [
+      0.2748199462890625,
+      0.267633056640625,
+      0.2659088134765625
+    ]
+  }
+}

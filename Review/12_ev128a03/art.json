@@ -1,0 +1,37 @@
+{
+ "crop": [
+  0.057396484375,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 1033067,
+  "delta_over_32": 498,
+  "median": 0.0,
+  "mae": 0.06790847060258434,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "body",
+  "headdress tails",
+  "neck silk"
+ ],
+ "blink_frame": 127,
+ "lids": [
+  [
+   492,
+   274,
+   104,
+   102
+  ],
+  [
+   624,
+   212,
+   74,
+   84
+  ]
+ ]
+}

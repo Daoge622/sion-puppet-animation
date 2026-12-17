@@ -1,0 +1,13 @@
+{
+ "wind": 1,
+ "cloth": 1,
+ "life": 1,
+ "blinks": [],
+ "partner": [],
+ "looks": [],
+ "accent": {
+  "head": 1,
+  "turn": 1,
+  "parts": {}
+ }
+}

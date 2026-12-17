@@ -1,0 +1,103 @@
+{
+  "neutral_mae": [
+    0.025083541870117188,
+    0.02463277243077755,
+    0.023609161376953125,
+    0.01303863525390625
+  ],
+  "changed_pixels": 397,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.1258,
+        2.4188
+      ],
+      "area_ink": [
+        0.7486,
+        1.4254
+      ],
+      "peak_step": 1.556,
+      "seam": 0.172
+    },
+    {
+      "part": "taffeta bow",
+      "area_all": [
+        0.6605,
+        1.4315
+      ],
+      "area_ink": [
+        0.6919,
+        1.3739
+      ],
+      "peak_step": 0.483,
+      "seam": 0.206
+    },
+    {
+      "part": "temple lock across wrist",
+      "area_all": [
+        0.4005,
+        1.5804
+      ],
+      "area_ink": [
+        0.5151,
+        1.3509
+      ],
+      "peak_step": 0.671,
+      "seam": 0.31
+    },
+    {
+      "part": "slender parallel lock",
+      "area_all": [
+        0.9077,
+        1.1358
+      ],
+      "area_ink": [
+        0.9282,
+        1.0389
+      ],
+      "peak_step": 0.648,
+      "seam": 0.46
+    },
+    {
+      "part": "left sweep",
+      "area_all": [
+        0.4697,
+        1.6299
+      ],
+      "area_ink": [
+        0.5818,
+        1.6299
+      ],
+      "peak_step": 1.709,
+      "seam": 0.84
+    },
+    {
+      "part": "tucked shoe and supporting foot",
+      "area_all": [
+        0.732,
+        1.1494
+      ],
+      "area_ink": [
+        0.8004,
+        1.1101
+      ],
+      "peak_step": 0.038,
+      "seam": 0.033
+    },
+    {
+      "part": "long return and flyaways",
+      "area_all": [
+        0.3542,
+        1.7625
+      ],
+      "area_ink": [
+        0.515,
+        1.7523
+      ],
+      "peak_step": 1.595,
+      "seam": 0.877
+    }
+  ],
+  "max_loop_error": 0
+}

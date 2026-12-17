@@ -1,0 +1,77 @@
+{
+  "neutral_mae": [
+    0.5799288153648376,
+    0.5802057385444641,
+    0.5884331464767456,
+    0.33855730295181274
+  ],
+  "changed_pixels": 11514,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.6427,
+        1.6066
+      ],
+      "area_ink": [
+        0.6427,
+        1.5768
+      ],
+      "peak_step": 0.886,
+      "seam": 0.053
+    },
+    {
+      "part": "temple fan",
+      "area_all": [
+        0.5965,
+        1.7266
+      ],
+      "area_ink": [
+        0.6814,
+        1.6127
+      ],
+      "peak_step": 1.962,
+      "seam": 1.134
+    },
+    {
+      "part": "back sweep",
+      "area_all": [
+        0.5788,
+        1.5531
+      ],
+      "area_ink": [
+        0.5788,
+        1.5531
+      ],
+      "peak_step": 2.068,
+      "seam": 1.107
+    },
+    {
+      "part": "outer arc",
+      "area_all": [
+        0.6226,
+        1.5691
+      ],
+      "area_ink": [
+        0.8265,
+        1.3085
+      ],
+      "peak_step": 1.126,
+      "seam": 0.682
+    },
+    {
+      "part": "cuff ringlet",
+      "area_all": [
+        0.7481,
+        1.2508
+      ],
+      "area_ink": [
+        0.8756,
+        1.154
+      ],
+      "peak_step": 1.198,
+      "seam": 0.626
+    }
+  ],
+  "max_loop_error": 0
+}

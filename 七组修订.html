@@ -1,0 +1,53 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>风的间隙 · 七组修订</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}body{margin:0;background:#14171d;color:#f0ebe2;font:15px/1.6 system-ui,'Microsoft YaHei',sans-serif}main{max-width:1850px;margin:auto;padding:18px 3vw}
+header,nav,section,footer,.bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between}h1{font:500 25px 'STSong',serif;letter-spacing:.1em;margin:0} a{color:#e6c69b;text-decoration:none}a:hover{text-decoration:underline}nav{margin:18px 0 12px}
+button,select{color:#d7dee9;background:#22262f;border:1px solid #383e4a;border-radius:8px;padding:7px 13px;font:inherit;cursor:pointer}
+button:hover,select:hover{border-color:#c7bbad}button[aria-pressed=true],#play{background:#e8c799;color:#211e24;border-color:transparent;font-weight:600}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}article{height:clamp(290px,56vh,880px);overflow:hidden;position:relative;border-radius:9px;background:var(--bg,#444e5c)}
+video{position:absolute;display:block}b{position:absolute;left:12px;top:10px;font-size:13px;font-weight:500;letter-spacing:.08em;padding:3px 11px;background:#151923cf;color:#eff2f9;border-radius:5px}article:last-child b{color:#f5cd92}
+#frame{font:14px monospace;font-variant-numeric:tabular-nums;color:#e7c295}input{min-width:120px;flex:1;accent-color:#e7c295}footer{margin-top:13px;color:#9ba7b7;font-size:13px}p{margin:12px 0 0;color:#e2dfd9}#view{margin-left:auto}
+@media(max-width:780px){#pair{grid-template-columns:1fr}article{height:32vh}main{padding:10px}h1{font-size:18px}nav{margin:10px 0}button,select{font-size:13px;padding:6px 9px}#view{margin:0}input{order:5;flex-basis:100%}}
+</style></head><body><main>
+<header><h1>风的间隙　·　七组修订</h1><a id="more" href="index.html">查看单片与网格 ↗</a></header>
+<nav id="tabs"></nav>
+<div id="pair"><article><video muted playsinline loop></video><b>上版</b></article><article><video muted playsinline loop></video><b>修订版</b></article></div>
+<section><button id="play">暂停</button><button id="prev" aria-label="前一帧">−1</button><button id="next" aria-label="后一帧">+1</button>
+<input id="slider" aria-label="定位到帧" type="range" min="0" max="605" value="0"><span id="frame"></span>
+<select id="rate" aria-label="速度"><option value="1">原速</option><option value=".5">慢放 ½</option><option value=".25">慢放 ¼</option></select>
+<select id="view" aria-label="取景"><option value="0">重点</option><option value="1">局部</option><option value="2">原构图</option></select>
+<select id="bg" aria-label="检查底色"><option value="#444e5c">灰底</option><option value="#f4f1ed">浅底</option><option value="#14171d">深底</option><option value="repeating-conic-gradient(#626771 0 25%,#444851 0 50%) 0 /24px 24px">透明格</option></select></section>
+<p id="note"></p><footer>空格播放或暂停　·　方向键逐帧看交界　·　两版均由透明 WebM 播放，底色仅供检查。暂停后按同一帧定位。</footer>
+</main><script>
+const data=[{"id": "36", "tag": "36_shion_06_bust", "name": "shion_06_bust", "title": "微启", "motion": "眼旁的细发顺着鬓角拂过肩头，下面的回弯发束从袖后掠过。", "note": "左袖随身体轻移，发梢越过袖口时能看到下方的衣褶。", "eye": 133, "crop": [0.3262421875, 0.045425, 1, 1], "raw": [1024, 640], "hd": [1920, 1200], "large": [3840, 2400], "count": 4, "layers": 17, "regions": [[306, 166, 742, 640], [332, 280, 550, 640]]}, {"id": "37", "tag": "37_shion_07_bust", "name": "shion_07_bust", "title": "浅笑", "motion": "鬓角两缕细发与长发一起回落，袖后的发弧稍后跟上。", "note": "鬓发与前臂分开，保留与 36 不同的眼神、嘴线和眨眼节拍。", "eye": 160, "crop": [0.3262421875, 0.045425, 1, 1], "raw": [1024, 640], "hd": [1920, 1200], "large": [3840, 2400], "count": 4, "layers": 16, "regions": [[306, 166, 742, 640], [332, 280, 550, 640]]}, {"id": "39", "tag": "39_shion_09_bust", "name": "shion_09_bust", "title": "心口", "motion": "外侧发梢向两边散开，手背与锁骨一起微升。", "note": "手指停在胸前，左袖不再跟随鬓发向外摆。", "eye": 130, "crop": [0.2985390625, 0.041725, 1, 1], "raw": [1024, 640], "hd": [1920, 1200], "large": [3840, 2400], "count": 3, "layers": 16, "regions": [[333, 229, 854, 640], [361, 347, 585, 640]]}, {"id": "42", "tag": "42_shion_12_cup", "name": "shion_12_cup", "title": "捧杯", "motion": "浅发滑向杯沿后方，杯子和手随呼吸共同起伏。", "note": "用 43 同一位置的发色去掉左下彩斑，保留原有线状发亮处。", "eye": 127, "crop": [0, 0, 0.783568359375, 1], "raw": [1024, 640], "hd": [1920, 1200], "large": [3840, 2400], "count": 3, "layers": 15, "regions": [[0, 276, 661, 640], [0, 399, 258, 640]]}, {"id": "49", "tag": "49_shion_22_back", "name": "shion_22_back", "title": "余晖", "motion": "后发越过肩背，侧面细发向左散开。", "note": "右下彩斑已局部校色，保留穿过发梢的细亮线。原画没有无光斑的对应层。", "eye": null, "crop": [0.127228515625, 0.023878125000000007, 1, 1], "raw": [1024, 640], "hd": [1920, 1200], "large": [3840, 2400], "count": 2, "layers": 6, "regions": [[480, 154, 1024, 640], [676, 379, 1024, 640]]}, {"id": "51", "tag": "51_shion_25_gothic", "name": "shion_25_gothic", "title": "墨裙", "motion": "两侧发卷分别转弯，深色裙边扬起，内褶稍后跟上。", "note": "双脚固定。鞋袜和裙边的旧对白框修补仍有轻微色差。", "eye": 118, "crop": [0, 0.002015625, 1, 1], "raw": [1560, 3272], "hd": [1080, 2266], "large": [2160, 4530], "count": 3, "layers": 19, "regions": [[157, 290, 1560, 1465], [0, 1356, 1560, 2758]]}, {"id": "52", "tag": "52_shion_26_sit", "name": "shion_26_sit", "title": "笑意", "motion": "四束头发依次转弯，卷梢从袖口掠过，裙褶随风展开再收拢。", "note": "手指留在胸前。原画在下沿截断，裙摆主要向两侧摆。", "eye": 145, "crop": [0.078984375, 0.1998125, 0.8565625, 1], "raw": [1920, 1200], "hd": [1920, 1200], "large": [3840, 2400], "count": 5, "layers": 18, "regions": [[158, 275, 1708, 1200], [204, 697, 1490, 1200]]}], $=id=>document.getElementById(id), vs=[...document.querySelectorAll('video')];
+let cur,playing=false,num=0,seq=0;
+function place(){
+ const [w,h]=cur.raw, [x,y,X,Y]=cur.regions[+$('view').value]||[0,0,w,h];
+ for(const v of vs){const {clientWidth:W,clientHeight:H}=v.parentNode, s=Math.min(W/(X-x),H/(Y-y));
+ Object.assign(v.style,{width:w*s+'px',height:h*s+'px',left:(W-(X+x)*s)*.5+'px',top:(H-(Y+y)*s)*.5+'px'})}
+}
+function mark(f){num=(f+606)%606;$('slider').value=num;$('frame').textContent=String(num).padStart(3,'0')+' / 605'}
+function seek(f){playing=false;$('play').textContent='播放';mark(f);for(let v of vs){v.pause();v.currentTime=(num+.27)/60}}
+function play(){playing=true;$('play').textContent='暂停';const q=seq;for(let v of vs){v.playbackRate=+$('rate').value;v.play().catch(e=>{if(q===seq&&e.name!=='AbortError')seek(num)})}}
+function toggle(){playing?seek(num):play()}
+function select(){
+ cur=data.find(x=>x.id===location.hash.slice(1))||data[0];
+ seq++;const q=seq;playing=false;mark(0);const k=cur.id;
+ $('more').href='index.html#'+k;$('note').textContent=cur.motion+'　'+cur.note;
+ for(const el of $('tabs').children)el.setAttribute('aria-pressed',el.dataset.key===k);
+ $('view').options[1].textContent=+k<39?'鬓发与袖口':+k<40?'袖口':+k<50?'发尾':'裙摆';
+ $('view').value='0';place();
+ const urls=['Review/Previous7/'+k+'.webm','Films/'+cur.tag+'/'+cur.tag+'_watch.webm'];
+ Promise.all(vs.map((v,i)=>new Promise(resolve=>{v.pause();v.muted=true;v.onloadeddata=resolve;v.onerror=()=>{if(q===seq)$('note').textContent='未能读取视频，请解压完整预览包后使用 Edge 或 Chrome 打开。'};v.src=urls[i];v.load()}))).then(()=>{if(q===seq)play()})
+}
+for(let s of data){const el=document.createElement('button');el.textContent=s.id+'　'+s.title;el.dataset.key=s.id;el.onclick=()=>{location.hash=s.id};$('tabs').append(el)}
+$('prev').onclick=()=>seek(num-1);$('next').onclick=()=>seek(num+1);$('play').onclick=toggle;
+$('slider').oninput=e=>seek(+e.target.value);$('rate').onchange=()=>{if(playing)play()};$('view').onchange=place;
+$('bg').onchange=e=>$('pair').style.setProperty('--bg',e.target.value);
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(['ArrowLeft','ArrowRight','Space'].includes(e.code)){e.preventDefault();if(e.code==='Space')toggle();else seek(num+(e.code==='ArrowLeft'?-1:1))}};
+function tick(){if(playing){const [a,b]=vs;mark(Math.floor(b.currentTime*60)%606);
+ const delta=(a.currentTime-b.currentTime+15.15)%10.1-5.05;
+ if(!a.seeking&&a.readyState>=2&&b.readyState>=2&&Math.abs(delta)>.055)a.currentTime=b.currentTime}
+ requestAnimationFrame(tick)}
+window.onhashchange=select;select();new ResizeObserver(place).observe($('pair'));tick();
+</script></body></html>

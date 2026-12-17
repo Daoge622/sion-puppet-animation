@@ -1,0 +1,22 @@
+{
+ "crop": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 287659,
+  "delta_over_32": 466,
+  "median": 0.0,
+  "mae": 0.15248262699932907,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "body",
+  "thumb contact shadow",
+  "thumb"
+ ]
+}

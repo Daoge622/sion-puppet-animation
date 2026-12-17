@@ -1,0 +1,41 @@
+{
+ "crop": [
+  0.23404692082111436,
+  0.48302734375,
+  0.8378005865102639,
+  1
+ ],
+ "atlas": {
+  "visible": 718915,
+  "delta_over_32": 8907,
+  "median": 0.0,
+  "mae": 1.5187080531078083,
+  "p95": 2.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "elbow lock",
+  "far locks",
+  "body",
+  "flared jacket",
+  "bow",
+  "lifted lock",
+  "front lock"
+ ],
+ "blink_frame": 98,
+ "lids": [
+  [
+   826,
+   1673,
+   48,
+   59
+  ],
+  [
+   906,
+   1646,
+   74,
+   68
+  ]
+ ]
+}

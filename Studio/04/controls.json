@@ -1,0 +1,30 @@
+{
+ "wind": 1.0,
+ "cloth": 1.0,
+ "life": 1.0,
+ "blinks": [],
+ "partner": [],
+ "looks": [],
+ "accent": {
+  "head": 1.67,
+  "turn": 1.67,
+  "breath": 1.035,
+  "parts": {
+   "body": [
+    1.13,
+    1,
+    2
+   ],
+   "left tassel": [
+    1.52,
+    1,
+    2
+   ],
+   "collar lock": [
+    1.67,
+    1,
+    5
+   ]
+  }
+ }
+}

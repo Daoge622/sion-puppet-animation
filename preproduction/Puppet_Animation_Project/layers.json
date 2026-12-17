@@ -1,0 +1,594 @@
+{
+  "project": {
+    "name": "puppet_animation_v3_master",
+    "version": "3.0",
+    "canvas_width": 1024,
+    "canvas_height": 640,
+    "coordinate_origin": "top_left",
+    "coordinate_unit": "pixel",
+    "z_order_convention": "higher_value_in_front",
+    "left_right_convention": "character_perspective",
+    "base_layer_count": 13,
+    "expression_count": 3,
+    "design_philosophy": "原画保真度、人物神态与纹理连续性至上；取消冗余碎片拆分，采用 13 个高纯度无接缝基础动画层 + 3 个表情替换层。",
+    "quality_verification": {
+      "full_canvas_white_bg_mae": 0.32,
+      "full_canvas_white_bg_psnr_db": 38.99,
+      "full_canvas_black_bg_mae": 0.68,
+      "full_canvas_black_bg_psnr_db": 29.54,
+      "full_canvas_blue_bg_mae": 0.53,
+      "full_canvas_blue_bg_psnr_db": 32.31,
+      "eyes_and_bangs_mae": 1.08,
+      "eyes_and_bangs_psnr_db": 34.69,
+      "face_and_chin_mae": 0.85,
+      "face_and_chin_psnr_db": 36.09,
+      "clothing_and_ribbons_mae": 0.65,
+      "clothing_and_ribbons_psnr_db": 35.84,
+      "hair_top_and_sides_mae": 0.39,
+      "hair_top_and_sides_psnr_db": 38.24,
+      "alpha_channel_mae": 0.52,
+      "foreground_alpha_coverage_percent": 99.74,
+      "multi_bg_checked": true,
+      "zoom4x_checked": true,
+      "displacement_occlusion_passed": true
+    }
+  },
+  "layers": [
+    {
+      "id": "hair_back_flow_L",
+      "file": "hair/hair_back_flow_L.png",
+      "category": "hair",
+      "parent": "head_base",
+      "z_order": 10,
+      "pivot": {
+        "x": 395,
+        "y": 285
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "large",
+      "inpainted_occlusion": "完整连续的左侧飘散长发整体（零发束切割痕，仅在右肩后方延伸根部，可见区 100% 原图）",
+      "animation": [
+        "wind",
+        "wave_flow",
+        "secondary_motion"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 0,
+        "y_min": 247,
+        "x_max": 447,
+        "y_max": 639
+      },
+      "non_transparent_pixels": 74832
+    },
+    {
+      "id": "hair_back_main",
+      "file": "hair/hair_back_main.png",
+      "category": "hair",
+      "parent": "head_base",
+      "z_order": 15,
+      "pivot": {
+        "x": 605,
+        "y": 140
+      },
+      "suggested_bones": 5,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "medium",
+      "inpainted_occlusion": "头部、颈部及躯干后方完整连续后发底盘（Nano Banana 补绘，可见区 100% 原图）",
+      "animation": [
+        "wind",
+        "sway",
+        "head_follow"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 342,
+        "y_min": 20,
+        "x_max": 804,
+        "y_max": 639
+      },
+      "non_transparent_pixels": 227736
+    },
+    {
+      "id": "hair_back_R_tip",
+      "file": "hair/hair_back_R_tip.png",
+      "category": "hair",
+      "parent": "head_base",
+      "z_order": 18,
+      "pivot": {
+        "x": 745,
+        "y": 240
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "large",
+      "inpainted_occlusion": "100% 原图像素与原图抗锯齿发梢",
+      "animation": [
+        "wind",
+        "tip_flutter",
+        "wave_flow"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 693,
+        "y_min": 218,
+        "x_max": 900,
+        "y_max": 639
+      },
+      "non_transparent_pixels": 29111
+    },
+    {
+      "id": "hair_back_top_wisp",
+      "file": "hair/hair_back_top_wisp.png",
+      "category": "hair",
+      "parent": "head_base",
+      "z_order": 19,
+      "pivot": {
+        "x": 495,
+        "y": 85
+      },
+      "suggested_bones": 4,
+      "mesh_density": "medium",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "large",
+      "inpainted_occlusion": "100% 原图像素与原图细发丝轮廓",
+      "animation": [
+        "wind",
+        "flutter",
+        "secondary_motion"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 319,
+        "y_min": 72,
+        "x_max": 514,
+        "y_max": 247
+      },
+      "non_transparent_pixels": 2478
+    },
+    {
+      "id": "body_and_clothes",
+      "file": "body/body_and_clothes.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 25,
+      "pivot": {
+        "x": 465,
+        "y": 535
+      },
+      "suggested_bones": 8,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "cloth_softbody",
+      "motion_amplitude": "subtle",
+      "inpainted_occlusion": "完整连续的颈部、躯干、淡粉开衫、右臂泡泡袖与荷叶边袖口、领口与浅驼色内搭（零服饰拼接线；仅在垂发/红丝带/下巴遮挡隐藏区融合补绘，可见区 100% 原图）",
+      "animation": [
+        "breathing",
+        "torso_sway",
+        "arm_sway",
+        "cuff_flutter"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 85,
+        "y_min": 291,
+        "x_max": 658,
+        "y_max": 639
+      },
+      "non_transparent_pixels": 132700
+    },
+    {
+      "id": "cloth_ribbon_R",
+      "file": "clothing/cloth_ribbon_R.png",
+      "category": "clothing",
+      "parent": "cloth_ribbon_bow",
+      "z_order": 32,
+      "pivot": {
+        "x": 495,
+        "y": 415
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "large",
+      "inpainted_occlusion": "可见丝带 100% 原图，垂发跨过处无缝补全",
+      "animation": [
+        "wind",
+        "ribbon_wave",
+        "secondary_motion"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 327,
+        "y_min": 402,
+        "x_max": 510,
+        "y_max": 639
+      },
+      "non_transparent_pixels": 11486
+    },
+    {
+      "id": "cloth_ribbon_L",
+      "file": "clothing/cloth_ribbon_L.png",
+      "category": "clothing",
+      "parent": "cloth_ribbon_bow",
+      "z_order": 34,
+      "pivot": {
+        "x": 510,
+        "y": 430
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "large",
+      "inpainted_occlusion": "可见丝带 100% 原图，细发丝跨过处无缝补全",
+      "animation": [
+        "wind",
+        "ribbon_wave",
+        "secondary_motion"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 488,
+        "y_min": 422,
+        "x_max": 665,
+        "y_max": 639
+      },
+      "non_transparent_pixels": 12982
+    },
+    {
+      "id": "cloth_ribbon_bow",
+      "file": "clothing/cloth_ribbon_bow.png",
+      "category": "clothing",
+      "parent": "body_and_clothes",
+      "z_order": 36,
+      "pivot": {
+        "x": 505,
+        "y": 420
+      },
+      "suggested_bones": 2,
+      "mesh_density": "medium",
+      "deformation": "flexible_mesh",
+      "physics": "secondary_damped",
+      "motion_amplitude": "subtle",
+      "inpainted_occlusion": "胸前发丝遮挡的蝴蝶结左翼无缝补全",
+      "animation": [
+        "breathing",
+        "micro_bounce"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 446,
+        "y_min": 379,
+        "x_max": 563,
+        "y_max": 457
+      },
+      "non_transparent_pixels": 4603
+    },
+    {
+      "id": "head_face",
+      "file": "face/head_face.png",
+      "category": "face",
+      "parent": "body_and_clothes",
+      "z_order": 45,
+      "pivot": {
+        "x": 585,
+        "y": 315
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none",
+      "motion_amplitude": "subtle",
+      "inpainted_occlusion": "完整原画本尊面部、下巴、双耳、双眼与嘴巴（零眼眶白边与重影；仅被刘海厚重遮挡的额头与双眉无缝融合 Nano Banana 补绘）",
+      "animation": [
+        "head_tilt",
+        "breathing",
+        "expression_swap"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 513,
+        "y_min": 81,
+        "x_max": 743,
+        "y_max": 327
+      },
+      "non_transparent_pixels": 43295
+    },
+    {
+      "id": "hair_side_R_outer",
+      "file": "hair/hair_side_R_outer.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 55,
+      "pivot": {
+        "x": 495,
+        "y": 105
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "large",
+      "inpainted_occlusion": "100% 原画长垂发束像素（色度门控精抠，零粉衣残留）",
+      "animation": [
+        "wind",
+        "sway",
+        "secondary_motion",
+        "wave_flow"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 366,
+        "y_min": 90,
+        "x_max": 520,
+        "y_max": 558
+      },
+      "non_transparent_pixels": 19514
+    },
+    {
+      "id": "hair_side_R_inner",
+      "file": "hair/hair_side_R_inner.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 58,
+      "pivot": {
+        "x": 520,
+        "y": 115
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "medium",
+      "inpainted_occlusion": "100% 原画贴脸长垂发束与胸前细发丝一体连续",
+      "animation": [
+        "wind",
+        "sway",
+        "secondary_motion"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 442,
+        "y_min": 100,
+        "x_max": 603,
+        "y_max": 618
+      },
+      "non_transparent_pixels": 32539
+    },
+    {
+      "id": "hair_side_L_main",
+      "file": "hair/hair_side_L_main.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 62,
+      "pivot": {
+        "x": 755,
+        "y": 135
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "medium",
+      "inpainted_occlusion": "100% 原画左脸垂落主长发束",
+      "animation": [
+        "wind",
+        "sway",
+        "secondary_motion"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 624,
+        "y_min": 118,
+        "x_max": 797,
+        "y_max": 639
+      },
+      "non_transparent_pixels": 60466
+    },
+    {
+      "id": "hair_front_bangs",
+      "file": "hair/hair_front_bangs.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 66,
+      "pivot": {
+        "x": 625,
+        "y": 78
+      },
+      "suggested_bones": 9,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper",
+      "motion_amplitude": "medium",
+      "inpainted_occlusion": "完整连续的前发刘海与头顶发冠（消除刘海间切割痕与眼眶硬边横线；建议在 Blender 中绑定左/中/右 3 组各 3 段骨骼链实现柔波摇曳）",
+      "animation": [
+        "wind",
+        "bangs_sway",
+        "secondary_motion"
+      ],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 441,
+        "y_min": 20,
+        "x_max": 800,
+        "y_max": 282
+      },
+      "non_transparent_pixels": 51115
+    }
+  ],
+  "expressions": [
+    {
+      "id": "eyes_half",
+      "file": "expressions/blink/eyes_half.png",
+      "category": "blink",
+      "parent": "head_face",
+      "z_order": 48,
+      "overlay_above": "head_face",
+      "overlay_below": "hair_front_bangs",
+      "description": "双眼自然半闭过渡帧（眨眼中间态，无缝羽化叠加于 head_face 之上）",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 516,
+        "y_min": 144,
+        "x_max": 723,
+        "y_max": 317
+      }
+    },
+    {
+      "id": "eyes_closed",
+      "file": "expressions/blink/eyes_closed.png",
+      "category": "blink",
+      "parent": "head_face",
+      "z_order": 48,
+      "overlay_above": "head_face",
+      "overlay_below": "hair_front_bangs",
+      "description": "双眼自然完全闭合状态（纯净柔和弧形睫毛，已去刘海干扰）",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 516,
+        "y_min": 144,
+        "x_max": 723,
+        "y_max": 317
+      }
+    },
+    {
+      "id": "mouth_smile",
+      "file": "expressions/other/mouth_smile.png",
+      "category": "expression",
+      "parent": "head_face",
+      "z_order": 49,
+      "overlay_above": "head_face",
+      "overlay_below": "hair_front_bangs",
+      "description": "温柔微笑嘴部替换层（自带无缝肤色底直接覆盖原嘴）",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 564,
+        "y_min": 273,
+        "x_max": 599,
+        "y_max": 301
+      }
+    }
+  ]
+}

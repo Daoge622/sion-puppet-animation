@@ -1,0 +1,236 @@
+[
+  {
+    "new_file": "亮立绘1.png",
+    "new_path": "source/亮立绘1.png",
+    "matched_existing": null,
+    "sim": 0.8126
+  },
+  {
+    "new_file": "亮立绘2.png",
+    "new_path": "source/亮立绘2.png",
+    "matched_existing": null,
+    "sim": 0.8469
+  },
+  {
+    "new_file": "亮立绘3.png",
+    "new_path": "source/亮立绘3.png",
+    "matched_existing": null,
+    "sim": 0.8984
+  },
+  {
+    "new_file": "亮立绘4.png",
+    "new_path": "source/亮立绘4.png",
+    "matched_existing": null,
+    "sim": 0.9251
+  },
+  {
+    "new_file": "握爪2.png",
+    "new_path": "source/握爪2.png",
+    "matched_existing": null,
+    "sim": 0.8303
+  },
+  {
+    "new_file": "牵爪.png",
+    "new_path": "source/牵爪.png",
+    "matched_existing": null,
+    "sim": 0.8594
+  },
+  {
+    "new_file": "诗音与亮1.png",
+    "new_path": "source/诗音与亮1.png",
+    "matched_existing": "ev109b04.png",
+    "sim": 0.9983
+  },
+  {
+    "new_file": "诗音与亮2.png",
+    "new_path": "source/诗音与亮2.png",
+    "matched_existing": "ev125a01.png",
+    "sim": 0.9965
+  },
+  {
+    "new_file": "诗音与亮3.png",
+    "new_path": "source/诗音与亮3.png",
+    "matched_existing": "ev131c01.png",
+    "sim": 0.9967
+  },
+  {
+    "new_file": "诗音的爪.png",
+    "new_path": "source/诗音的爪.png",
+    "matched_existing": null,
+    "sim": 0.9048
+  },
+  {
+    "new_file": "诗音立绘1.png",
+    "new_path": "source/诗音立绘1.png",
+    "matched_existing": null,
+    "sim": 0.8505
+  },
+  {
+    "new_file": "诗音立绘10.png",
+    "new_path": "source/诗音立绘10.png",
+    "matched_existing": null,
+    "sim": 0.9438
+  },
+  {
+    "new_file": "诗音立绘11.png",
+    "new_path": "source/诗音立绘11.png",
+    "matched_existing": "ev142a02.png",
+    "sim": 0.951
+  },
+  {
+    "new_file": "诗音立绘12.png",
+    "new_path": "source/诗音立绘12.png",
+    "matched_existing": null,
+    "sim": 0.9191
+  },
+  {
+    "new_file": "诗音立绘13.png",
+    "new_path": "source/诗音立绘13.png",
+    "matched_existing": null,
+    "sim": 0.9155
+  },
+  {
+    "new_file": "诗音立绘14.png",
+    "new_path": "source/诗音立绘14.png",
+    "matched_existing": "ev007a05.png",
+    "sim": 0.9995
+  },
+  {
+    "new_file": "诗音立绘15.png",
+    "new_path": "source/诗音立绘15.png",
+    "matched_existing": null,
+    "sim": 0.8661
+  },
+  {
+    "new_file": "诗音立绘16.png",
+    "new_path": "source/诗音立绘16.png",
+    "matched_existing": null,
+    "sim": 0.8441
+  },
+  {
+    "new_file": "诗音立绘17.png",
+    "new_path": "source/诗音立绘17.png",
+    "matched_existing": "ev085a02_open.png",
+    "sim": 0.9957
+  },
+  {
+    "new_file": "诗音立绘18.png",
+    "new_path": "source/诗音立绘18.png",
+    "matched_existing": "ev153d01.png",
+    "sim": 0.9815
+  },
+  {
+    "new_file": "诗音立绘19.png",
+    "new_path": "source/诗音立绘19.png",
+    "matched_existing": null,
+    "sim": 0.8995
+  },
+  {
+    "new_file": "诗音立绘2.png",
+    "new_path": "source/诗音立绘2.png",
+    "matched_existing": null,
+    "sim": 0.9171
+  },
+  {
+    "new_file": "诗音立绘20.png",
+    "new_path": "source/诗音立绘20.png",
+    "matched_existing": null,
+    "sim": 0.9305
+  },
+  {
+    "new_file": "诗音立绘21.png",
+    "new_path": "source/诗音立绘21.png",
+    "matched_existing": "ev144a01.png",
+    "sim": 0.996
+  },
+  {
+    "new_file": "诗音立绘22.png",
+    "new_path": "source/诗音立绘22.png",
+    "matched_existing": null,
+    "sim": 0.9186
+  },
+  {
+    "new_file": "诗音立绘23.png",
+    "new_path": "source/诗音立绘23.png",
+    "matched_existing": null,
+    "sim": 0.8963
+  },
+  {
+    "new_file": "诗音立绘24.png",
+    "new_path": "source/诗音立绘24.png",
+    "matched_existing": "ev221b02_mugai_a2.png",
+    "sim": 0.999
+  },
+  {
+    "new_file": "诗音立绘25.png",
+    "new_path": "source/诗音立绘25.png",
+    "matched_existing": null,
+    "sim": 0.8923
+  },
+  {
+    "new_file": "诗音立绘26.png",
+    "new_path": "source/诗音立绘26.png",
+    "matched_existing": null,
+    "sim": 0.9282
+  },
+  {
+    "new_file": "诗音立绘3.png",
+    "new_path": "source/诗音立绘3.png",
+    "matched_existing": null,
+    "sim": 0.888
+  },
+  {
+    "new_file": "诗音立绘4.png",
+    "new_path": "source/诗音立绘4.png",
+    "matched_existing": "C003_0003_0015.png",
+    "sim": 0.9583
+  },
+  {
+    "new_file": "诗音立绘5.png",
+    "new_path": "source/诗音立绘5.png",
+    "matched_existing": "C003_0003_0015.png",
+    "sim": 0.9973
+  },
+  {
+    "new_file": "诗音立绘6.png",
+    "new_path": "source/诗音立绘6.png",
+    "matched_existing": "C013_0007_0015.png",
+    "sim": 0.9519
+  },
+  {
+    "new_file": "诗音立绘7.png",
+    "new_path": "source/诗音立绘7.png",
+    "matched_existing": "C013_0007_0015.png",
+    "sim": 0.9519
+  },
+  {
+    "new_file": "诗音立绘8.png",
+    "new_path": "source/诗音立绘8.png",
+    "matched_existing": null,
+    "sim": 0.9354
+  },
+  {
+    "new_file": "诗音立绘9.png",
+    "new_path": "source/诗音立绘9.png",
+    "matched_existing": "C013_0007_0015.png",
+    "sim": 0.9565
+  },
+  {
+    "new_file": "黄昏的安眠1.png",
+    "new_path": "source/黄昏的安眠1.png",
+    "matched_existing": null,
+    "sim": 0.8688
+  },
+  {
+    "new_file": "黄昏的安眠2.png",
+    "new_path": "source/黄昏的安眠2.png",
+    "matched_existing": null,
+    "sim": 0.8539
+  },
+  {
+    "new_file": "黄昏的安眠3.png",
+    "new_path": "source/黄昏的安眠3.png",
+    "matched_existing": "ev244b06.png",
+    "sim": 0.9951
+  }
+]

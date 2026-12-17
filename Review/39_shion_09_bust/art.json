@@ -1,0 +1,37 @@
+{
+ "crop": [
+  0.2985390625,
+  0.041725,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 209596,
+  "delta_over_32": 2685,
+  "median": 0.0,
+  "mae": 1.9942937842325235,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "backlight",
+  "body",
+  "temple"
+ ],
+ "blink_frame": 130,
+ "lids": [
+  [
+   533,
+   217,
+   83,
+   66
+  ],
+  [
+   643,
+   200,
+   84,
+   66
+  ]
+ ]
+}

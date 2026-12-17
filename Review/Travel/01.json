@@ -1,0 +1,125 @@
+{
+ "quiet": {
+  "body": {
+   "range": 62.9,
+   "times": [
+    103,
+    15
+   ],
+   "coord": [
+    684.0,
+    592.0
+   ],
+   "typical": 17.23
+  },
+  "long upper hook": {
+   "range": 173.27,
+   "times": [
+    119,
+    40
+   ],
+   "coord": [
+    776.0,
+    588.0
+   ],
+   "typical": 69.54
+  },
+  "warm satin": {
+   "range": 31.81,
+   "times": [
+    120,
+    18
+   ],
+   "coord": [
+    168.0,
+    516.0
+   ],
+   "typical": 19.82
+  },
+  "loose left locks": {
+   "range": 66.14,
+   "times": [
+    48,
+    134
+   ],
+   "coord": [
+    148.0,
+    512.0
+   ],
+   "typical": 40.8
+  }
+ },
+ "active": {
+  "body": {
+   "range": 67.89,
+   "times": [
+    100,
+    13
+   ],
+   "coord": [
+    684.0,
+    592.0
+   ],
+   "typical": 19.24
+  },
+  "long upper hook": {
+   "range": 198.35,
+   "times": [
+    120,
+    42
+   ],
+   "coord": [
+    776.0,
+    588.0
+   ],
+   "typical": 80.6
+  },
+  "warm satin": {
+   "range": 39.9,
+   "times": [
+    121,
+    19
+   ],
+   "coord": [
+    168.0,
+    516.0
+   ],
+   "typical": 25.0
+  },
+  "loose left locks": {
+   "range": 87.18,
+   "times": [
+    48,
+    122
+   ],
+   "coord": [
+    148.0,
+    512.0
+   ],
+   "typical": 54.63
+  }
+ },
+ "area": [
+  [
+   0.4264,
+   1.8902,
+   "body"
+  ],
+  [
+   0.6202,
+   1.4259,
+   "long upper hook"
+  ],
+  [
+   0.8791,
+   1.2323,
+   "warm satin"
+  ],
+  [
+   0.7949,
+   1.3251,
+   "loose left locks"
+  ]
+ ],
+ "arm": 0.001
+}

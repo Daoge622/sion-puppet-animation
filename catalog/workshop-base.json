@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Sion_Next.zip",
+  "sha256": "c26f181cd73812c46b43cac695b4b001ae0276e9166b514bf7ff2b9ae78a4161",
+  "size": 84691,
+  "path": "Sion_Next.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Sion_Studio_52.zip",
+  "sha256": "213de5c8fba3acd5f70c885410ad7eed375da1d16070344ba01e35f272000ba6",
+  "size": 166193116,
+  "path": "Sion_Studio_52.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Sion_Studio_32.zip",
+  "sha256": "4b14fa94145a816aca50f4e3d726952490c7e7454dd90d4ed4d0f2f9b609e8e2",
+  "size": 123883258,
+  "path": "Sion_Studio_32.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Afterglow_Source.zip",
+  "sha256": "38f7ccbb9e57f953c9dc5cba8ffa755c36c67db87059ed45fa75e9dddde27da6",
+  "size": 15810376,
+  "path": "prototypes/Afterglow_Source.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Arc_Source.zip",
+  "sha256": "d1ccd981184d312caad232be64682a5abdf0f31dd7228220ec00937f2fc07547",
+  "size": 20743705,
+  "path": "prototypes/Arc_Source.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Gust_Source.zip",
+  "sha256": "9feec2002c51043ecc7c2e6742ecf1d33df75250634ff433a7ec0bc1fce1cd20",
+  "size": 8129284,
+  "path": "prototypes/Gust_Source.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Reed_compare.webm",
+  "sha256": "dfa02d473afe6d23319abc3e8c15122597fd7ff42b391289a37ae9497d316207",
+  "size": 15822757,
+  "path": "prototypes/Reed_compare.webm",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Reed_mesh.webm",
+  "sha256": "39d376edceedf8bb136ac9366858ec15f794688c4298d08b9576465c340c4878",
+  "size": 34289949,
+  "path": "prototypes/Reed_mesh.webm",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Reed_Source.zip",
+  "sha256": "18775228fc860f60fa9a6239a1cd0611aacc4baed9017ba476a133982b3017c0",
+  "size": 19403423,
+  "path": "prototypes/Reed_Source.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Reed_watch.webm",
+  "sha256": "5c9bbf2657e0524ec2d351a4c75e9a724327cf829992fe8347dd8c4521ebc913",
+  "size": 17517680,
+  "path": "prototypes/Reed_watch.webm",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Sion_Workflow.zip",
+  "sha256": "81723087f22509eb8fb40f1070ec5dc1c1affb3f098e8a65568cb875efbbdf29",
+  "size": 71240774,
+  "path": "prototypes/Sion_Workflow.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Puppet_Animation_Project.zip",
+  "sha256": "2c7cfd3052295b663f577c1164877ebb3ef49983fbe93ef7ba6b4cf544a740eb",
+  "size": 5199160,
+  "path": "preproduction/Puppet_Animation_Project.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "Layer_Packages_52.zip",
+  "sha256": "e3380d24345028b4c953c924557263e3987e63af1c7e288a75e3ebfb34632ae7",
+  "size": 231089962,
+  "path": "Layers/Layer_Packages_52.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ },
+ {
+  "name": "sion-puppet.zip",
+  "sha256": "6a3c8d9dfc614354ae14f1c51ea572a0156f2eb64c9fe1a51ed62dc49fae94e4",
+  "size": 195194668,
+  "path": "workflow/sion-puppet.zip",
+  "tag": "workshop-v1",
+  "encoding": "copy"
+ }
+]

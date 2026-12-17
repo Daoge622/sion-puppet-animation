@@ -1,0 +1,56 @@
+{
+ "肩臂": {
+  "peak": 204,
+  "width": 1024.0,
+  "points": [
+   [
+    392.0,
+    420.0
+   ],
+   [
+    392.0,
+    476.0
+   ],
+   [
+    456.0,
+    472.0
+   ],
+   [
+    504.0,
+    464.0
+   ],
+   [
+    484.0,
+    516.0
+   ]
+  ],
+  "max_offset": 3.342,
+  "max_length_change": 5.255,
+  "frame": 198,
+  "travel": 14.148,
+  "surface": "body"
+ },
+ "支撑脚": {
+  "peak": 0,
+  "width": 1024.0,
+  "points": [
+   [
+    476.0,
+    1288.0
+   ],
+   [
+    492.0,
+    1324.0
+   ],
+   [
+    464.0,
+    1352.0
+   ]
+  ],
+  "max_offset": 0.0,
+  "max_length_change": 0.0,
+  "frame": 0,
+  "travel": 0.0,
+  "surface": "tucked shoe and supporting foot"
+ }
+}

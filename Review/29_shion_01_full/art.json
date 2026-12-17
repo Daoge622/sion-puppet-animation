@@ -1,0 +1,41 @@
+{
+ "crop": [
+  0,
+  0.038892578125,
+  1,
+  0.956224609375
+ ],
+ "atlas": {
+  "visible": 519883,
+  "delta_over_32": 397,
+  "median": 0.0,
+  "mae": 0.10474472140847076,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "long return and flyaways",
+  "tucked shoe and supporting foot",
+  "body",
+  "taffeta bow",
+  "temple lock across wrist",
+  "slender parallel lock",
+  "left sweep"
+ ],
+ "blink_frame": 82,
+ "lids": [
+  [
+   374,
+   280,
+   51,
+   51
+  ],
+  [
+   430,
+   240,
+   75,
+   65
+  ]
+ ]
+}

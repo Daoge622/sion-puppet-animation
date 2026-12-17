@@ -1,0 +1,67 @@
+{
+ "quiet": {
+  "body": {
+   "range": 8.51,
+   "times": [
+    140,
+    454
+   ],
+   "coord": [
+    676.0,
+    120.0
+   ],
+   "typical": 6.42
+  },
+  "outward sweep": {
+   "range": 69.75,
+   "times": [
+    37,
+    533
+   ],
+   "coord": [
+    232.0,
+    636.0
+   ],
+   "typical": 45.15
+  }
+ },
+ "active": {
+  "body": {
+   "range": 9.35,
+   "times": [
+    139,
+    453
+   ],
+   "coord": [
+    676.0,
+    120.0
+   ],
+   "typical": 6.97
+  },
+  "outward sweep": {
+   "range": 69.75,
+   "times": [
+    37,
+    533
+   ],
+   "coord": [
+    232.0,
+    636.0
+   ],
+   "typical": 45.15
+  }
+ },
+ "area": [
+  [
+   0.8888,
+   1.1129,
+   "body"
+  ],
+  [
+   0.8352,
+   1.3505,
+   "outward sweep"
+  ]
+ ],
+ "arm": 0.005
+}

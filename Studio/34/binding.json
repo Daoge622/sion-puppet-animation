@@ -1,0 +1,109 @@
+{
+ "canvas": [
+  1024,
+  640
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/hair/hair_back_main.png",
+   "id": "hair_back_main",
+   "z": 12,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    494,
+    7,
+    1024,
+    640
+   ],
+   "pivot_hint": {
+    "x": 758,
+    "y": 133
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/hair/hair_back_strands.png",
+   "id": "hair_back_strands",
+   "z": 18,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    494,
+    215,
+    1024,
+    639
+   ],
+   "pivot_hint": {
+    "x": 758,
+    "y": 299
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/body/body_and_clothes.png",
+   "id": "body_and_clothes",
+   "z": 26,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    595,
+    190,
+    960,
+    640
+   ],
+   "pivot_hint": {
+    "x": 777,
+    "y": 279
+   }
+  },
+  {
+   "file": "part_003.png",
+   "source": "layers/clothing/cloth_skirt_or_coat.png",
+   "id": "cloth_skirt_or_coat",
+   "z": 34,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    594,
+    272,
+    961,
+    640
+   ],
+   "pivot_hint": {
+    "x": 777,
+    "y": 345
+   }
+  },
+  {
+   "file": "part_004.png",
+   "source": "layers/clothing/accessories_ribbon.png",
+   "id": "accessories_ribbon",
+   "z": 44,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    717,
+    313,
+    755,
+    345
+   ],
+   "pivot_hint": {
+    "x": 735,
+    "y": 319
+   }
+  }
+ ],
+ "expressions": []
+}

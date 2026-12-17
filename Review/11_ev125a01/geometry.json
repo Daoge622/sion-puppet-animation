@@ -1,0 +1,51 @@
+{
+  "neutral_mae": [
+    0.0316009521484375,
+    0.03050079382956028,
+    0.02924499474465847,
+    0.03405303880572319
+  ],
+  "changed_pixels": 229,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.519,
+        1.8917
+      ],
+      "area_ink": [
+        0.6537,
+        1.3549
+      ],
+      "peak_step": 0.341,
+      "seam": 0.036
+    },
+    {
+      "part": "left tips",
+      "area_all": [
+        0.3675,
+        1.5882
+      ],
+      "area_ink": [
+        0.4697,
+        1.4829
+      ],
+      "peak_step": 0.904,
+      "seam": 0.509
+    },
+    {
+      "part": "legs behind pleats",
+      "area_all": [
+        1.0,
+        1.0
+      ],
+      "area_ink": [
+        1.0,
+        1.0
+      ],
+      "peak_step": 0,
+      "seam": 0.0
+    }
+  ],
+  "max_loop_error": 0
+}

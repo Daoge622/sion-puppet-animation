@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>诗音 · 摆幅对照</title>
+<style>
+*{box-sizing:border-box}
+body{background:#1c1a23;color:#f2edf3;margin:0;font:15px system-ui,"Microsoft YaHei",sans-serif}
+main{margin:auto;max-width:1856px;padding:3vh 3vw}
+header,nav,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:2vh}
+h1{font-size:19px;font-weight:500;letter-spacing:.06em;margin:0}
+button{background:#312e3b;color:inherit;border:none;padding:.65em 1em;border-radius:6px;cursor:pointer;font:inherit}
+button:hover{background:#474255}
+button[aria-pressed=true]{background:#ebc2c9;color:#2e202b}
+video{display:block;width:100%;height:68vh;object-fit:contain;cursor:pointer}
+footer{margin-top:1.8vh}
+input{flex:1;min-width:120px;accent-color:#ebc2c9}
+output{font-variant-numeric:tabular-nums}
+p{color:#c9c0ce;line-height:1.65;font-size:14px}
+</style>
+<main>
+<header><h1>诗音　/　摆幅测试 04</h1><nav>
+<button data-file="compare">同屏对照</button><button data-file="watch">单看人物</button><button data-file="mesh">形变网格</button>
+</nav></header>
+<video muted loop autoplay playsinline aria-label="诗音二维动画"></video>
+<footer>
+<button id="toggle">暂停</button><input type="range" min="0" max="605" value="0" aria-label="帧号">
+<output>000 / 605</output>
+<button data-rate="0.25">¼×</button><button data-rate="0.5">½×</button><button data-rate="1" aria-pressed="true">1×</button>
+</footer>
+<p id="info"></p>
+</main>
+<script>
+const $=s=>document.querySelector(s),v=$('video'),bar=$('input'),btn=$('#toggle')
+let speed=1
+function show(b){
+ const pos=v.currentTime, play=!v.src||!v.paused
+ const name=b.dataset.file
+ document.querySelectorAll('[data-file]').forEach(t=>t.setAttribute('aria-pressed',t===b))
+ $('#info').textContent=({compare:'左侧为你的旧作局部，右侧为本次透明测试。先看胸前卷发换向，再看两侧袖口与丝带。',watch:'固定镜头，人物透明。页面底色只用于查看轮廓。',mesh:'橙色标记胸前卷发，青色网格显示其他部件的形变。'})[name]+'　空格播放或暂停，方向键逐帧查看。'
+ v.autoplay=play
+ v.onloadedmetadata=()=>{v.playbackRate=speed;v.currentTime=pos;if(play)v.play().catch(()=>{})}
+ v.src='Reed_'+name+'.webm'
+}
+v.onerror=()=>{$('#info').textContent='请使用支持 VP9 的浏览器，并将网页和三份 Reed_*.webm 放在同一目录。'}
+document.querySelectorAll('[data-file]').forEach(b=>b.onclick=()=>show(b))
+document.querySelectorAll('[data-rate]').forEach(b=>b.onclick=()=>{
+ v.playbackRate=speed=+b.dataset.rate
+ document.querySelectorAll('[data-rate]').forEach(t=>t.setAttribute('aria-pressed',t===b))
+})
+v.onplay=()=>btn.textContent='暂停'
+v.onpause=()=>btn.textContent='播放'
+v.onclick=btn.onclick=()=>v.paused?v.play():v.pause()
+function seek(n){v.pause();bar.value=(n+606)%606;v.currentTime=(+bar.value+.25)/60}
+bar.oninput=()=>seek(+bar.value)
+document.onkeydown=e=>{
+ if(e.code==='Space'){e.preventDefault();btn.click()}
+ if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();seek(+bar.value+(e.code==='ArrowLeft'?-1:1))}
+}
+function tick(){
+ if(!v.paused)bar.value=Math.floor(v.currentTime*60)
+ $('output').textContent=bar.value.padStart(3,'0')+' / 605'
+ requestAnimationFrame(tick)
+}
+show($('[data-file]'));tick()
+</script></html>

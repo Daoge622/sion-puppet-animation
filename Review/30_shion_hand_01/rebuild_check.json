@@ -1,0 +1,22 @@
+{
+  "30_shion_hand_01_4K.mov": {
+    "standalone": "771e3cfe5ba10d147c3d9861eead97d5820d42138282c5ec72a3d2853381a524",
+    "main": "771e3cfe5ba10d147c3d9861eead97d5820d42138282c5ec72a3d2853381a524"
+  },
+  "30_shion_hand_01_HD.mov": {
+    "standalone": "8fd64e6f9267b018b57b839ad4d6f3fa90ca11b8803dc38c6d3ba45ce79794ca",
+    "main": "8fd64e6f9267b018b57b839ad4d6f3fa90ca11b8803dc38c6d3ba45ce79794ca"
+  },
+  "30_shion_hand_01_mesh.webm": {
+    "standalone": "cfd40b3d2bb2f8ea7c6cde8a1ab7841f6afab0f1e7cd174af1e3879c7e68c0a3",
+    "main": "aeee5a48429eac5a5752e91c6f9b962ddb5b00a766009cf3b1de8875a93dd657",
+    "standalone_yuva": "SHA256=2f8623ed426c96cbce4ea3826c7aadf368083b131a59ece9e5e3aadb3a5dcdba",
+    "main_yuva": "SHA256=2f8623ed426c96cbce4ea3826c7aadf368083b131a59ece9e5e3aadb3a5dcdba"
+  },
+  "30_shion_hand_01_watch.webm": {
+    "standalone": "78a09ac58ffea9104ecb670de9cd396a27244bb9f9ea29a7039a82218eac40e5",
+    "main": "6ade91d4261aa1a1e7b0e411fc0baa372c5cacf85a902652dc26d60457a603d0",
+    "standalone_yuva": "SHA256=6b130965521d7d9c9dec002a9f9257d61935da49614e56bd0abd242a7ea0cc3d",
+    "main_yuva": "SHA256=6b130965521d7d9c9dec002a9f9257d61935da49614e56bd0abd242a7ea0cc3d"
+  }
+}

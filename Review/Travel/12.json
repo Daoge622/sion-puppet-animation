@@ -1,0 +1,96 @@
+{
+ "quiet": {
+  "body": {
+   "range": 98.77,
+   "times": [
+    498,
+    407
+   ],
+   "coord": [
+    1023.0,
+    516.0
+   ],
+   "typical": 36.51
+  },
+  "headdress tails": {
+   "range": 49.53,
+   "times": [
+    24,
+    532
+   ],
+   "coord": [
+    132.0,
+    390.0
+   ],
+   "typical": 36.42
+  },
+  "neck silk": {
+   "range": 22.15,
+   "times": [
+    123,
+    7
+   ],
+   "coord": [
+    483.0,
+    312.0
+   ],
+   "typical": 12.84
+  }
+ },
+ "active": {
+  "body": {
+   "range": 112.18,
+   "times": [
+    498,
+    407
+   ],
+   "coord": [
+    1023.0,
+    516.0
+   ],
+   "typical": 40.85
+  },
+  "headdress tails": {
+   "range": 61.03,
+   "times": [
+    24,
+    532
+   ],
+   "coord": [
+    132.0,
+    390.0
+   ],
+   "typical": 46.98
+  },
+  "neck silk": {
+   "range": 24.88,
+   "times": [
+    125,
+    9
+   ],
+   "coord": [
+    483.0,
+    312.0
+   ],
+   "typical": 14.25
+  }
+ },
+ "area": [
+  [
+   0.4357,
+   1.8111,
+   "body"
+  ],
+  [
+   0.409,
+   1.5128,
+   "headdress tails"
+  ],
+  [
+   0.5184,
+   1.3248,
+   "neck silk"
+  ]
+ ],
+ "arm": 0.004
+}

@@ -1,0 +1,64 @@
+{
+  "neutral_mae": [
+    0.0158538818359375,
+    0.03071441687643528,
+    0.04074249416589737,
+    0.0003829956112895161
+  ],
+  "changed_pixels": 47,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.7561,
+        1.2777
+      ],
+      "area_ink": [
+        0.812,
+        1.1672
+      ],
+      "peak_step": 0.11,
+      "seam": 0.039
+    },
+    {
+      "part": "loose fringe",
+      "area_all": [
+        0.2456,
+        1.9315
+      ],
+      "area_ink": [
+        0.5706,
+        1.9009
+      ],
+      "peak_step": 0.481,
+      "seam": 0.268
+    },
+    {
+      "part": "temple on cheek",
+      "area_all": [
+        0.7968,
+        1.1323
+      ],
+      "area_ink": [
+        0.9301,
+        1.0851
+      ],
+      "peak_step": 0.306,
+      "seam": 0.159
+    },
+    {
+      "part": "on the collar",
+      "area_all": [
+        0.7096,
+        1.4616
+      ],
+      "area_ink": [
+        0.7096,
+        1.4616
+      ],
+      "peak_step": 0.157,
+      "seam": 0.092
+    }
+  ],
+  "max_loop_error": 0
+}

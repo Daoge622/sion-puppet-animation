@@ -1,0 +1,513 @@
+{
+  "project": {
+    "name": "ev131c01_puppet_v6",
+    "source_cn_name": "诗音与亮3.png",
+    "canvas_width": 1024,
+    "canvas_height": 640,
+    "base_layer_count": 17,
+    "white_bg_mae": 0.88,
+    "white_bg_psnr_db": 32.2
+  },
+  "layers": [
+    {
+      "id": "boy_body_torso",
+      "file": "char_boy/boy_body_torso.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 8,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 123,
+        "y_min": 180,
+        "x_max": 754,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 438,
+        "y": 271
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "boy_head_face",
+      "file": "char_boy/boy_head_face.png",
+      "category": "face",
+      "parent": "boy_body_torso",
+      "z_order": 14,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 640,
+        "y_min": 27,
+        "x_max": 821,
+        "y_max": 242
+      },
+      "pivot": {
+        "x": 730,
+        "y": 70
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "boy_hair",
+      "file": "char_boy/boy_hair.png",
+      "category": "hair",
+      "parent": "boy_head_face",
+      "z_order": 18,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 645,
+        "y_min": 4,
+        "x_max": 841,
+        "y_max": 197
+      },
+      "pivot": {
+        "x": 743,
+        "y": 42
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "girl_hair_back",
+      "file": "char_girl/girl_hair_back.png",
+      "category": "hair",
+      "parent": "girl_head_base",
+      "z_order": 24,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 45,
+        "y_min": 175,
+        "x_max": 652,
+        "y_max": 537
+      },
+      "pivot": {
+        "x": 348,
+        "y": 247
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "girl_body_dress",
+      "file": "char_girl/girl_body_dress.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 30,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 0,
+        "y_min": 247,
+        "x_max": 573,
+        "y_max": 638
+      },
+      "pivot": {
+        "x": 286,
+        "y": 325
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_skirt_flow",
+      "file": "char_girl/girl_skirt_flow.png",
+      "category": "clothing",
+      "parent": "girl_body_dress",
+      "z_order": 34,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 1,
+        "y_min": 264,
+        "x_max": 411,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 206,
+        "y": 339
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "girl_head_base",
+      "file": "char_girl/girl_head_base.png",
+      "category": "face",
+      "parent": "girl_body_dress",
+      "z_order": 42,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 45,
+        "y_min": 175,
+        "x_max": 651,
+        "y_max": 534
+      },
+      "pivot": {
+        "x": 348,
+        "y": 246
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eye_R_white",
+      "file": "eyes/girl_eye_R_white.png",
+      "category": "eyes",
+      "parent": "girl_head_base",
+      "z_order": 45,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 419,
+        "y_min": 197,
+        "x_max": 505,
+        "y_max": 277
+      },
+      "pivot": {
+        "x": 462,
+        "y": 213
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eye_L_white",
+      "file": "eyes/girl_eye_L_white.png",
+      "category": "eyes",
+      "parent": "girl_head_base",
+      "z_order": 45,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 521,
+        "y_min": 355,
+        "x_max": 605,
+        "y_max": 427
+      },
+      "pivot": {
+        "x": 563,
+        "y": 369
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eye_R_iris",
+      "file": "eyes/girl_eye_R_iris.png",
+      "category": "eyes",
+      "parent": "girl_eye_R_white",
+      "z_order": 46,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 424,
+        "y_min": 199,
+        "x_max": 492,
+        "y_max": 275
+      },
+      "pivot": {
+        "x": 458,
+        "y": 214
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eye_L_iris",
+      "file": "eyes/girl_eye_L_iris.png",
+      "category": "eyes",
+      "parent": "girl_eye_L_white",
+      "z_order": 46,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 530,
+        "y_min": 365,
+        "x_max": 596,
+        "y_max": 426
+      },
+      "pivot": {
+        "x": 563,
+        "y": 377
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eye_R_lids",
+      "file": "eyes/girl_eye_R_lids.png",
+      "category": "eyes",
+      "parent": "girl_head_base",
+      "z_order": 47,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 418,
+        "y_min": 197,
+        "x_max": 508,
+        "y_max": 278
+      },
+      "pivot": {
+        "x": 463,
+        "y": 213
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eye_L_lids",
+      "file": "eyes/girl_eye_L_lids.png",
+      "category": "eyes",
+      "parent": "girl_head_base",
+      "z_order": 47,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 520,
+        "y_min": 353,
+        "x_max": 607,
+        "y_max": 430
+      },
+      "pivot": {
+        "x": 563,
+        "y": 368
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eyebrow_R",
+      "file": "face/girl_eyebrow_R.png",
+      "category": "face",
+      "parent": "girl_head_base",
+      "z_order": 48,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 517,
+        "y_min": 183,
+        "x_max": 552,
+        "y_max": 230
+      },
+      "pivot": {
+        "x": 534,
+        "y": 192
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_eyebrow_L",
+      "file": "face/girl_eyebrow_L.png",
+      "category": "face",
+      "parent": "girl_head_base",
+      "z_order": 48,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 609,
+        "y_min": 327,
+        "x_max": 635,
+        "y_max": 393
+      },
+      "pivot": {
+        "x": 622,
+        "y": 340
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_hair_front",
+      "file": "char_girl/girl_hair_front.png",
+      "category": "hair",
+      "parent": "girl_head_base",
+      "z_order": 54,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 471,
+        "y_min": 200,
+        "x_max": 651,
+        "y_max": 372
+      },
+      "pivot": {
+        "x": 561,
+        "y": 234
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "boy_arm_front",
+      "file": "char_boy/boy_arm_front.png",
+      "category": "clothing",
+      "parent": "boy_body_torso",
+      "z_order": 64,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 290,
+        "y_min": 208,
+        "x_max": 755,
+        "y_max": 454
+      },
+      "pivot": {
+        "x": 522,
+        "y": 257
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "eyes_closed",
+      "file": "expressions/blink/eyes_closed.png",
+      "z_order": 50
+    }
+  ]
+}

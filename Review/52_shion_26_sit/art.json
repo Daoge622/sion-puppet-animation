@@ -1,0 +1,39 @@
+{
+ "crop": [
+  0.078984375,
+  0.1998125,
+  0.8565625,
+  1
+ ],
+ "atlas": {
+  "visible": 599448,
+  "delta_over_32": 11514,
+  "median": 0.0,
+  "mae": 2.832866236937983,
+  "p95": 7.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "body",
+  "temple fan",
+  "back sweep",
+  "outer arc",
+  "cuff ringlet"
+ ],
+ "blink_frame": 145,
+ "lids": [
+  [
+   848,
+   468,
+   92,
+   96
+  ],
+  [
+   975,
+   507,
+   104,
+   93
+  ]
+ ]
+}

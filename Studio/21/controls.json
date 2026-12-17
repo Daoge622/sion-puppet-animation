@@ -1,0 +1,50 @@
+{
+ "wind": 1,
+ "cloth": 1,
+ "life": 1,
+ "blinks": [],
+ "partner": [],
+ "looks": [],
+ "accent": {
+  "head": 1.32,
+  "turn": 1.44,
+  "parts": {
+   "body": [
+    1.24,
+    1,
+    3
+   ],
+   "over the bow": [
+    1.16,
+    1,
+    3
+   ],
+   "fine cheek curl": [
+    1.22,
+    1,
+    2
+   ],
+   "thread of light": [
+    1.27,
+    1,
+    0
+   ],
+   "rim wisp": [
+    1.12,
+    1,
+    3
+   ],
+   "amber wisp": [
+    1.13,
+    1,
+    3
+   ],
+   "sunlit thread": [
+    1.23,
+    1,
+    2
+   ]
+  }
+ },
+ "edge_stream": true
+}

@@ -1,0 +1,154 @@
+{
+ "quiet": {
+  "body": {
+   "range": 53.89,
+   "times": [
+    355,
+    458
+   ],
+   "coord": [
+    888.0,
+    444.0
+   ],
+   "typical": 36.05
+  },
+  "outside golden point": {
+   "range": 92.11,
+   "times": [
+    246,
+    361
+   ],
+   "coord": [
+    352.0,
+    400.0
+   ],
+   "typical": 51.86
+  },
+  "split point": {
+   "range": 75.12,
+   "times": [
+    366,
+    245
+   ],
+   "coord": [
+    380.0,
+    376.0
+   ],
+   "typical": 48.21
+  },
+  "wide third sweep": {
+   "range": 59.84,
+   "times": [
+    368,
+    244
+   ],
+   "coord": [
+    452.0,
+    368.0
+   ],
+   "typical": 46.99
+  },
+  "amber interior point": {
+   "range": 53.39,
+   "times": [
+    368,
+    243
+   ],
+   "coord": [
+    428.0,
+    320.0
+   ],
+   "typical": 43.24
+  }
+ },
+ "active": {
+  "body": {
+   "range": 59.8,
+   "times": [
+    356,
+    458
+   ],
+   "coord": [
+    888.0,
+    444.0
+   ],
+   "typical": 39.02
+  },
+  "outside golden point": {
+   "range": 112.43,
+   "times": [
+    246,
+    362
+   ],
+   "coord": [
+    352.0,
+    400.0
+   ],
+   "typical": 57.88
+  },
+  "split point": {
+   "range": 88.29,
+   "times": [
+    247,
+    360
+   ],
+   "coord": [
+    380.0,
+    376.0
+   ],
+   "typical": 52.12
+  },
+  "wide third sweep": {
+   "range": 73.4,
+   "times": [
+    367,
+    245
+   ],
+   "coord": [
+    468.0,
+    368.0
+   ],
+   "typical": 50.31
+  },
+  "amber interior point": {
+   "range": 62.52,
+   "times": [
+    362,
+    244
+   ],
+   "coord": [
+    460.0,
+    324.0
+   ],
+   "typical": 46.36
+  }
+ },
+ "area": [
+  [
+   0.4212,
+   1.8514,
+   "body"
+  ],
+  [
+   0.8866,
+   1.1312,
+   "outside golden point"
+  ],
+  [
+   0.8814,
+   1.2565,
+   "split point"
+  ],
+  [
+   0.8563,
+   1.2306,
+   "wide third sweep"
+  ],
+  [
+   0.672,
+   1.6035,
+   "amber interior point"
+  ]
+ ],
+ "arm": 0.469
+}

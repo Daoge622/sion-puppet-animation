@@ -1,0 +1,188 @@
+{
+  "project": {
+    "name": "shion_22_back_puppet_v6",
+    "source_cn_name": "诗音立绘22.png",
+    "canvas_width": 1024,
+    "canvas_height": 640,
+    "base_layer_count": 6,
+    "white_bg_mae": 0.64,
+    "white_bg_psnr_db": 33.55
+  },
+  "layers": [
+    {
+      "id": "base_detail_patch",
+      "file": "body/base_detail_patch.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 4,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 486,
+        "y_min": 169,
+        "x_max": 560,
+        "y_max": 225
+      },
+      "pivot": {
+        "x": 523,
+        "y": 180
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "hair_back_main",
+      "file": "hair/hair_back_main.png",
+      "category": "hair",
+      "parent": "root",
+      "z_order": 12,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 188,
+        "y_min": 51,
+        "x_max": 1023,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 605,
+        "y": 168
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "hair_back_strands",
+      "file": "hair/hair_back_strands.png",
+      "category": "hair",
+      "parent": "hair_back_main",
+      "z_order": 18,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 188,
+        "y_min": 134,
+        "x_max": 1023,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 605,
+        "y": 235
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "body_and_clothes",
+      "file": "body/body_and_clothes.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 26,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 448,
+        "y_min": 218,
+        "x_max": 823,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 635,
+        "y": 302
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "cloth_skirt_or_coat",
+      "file": "clothing/cloth_skirt_or_coat.png",
+      "category": "clothing",
+      "parent": "body_and_clothes",
+      "z_order": 34,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 449,
+        "y_min": 328,
+        "x_max": 822,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 635,
+        "y": 390
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "accessories_ribbon",
+      "file": "clothing/accessories_ribbon.png",
+      "category": "clothing",
+      "parent": "hair_back_main",
+      "z_order": 44,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 448,
+        "y_min": 418,
+        "x_max": 575,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 511,
+        "y": 462
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    }
+  ],
+  "expressions": []
+}

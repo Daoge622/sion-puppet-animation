@@ -1,0 +1,69 @@
+{
+ "canvas": [
+  1024,
+  640
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/body/hand_bg_arm.png",
+   "id": "hand_bg_arm",
+   "z": 15,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    0,
+    5,
+    691,
+    442
+   ],
+   "pivot_hint": {
+    "x": 345,
+    "y": 92
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/body/hand_fg_arm.png",
+   "id": "hand_fg_arm",
+   "z": 35,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    279,
+    147,
+    1023,
+    640
+   ],
+   "pivot_hint": {
+    "x": 650,
+    "y": 245
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/clothing/sleeve_cuff.png",
+   "id": "sleeve_cuff",
+   "z": 50,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    0,
+    4,
+    1024,
+    640
+   ],
+   "pivot_hint": {
+    "x": 511,
+    "y": 131
+   }
+  }
+ ],
+ "use": "Source inventory. Runtime layer masks and draw order are defined in choreography.py."
+}

@@ -1,0 +1,116 @@
+{
+  "neutral_mae": [
+    0.242970272898674,
+    0.29279786348342896,
+    0.28226011991500854,
+    0.10505523532629013
+  ],
+  "changed_pixels": 2089,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.3945,
+        1.8995
+      ],
+      "area_ink": [
+        0.4043,
+        1.8995
+      ],
+      "peak_step": 0.767,
+      "seam": 0.435
+    },
+    {
+      "part": "red ribbon",
+      "area_all": [
+        0.8401,
+        1.2236
+      ],
+      "area_ink": [
+        0.8608,
+        1.2051
+      ],
+      "peak_step": 0.437,
+      "seam": 0.028
+    },
+    {
+      "part": "rose streamer",
+      "area_all": [
+        0.4014,
+        1.2897
+      ],
+      "area_ink": [
+        0.4907,
+        1.0665
+      ],
+      "peak_step": 0.441,
+      "seam": 0.092
+    },
+    {
+      "part": "curl shade",
+      "area_all": [
+        0.4355,
+        2.1269
+      ],
+      "area_ink": [
+        0.4391,
+        2.1269
+      ],
+      "peak_step": 3.123,
+      "seam": 0.688
+    },
+    {
+      "part": "painted curl",
+      "area_all": [
+        0.4,
+        2.1269
+      ],
+      "area_ink": [
+        0.4391,
+        2.1269
+      ],
+      "peak_step": 3.123,
+      "seam": 0.688
+    },
+    {
+      "part": "long sweep",
+      "area_all": [
+        0.6225,
+        1.3351
+      ],
+      "area_ink": [
+        0.6225,
+        1.334
+      ],
+      "peak_step": 1.481,
+      "seam": 0.823
+    },
+    {
+      "part": "crown wisp",
+      "area_all": [
+        0.4185,
+        1.377
+      ],
+      "area_ink": [
+        0.7763,
+        1.1071
+      ],
+      "peak_step": 1.101,
+      "seam": 0.414
+    },
+    {
+      "part": "long undersweep",
+      "area_all": [
+        0.2699,
+        1.4496
+      ],
+      "area_ink": [
+        0.5469,
+        1.4496
+      ],
+      "peak_step": 0.657,
+      "seam": 0.374
+    }
+  ],
+  "max_loop_error": 0
+}

@@ -1,0 +1,25 @@
+{
+ "crop": [
+  0.167423828125,
+  0.078815625,
+  0.700740234375,
+  0.988371875
+ ],
+ "atlas": {
+  "visible": 131414,
+  "delta_over_32": 1225,
+  "median": 0.0,
+  "mae": 1.6680566758488442,
+  "p95": 3.0,
+  "excludes_rock": true
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "body",
+  "fine backlit strands",
+  "shoulder and nape",
+  "temple loop",
+  "arched back lock",
+  "silvery outer tip"
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "quiet": {
+  "body": {
+   "range": 37.42,
+   "times": [
+    320,
+    40
+   ],
+   "coord": [
+    944.0,
+    384.0
+   ],
+   "typical": 6.78
+  },
+  "forelock over the collar": {
+   "range": 10.65,
+   "times": [
+    551,
+    48
+   ],
+   "coord": [
+    676.0,
+    636.0
+   ],
+   "typical": 6.87
+  },
+  "forelock": {
+   "range": 40.68,
+   "times": [
+    23,
+    112
+   ],
+   "coord": [
+    60.0,
+    636.0
+   ],
+   "typical": 30.94
+  }
+ },
+ "active": {
+  "body": {
+   "range": 43.13,
+   "times": [
+    61,
+    159
+   ],
+   "coord": [
+    124.0,
+    416.0
+   ],
+   "typical": 8.85
+  },
+  "forelock over the collar": {
+   "range": 32.77,
+   "times": [
+    564,
+    57
+   ],
+   "coord": [
+    676.0,
+    636.0
+   ],
+   "typical": 22.56
+  },
+  "forelock": {
+   "range": 59.84,
+   "times": [
+    23,
+    112
+   ],
+   "coord": [
+    60.0,
+    636.0
+   ],
+   "typical": 44.27
+  },
+  "rim stream": {
+   "range": 151.24,
+   "times": [
+    45,
+    125
+   ],
+   "coord": [
+    1172.0,
+    740.0
+   ],
+   "typical": 106.33
+  },
+  "back cascade": {
+   "range": 90.01,
+   "times": [
+    44,
+    126
+   ],
+   "coord": [
+    744.0,
+    744.0
+   ],
+   "typical": 62.05
+  }
+ },
+ "area": [
+  [
+   0.6809,
+   1.5817,
+   "body"
+  ],
+  [
+   0.8401,
+   1.0966,
+   "forelock over the collar"
+  ],
+  [
+   0.8585,
+   1.2095,
+   "forelock"
+  ],
+  [
+   0.9313,
+   1.1088,
+   "rim stream"
+  ],
+  [
+   0.8145,
+   1.0938,
+   "back cascade"
+  ]
+ ],
+ "arm": 0.88
+}

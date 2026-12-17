@@ -1,0 +1,357 @@
+{
+  "project": {
+    "name": "C013_0007_0015_puppet_v3",
+    "canvas_width": 2048,
+    "canvas_height": 1280,
+    "coordinate_origin": "top_left",
+    "coordinate_unit": "pixel",
+    "base_layer_count": 11,
+    "expression_count": 3,
+    "quality_verification": {
+      "white_bg_mae": 0.11,
+      "white_bg_psnr_db": 44.48,
+      "alpha_mae": 0.13
+    }
+  },
+  "layers": [
+    {
+      "id": "hair_back_L_flow",
+      "file": "hair/hair_back_L_flow.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 10,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 686,
+        "y_min": 477,
+        "x_max": 1064,
+        "y_max": 1279
+      },
+      "pivot": {
+        "x": 960,
+        "y": 620
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "hair_back_main",
+      "file": "hair/hair_back_main.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 15,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 915,
+        "y_min": 60,
+        "x_max": 1763,
+        "y_max": 1259
+      },
+      "pivot": {
+        "x": 1310,
+        "y": 260
+      },
+      "suggested_bones": 5,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "hair_back_R_flow",
+      "file": "hair/hair_back_R_flow.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 18,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 1605,
+        "y_min": 395,
+        "x_max": 2041,
+        "y_max": 1279
+      },
+      "pivot": {
+        "x": 1660,
+        "y": 520
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "body_and_clothes",
+      "file": "body/body_and_clothes.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 25,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 927,
+        "y_min": 762,
+        "x_max": 1817,
+        "y_max": 1279
+      },
+      "pivot": {
+        "x": 1310,
+        "y": 1120
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "cloth_softbody"
+    },
+    {
+      "id": "cloth_ribbon_bow",
+      "file": "clothing/cloth_ribbon_bow.png",
+      "category": "clothing",
+      "parent": "body_and_clothes",
+      "z_order": 34,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 1182,
+        "y_min": 1037,
+        "x_max": 1483,
+        "y_max": 1279
+      },
+      "pivot": {
+        "x": 1325,
+        "y": 1090
+      },
+      "suggested_bones": 4,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "head_face",
+      "file": "face/head_face.png",
+      "category": "face",
+      "parent": "body_and_clothes",
+      "z_order": 45,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 1063,
+        "y_min": 208,
+        "x_max": 1552,
+        "y_max": 824
+      },
+      "pivot": {
+        "x": 1315,
+        "y": 800
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "hair_side_R_outer",
+      "file": "hair/hair_side_R_outer.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 55,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 837,
+        "y_min": 217,
+        "x_max": 1058,
+        "y_max": 1279
+      },
+      "pivot": {
+        "x": 995,
+        "y": 250
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "hair_side_R_inner",
+      "file": "hair/hair_side_R_inner.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 58,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 982,
+        "y_min": 237,
+        "x_max": 1171,
+        "y_max": 1277
+      },
+      "pivot": {
+        "x": 1075,
+        "y": 270
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "hair_side_L_inner",
+      "file": "hair/hair_side_L_inner.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 60,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 1455,
+        "y_min": 237,
+        "x_max": 1618,
+        "y_max": 1279
+      },
+      "pivot": {
+        "x": 1545,
+        "y": 270
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "hair_side_L_outer",
+      "file": "hair/hair_side_L_outer.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 62,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 1582,
+        "y_min": 238,
+        "x_max": 1833,
+        "y_max": 1279
+      },
+      "pivot": {
+        "x": 1625,
+        "y": 280
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "hair_front_bangs",
+      "file": "hair/hair_front_bangs.png",
+      "category": "hair",
+      "parent": "head_face",
+      "z_order": 66,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 2048,
+        "height": 1280
+      },
+      "content_bbox": {
+        "x_min": 946,
+        "y_min": 59,
+        "x_max": 1641,
+        "y_max": 618
+      },
+      "pivot": {
+        "x": 1300,
+        "y": 180
+      },
+      "suggested_bones": 9,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "eyes_half",
+      "file": "expressions/blink/eyes_half.png",
+      "parent": "head_face",
+      "z_order": 48
+    },
+    {
+      "id": "eyes_closed",
+      "file": "expressions/blink/eyes_closed.png",
+      "parent": "head_face",
+      "z_order": 48
+    },
+    {
+      "id": "mouth_smile",
+      "file": "expressions/other/mouth_smile.png",
+      "parent": "head_face",
+      "z_order": 49
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "crop": [
+  0.23062304687500002,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 286090,
+  "delta_over_32": 47,
+  "median": 0.0,
+  "mae": 0.10305498269775246,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "body",
+  "loose fringe",
+  "temple on cheek",
+  "on the collar"
+ ]
+}

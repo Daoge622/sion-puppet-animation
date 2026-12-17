@@ -1,0 +1,125 @@
+{
+ "quiet": {
+  "body": {
+   "range": 11.96,
+   "times": [
+    44,
+    150
+   ],
+   "coord": [
+    636.0,
+    104.0
+   ],
+   "typical": 7.51
+  },
+  "loose fringe": {
+   "range": 32.95,
+   "times": [
+    239,
+    327
+   ],
+   "coord": [
+    624.0,
+    204.0
+   ],
+   "typical": 17.96
+  },
+  "temple on cheek": {
+   "range": 21.28,
+   "times": [
+    233,
+    323
+   ],
+   "coord": [
+    720.0,
+    236.0
+   ],
+   "typical": 10.94
+  },
+  "on the collar": {
+   "range": 12.36,
+   "times": [
+    243,
+    350
+   ],
+   "coord": [
+    992.0,
+    360.0
+   ],
+   "typical": 6.05
+  }
+ },
+ "active": {
+  "body": {
+   "range": 13.34,
+   "times": [
+    151,
+    47
+   ],
+   "coord": [
+    588.0,
+    68.0
+   ],
+   "typical": 8.4
+  },
+  "loose fringe": {
+   "range": 48.16,
+   "times": [
+    241,
+    327
+   ],
+   "coord": [
+    624.0,
+    204.0
+   ],
+   "typical": 23.48
+  },
+  "temple on cheek": {
+   "range": 31.83,
+   "times": [
+    234,
+    324
+   ],
+   "coord": [
+    720.0,
+    236.0
+   ],
+   "typical": 13.63
+  },
+  "on the collar": {
+   "range": 17.34,
+   "times": [
+    244,
+    352
+   ],
+   "coord": [
+    992.0,
+    360.0
+   ],
+   "typical": 7.93
+  }
+ },
+ "area": [
+  [
+   0.812,
+   1.1672,
+   "body"
+  ],
+  [
+   0.5706,
+   1.9009,
+   "loose fringe"
+  ],
+  [
+   0.9301,
+   1.0851,
+   "temple on cheek"
+  ],
+  [
+   0.7096,
+   1.4616,
+   "on the collar"
+  ]
+ ],
+ "arm": 0.878
+}

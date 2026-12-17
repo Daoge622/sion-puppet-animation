@@ -1,0 +1,77 @@
+{
+  "neutral_mae": [
+    0.17418785393238068,
+    0.18342247605323792,
+    0.1920478790998459,
+    0.10987929999828339
+  ],
+  "changed_pixels": 5707,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.1154,
+        1.7382
+      ],
+      "area_ink": [
+        0.4578,
+        1.4759
+      ],
+      "peak_step": 2.103,
+      "seam": 1.329
+    },
+    {
+      "part": "twin ribbons",
+      "area_all": [
+        0.1636,
+        1.8917
+      ],
+      "area_ink": [
+        0.6145,
+        1.283
+      ],
+      "peak_step": 1.614,
+      "seam": 0.73
+    },
+    {
+      "part": "blue curl",
+      "area_all": [
+        -0.0488,
+        2.4976
+      ],
+      "area_ink": [
+        0.5545,
+        1.2227
+      ],
+      "peak_step": 2.488,
+      "seam": 1.274
+    },
+    {
+      "part": "crossing filament",
+      "area_all": [
+        0.8179,
+        1.1518
+      ],
+      "area_ink": [
+        0.8179,
+        1.1518
+      ],
+      "peak_step": 0.227,
+      "seam": 0.1
+    },
+    {
+      "part": "windward fan",
+      "area_all": [
+        0.206,
+        1.6006
+      ],
+      "area_ink": [
+        0.3351,
+        1.4629
+      ],
+      "peak_step": 4.001,
+      "seam": 2.337
+    }
+  ],
+  "max_loop_error": 0
+}

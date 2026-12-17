@@ -1,0 +1,26 @@
+Puppet_Animation_Project (V3 Master) - 黄金 13 层清单与绑定建议
+==================================================================================
+画布尺寸: 1024 x 640 px | 原点: top_left | 左右命名: 角色自身视角 (L=画面右, R=画面左)
+核心基础图层: 13 层（零接缝、无冗余碎片） | 辅助表情素材: 3 层
+----------------------------------------------------------------------------------
+  Z | 图层 ID                  | 类别        | 父级                 | 支点 (x,y)     | 骨骼 | 物理/形变
+----------------------------------------------------------------------------------
+ 10 | hair_back_flow_L       | hair      | head_base          | (395,285)    |  6 | flexible_mesh / spring_damper
+ 15 | hair_back_main         | hair      | head_base          | (605,140)    |  5 | flexible_mesh / spring_damper
+ 18 | hair_back_R_tip        | hair      | head_base          | (745,240)    |  6 | flexible_mesh / spring_damper
+ 19 | hair_back_top_wisp     | hair      | head_base          | (495,85)     |  4 | flexible_mesh / spring_damper
+ 25 | body_and_clothes       | body      | root               | (465,535)    |  8 | flexible_mesh / cloth_softbody
+ 32 | cloth_ribbon_R         | clothing  | cloth_ribbon_bow   | (495,415)    |  6 | flexible_mesh / spring_damper
+ 34 | cloth_ribbon_L         | clothing  | cloth_ribbon_bow   | (510,430)    |  6 | flexible_mesh / spring_damper
+ 36 | cloth_ribbon_bow       | clothing  | body_and_clothes   | (505,420)    |  2 | flexible_mesh / secondary_damped
+ 45 | head_face              | face      | body_and_clothes   | (585,315)    |  2 | flexible_mesh / none
+ 55 | hair_side_R_outer      | hair      | head_face          | (495,105)    |  6 | flexible_mesh / spring_damper
+ 58 | hair_side_R_inner      | hair      | head_face          | (520,115)    |  6 | flexible_mesh / spring_damper
+ 62 | hair_side_L_main       | hair      | head_face          | (755,135)    |  6 | flexible_mesh / spring_damper
+ 66 | hair_front_bangs       | hair      | head_face          | (625,78)     |  9 | flexible_mesh / spring_damper
+
+辅助表情替换素材 (叠加在 head_face 之上、hair_front_bangs 之下):
+----------------------------------------------------------------------------------
+  - eyes_half        -> expressions/blink/eyes_half.png | 双眼自然半闭过渡帧（眨眼中间态，无缝羽化叠加于 head_face 之上）
+  - eyes_closed      -> expressions/blink/eyes_closed.png | 双眼自然完全闭合状态（纯净柔和弧形睫毛，已去刘海干扰）
+  - mouth_smile      -> expressions/other/mouth_smile.png | 温柔微笑嘴部替换层（自带无缝肤色底直接覆盖原嘴）

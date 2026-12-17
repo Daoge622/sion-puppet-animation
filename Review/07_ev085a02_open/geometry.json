@@ -1,0 +1,64 @@
+{
+  "neutral_mae": [
+    0.02226562425494194,
+    0.02178649976849556,
+    0.01936187781393528,
+    0.01859588548541069
+  ],
+  "changed_pixels": 159,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.3068,
+        2.007
+      ],
+      "area_ink": [
+        0.3068,
+        2.007
+      ],
+      "peak_step": 1.761,
+      "seam": 0.868
+    },
+    {
+      "part": "high filament",
+      "area_all": [
+        0.4051,
+        1.4544
+      ],
+      "area_ink": [
+        0.5576,
+        1.3212
+      ],
+      "peak_step": 0.644,
+      "seam": 0.32
+    },
+    {
+      "part": "nape wisps",
+      "area_all": [
+        0.3872,
+        1.3633
+      ],
+      "area_ink": [
+        0.4276,
+        1.336
+      ],
+      "peak_step": 0.634,
+      "seam": 0.344
+    },
+    {
+      "part": "loop across collar",
+      "area_all": [
+        0.7513,
+        1.1483
+      ],
+      "area_ink": [
+        0.7513,
+        1.1483
+      ],
+      "peak_step": 0.662,
+      "seam": 0.363
+    }
+  ],
+  "max_loop_error": 0
+}

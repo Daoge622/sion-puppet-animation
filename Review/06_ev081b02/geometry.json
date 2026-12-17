@@ -1,0 +1,25 @@
+{
+  "neutral_mae": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "changed_pixels": 0,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.5003,
+        1.7875
+      ],
+      "area_ink": [
+        0.5971,
+        1.5215
+      ],
+      "peak_step": 0.572,
+      "seam": 0.169
+    }
+  ],
+  "max_loop_error": 0
+}

@@ -1,0 +1,125 @@
+{
+ "quiet": {
+  "body": {
+   "range": 9.47,
+   "times": [
+    546,
+    242
+   ],
+   "coord": [
+    684.0,
+    100.0
+   ],
+   "typical": 7.72
+  },
+  "silvery lock": {
+   "range": 45.63,
+   "times": [
+    24,
+    116
+   ],
+   "coord": [
+    508.0,
+    636.0
+   ],
+   "typical": 31.5
+  },
+  "long veil": {
+   "range": 92.33,
+   "times": [
+    119,
+    43
+   ],
+   "coord": [
+    804.0,
+    636.0
+   ],
+   "typical": 70.29
+  },
+  "return lock": {
+   "range": 36.82,
+   "times": [
+    30,
+    117
+   ],
+   "coord": [
+    376.0,
+    636.0
+   ],
+   "typical": 30.55
+  }
+ },
+ "active": {
+  "body": {
+   "range": 10.6,
+   "times": [
+    546,
+    242
+   ],
+   "coord": [
+    684.0,
+    88.0
+   ],
+   "typical": 8.52
+  },
+  "silvery lock": {
+   "range": 45.63,
+   "times": [
+    24,
+    116
+   ],
+   "coord": [
+    508.0,
+    636.0
+   ],
+   "typical": 31.5
+  },
+  "long veil": {
+   "range": 92.33,
+   "times": [
+    119,
+    43
+   ],
+   "coord": [
+    804.0,
+    636.0
+   ],
+   "typical": 70.29
+  },
+  "return lock": {
+   "range": 36.82,
+   "times": [
+    30,
+    117
+   ],
+   "coord": [
+    376.0,
+    636.0
+   ],
+   "typical": 30.55
+  }
+ },
+ "area": [
+  [
+   0.8762,
+   1.0933,
+   "body"
+  ],
+  [
+   0.8795,
+   1.2324,
+   "silvery lock"
+  ],
+  [
+   0.6342,
+   1.2609,
+   "long veil"
+  ],
+  [
+   0.9331,
+   1.1172,
+   "return lock"
+  ]
+ ],
+ "arm": 1.041
+}

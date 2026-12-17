@@ -1,0 +1,129 @@
+{
+ "canvas": [
+  1024,
+  640
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/body/base_detail_patch.png",
+   "id": "base_detail_patch",
+   "z": 4,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    0,
+    305,
+    1024,
+    640
+   ],
+   "pivot_hint": {
+    "x": 511,
+    "y": 372
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/char_boy/boy_body.png",
+   "id": "boy_body",
+   "z": 12,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    456,
+    205,
+    695,
+    553
+   ],
+   "pivot_hint": {
+    "x": 575,
+    "y": 274
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/char_boy/boy_head_hair.png",
+   "id": "boy_head_hair",
+   "z": 20,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    534,
+    75,
+    639,
+    224
+   ],
+   "pivot_hint": {
+    "x": 586,
+    "y": 104
+   }
+  },
+  {
+   "file": "part_003.png",
+   "source": "layers/char_girl/girl_body.png",
+   "id": "girl_body",
+   "z": 28,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    274,
+    291,
+    503,
+    611
+   ],
+   "pivot_hint": {
+    "x": 388,
+    "y": 354
+   }
+  },
+  {
+   "file": "part_004.png",
+   "source": "layers/char_girl/girl_hair_main.png",
+   "id": "girl_hair_main",
+   "z": 38,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    230,
+    193,
+    535,
+    566
+   ],
+   "pivot_hint": {
+    "x": 382,
+    "y": 267
+   }
+  },
+  {
+   "file": "part_005.png",
+   "source": "layers/char_girl/girl_hair_strands.png",
+   "id": "girl_hair_strands",
+   "z": 46,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    230,
+    193,
+    535,
+    566
+   ],
+   "pivot_hint": {
+    "x": 382,
+    "y": 267
+   }
+  }
+ ],
+ "use": "Source inventory. Runtime layer masks and draw order are defined in choreography.py."
+}

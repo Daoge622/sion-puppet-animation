@@ -1,0 +1,2 @@
+import subprocess
+subprocess.run(['ffmpeg','-v','error','-y','-c:v','libvpx-vp9','-i','../Gust_watch.webm','-c:v','libvpx-vp9','-i','../Arc_watch.webm','-filter_complex','[0:v]scale=896:560:flags=lanczos,format=yuva420p[a];[1:v]scale=896:560:flags=lanczos,format=yuva420p[b];[a][b]hstack=inputs=2','-c:v','libvpx-vp9','-pix_fmt','yuva420p','-deadline','realtime','-cpu-used','5','-threads','4','-row-mt','1','-auto-alt-ref','0','-crf','17','-b:v','0','../Arc_compare.webm'],check=True)

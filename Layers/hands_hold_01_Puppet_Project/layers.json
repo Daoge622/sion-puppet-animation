@@ -1,0 +1,101 @@
+{
+  "project": {
+    "name": "hands_hold_01_puppet_v6",
+    "source_cn_name": "牵爪.png",
+    "canvas_width": 1024,
+    "canvas_height": 640,
+    "base_layer_count": 3,
+    "white_bg_mae": 0.18,
+    "white_bg_psnr_db": 40.79
+  },
+  "layers": [
+    {
+      "id": "hand_bg_arm",
+      "file": "body/hand_bg_arm.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 15,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 0,
+        "y_min": 5,
+        "x_max": 690,
+        "y_max": 441
+      },
+      "pivot": {
+        "x": 345,
+        "y": 92
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "hand_fg_arm",
+      "file": "body/hand_fg_arm.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 35,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 279,
+        "y_min": 147,
+        "x_max": 1022,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 650,
+        "y": 245
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "sleeve_cuff",
+      "file": "clothing/sleeve_cuff.png",
+      "category": "clothing",
+      "parent": "hand_fg_arm",
+      "z_order": 50,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 0,
+        "y_min": 4,
+        "x_max": 1023,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 511,
+        "y": 131
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    }
+  ],
+  "expressions": []
+}

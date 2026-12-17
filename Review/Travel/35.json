@@ -1,0 +1,67 @@
+{
+ "quiet": {
+  "body": {
+   "range": 50.55,
+   "times": [
+    326,
+    44
+   ],
+   "coord": [
+    612.0,
+    636.0
+   ],
+   "typical": 9.5
+  },
+  "rear cascade": {
+   "range": 62.43,
+   "times": [
+    33,
+    118
+   ],
+   "coord": [
+    116.0,
+    636.0
+   ],
+   "typical": 41.1
+  }
+ },
+ "active": {
+  "body": {
+   "range": 50.55,
+   "times": [
+    326,
+    44
+   ],
+   "coord": [
+    612.0,
+    636.0
+   ],
+   "typical": 10.09
+  },
+  "rear cascade": {
+   "range": 62.43,
+   "times": [
+    33,
+    118
+   ],
+   "coord": [
+    116.0,
+    636.0
+   ],
+   "typical": 41.1
+  }
+ },
+ "area": [
+  [
+   0.6364,
+   1.4552,
+   "body"
+  ],
+  [
+   0.5842,
+   1.4139,
+   "rear cascade"
+  ]
+ ],
+ "arm": 0.028
+}

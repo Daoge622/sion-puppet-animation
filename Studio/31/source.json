@@ -1,0 +1,188 @@
+{
+  "project": {
+    "name": "twilight_01_couple_puppet_v6",
+    "source_cn_name": "黄昏的安眠1.png",
+    "canvas_width": 1024,
+    "canvas_height": 640,
+    "base_layer_count": 6,
+    "white_bg_mae": 0.29,
+    "white_bg_psnr_db": 36.24
+  },
+  "layers": [
+    {
+      "id": "base_detail_patch",
+      "file": "body/base_detail_patch.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 4,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 0,
+        "y_min": 306,
+        "x_max": 1023,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 511,
+        "y": 372
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "boy_body",
+      "file": "char_boy/boy_body.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 12,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 456,
+        "y_min": 205,
+        "x_max": 694,
+        "y_max": 552
+      },
+      "pivot": {
+        "x": 575,
+        "y": 274
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "boy_head_hair",
+      "file": "char_boy/boy_head_hair.png",
+      "category": "hair",
+      "parent": "boy_body",
+      "z_order": 20,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 534,
+        "y_min": 75,
+        "x_max": 638,
+        "y_max": 223
+      },
+      "pivot": {
+        "x": 586,
+        "y": 104
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "girl_body",
+      "file": "char_girl/girl_body.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 28,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 274,
+        "y_min": 291,
+        "x_max": 502,
+        "y_max": 610
+      },
+      "pivot": {
+        "x": 388,
+        "y": 354
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_hair_main",
+      "file": "char_girl/girl_hair_main.png",
+      "category": "hair",
+      "parent": "girl_body",
+      "z_order": 38,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 230,
+        "y_min": 193,
+        "x_max": 534,
+        "y_max": 565
+      },
+      "pivot": {
+        "x": 382,
+        "y": 267
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "girl_hair_strands",
+      "file": "char_girl/girl_hair_strands.png",
+      "category": "hair",
+      "parent": "girl_hair_main",
+      "z_order": 46,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 230,
+        "y_min": 193,
+        "x_max": 534,
+        "y_max": 565
+      },
+      "pivot": {
+        "x": 382,
+        "y": 267
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    }
+  ],
+  "expressions": []
+}

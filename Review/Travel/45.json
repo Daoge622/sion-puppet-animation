@@ -1,0 +1,67 @@
+{
+ "quiet": {
+  "body": {
+   "range": 9.99,
+   "times": [
+    542,
+    245
+   ],
+   "coord": [
+    80.0,
+    92.0
+   ],
+   "typical": 8.83
+  },
+  "over shoulder": {
+   "range": 75.52,
+   "times": [
+    119,
+    35
+   ],
+   "coord": [
+    332.0,
+    624.0
+   ],
+   "typical": 54.85
+  }
+ },
+ "active": {
+  "body": {
+   "range": 9.99,
+   "times": [
+    542,
+    245
+   ],
+   "coord": [
+    80.0,
+    92.0
+   ],
+   "typical": 8.83
+  },
+  "over shoulder": {
+   "range": 75.52,
+   "times": [
+    119,
+    35
+   ],
+   "coord": [
+    332.0,
+    624.0
+   ],
+   "typical": 54.85
+  }
+ },
+ "area": [
+  [
+   0.9162,
+   1.0759,
+   "body"
+  ],
+  [
+   0.792,
+   1.3033,
+   "over shoulder"
+  ]
+ ],
+ "arm": 0.0
+}

@@ -1,0 +1,67 @@
+{
+ "quiet": {
+  "body": {
+   "range": 28.84,
+   "times": [
+    48,
+    347
+   ],
+   "coord": [
+    340.0,
+    408.0
+   ],
+   "typical": 10.2
+  },
+  "loose threads": {
+   "range": 95.82,
+   "times": [
+    324,
+    448
+   ],
+   "coord": [
+    700.0,
+    508.0
+   ],
+   "typical": 57.85
+  }
+ },
+ "active": {
+  "body": {
+   "range": 28.84,
+   "times": [
+    48,
+    347
+   ],
+   "coord": [
+    340.0,
+    408.0
+   ],
+   "typical": 10.2
+  },
+  "loose threads": {
+   "range": 95.82,
+   "times": [
+    324,
+    448
+   ],
+   "coord": [
+    700.0,
+    508.0
+   ],
+   "typical": 57.85
+  }
+ },
+ "area": [
+  [
+   0.7043,
+   1.3582,
+   "body"
+  ],
+  [
+   0.8651,
+   1.101,
+   "loose threads"
+  ]
+ ],
+ "arm": 0.186
+}

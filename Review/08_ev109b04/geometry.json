@@ -1,0 +1,64 @@
+{
+  "neutral_mae": [
+    0.0639190673828125,
+    0.05852813646197319,
+    0.06091461330652237,
+    0.05263214185833931
+  ],
+  "changed_pixels": 387,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.2505,
+        1.482
+      ],
+      "area_ink": [
+        0.3531,
+        1.482
+      ],
+      "peak_step": 0.621,
+      "seam": 0.039
+    },
+    {
+      "part": "reaching sleeve and wrist",
+      "area_all": [
+        0.5864,
+        1.5741
+      ],
+      "area_ink": [
+        0.7704,
+        1.5046
+      ],
+      "peak_step": 0.283,
+      "seam": 0.056
+    },
+    {
+      "part": "silver hook",
+      "area_all": [
+        0.1694,
+        1.5476
+      ],
+      "area_ink": [
+        0.45,
+        1.5002
+      ],
+      "peak_step": 0.578,
+      "seam": 0.356
+    },
+    {
+      "part": "far hair",
+      "area_all": [
+        0.2677,
+        1.4962
+      ],
+      "area_ink": [
+        0.3361,
+        1.4442
+      ],
+      "peak_step": 0.882,
+      "seam": 0.494
+    }
+  ],
+  "max_loop_error": 0
+}

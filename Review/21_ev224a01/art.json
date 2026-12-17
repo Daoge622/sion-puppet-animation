@@ -1,0 +1,27 @@
+{
+ "crop": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 1793945,
+  "delta_over_32": 60475,
+  "median": 0.0,
+  "mae": 4.333577673785985,
+  "p95": 1.0,
+  "excludes_rock": false
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "amber wisp",
+  "rim wisp",
+  "body",
+  "sunlit thread",
+  "fine cheek curl",
+  "over the bow",
+  "thread of light",
+  "copper glint"
+ ]
+}

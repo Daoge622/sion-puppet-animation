@@ -1,0 +1,77 @@
+{
+  "neutral_mae": [
+    0.0016738891135901213,
+    0.0012496948475018144,
+    0.0009597778553143144,
+    0.0016967772971838713
+  ],
+  "changed_pixels": 20,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.4212,
+        1.8514
+      ],
+      "area_ink": [
+        0.4212,
+        1.8514
+      ],
+      "peak_step": 0.529,
+      "seam": 0.365
+    },
+    {
+      "part": "outside golden point",
+      "area_all": [
+        0.6874,
+        1.5247
+      ],
+      "area_ink": [
+        0.8866,
+        1.1312
+      ],
+      "peak_step": 0.96,
+      "seam": 0.545
+    },
+    {
+      "part": "split point",
+      "area_all": [
+        0.4906,
+        1.9423
+      ],
+      "area_ink": [
+        0.8814,
+        1.2565
+      ],
+      "peak_step": 0.859,
+      "seam": 0.399
+    },
+    {
+      "part": "wide third sweep",
+      "area_all": [
+        0.5826,
+        1.7954
+      ],
+      "area_ink": [
+        0.8563,
+        1.2306
+      ],
+      "peak_step": 0.612,
+      "seam": 0.336
+    },
+    {
+      "part": "amber interior point",
+      "area_all": [
+        0.5461,
+        1.7891
+      ],
+      "area_ink": [
+        0.672,
+        1.6035
+      ],
+      "peak_step": 0.546,
+      "seam": 0.262
+    }
+  ],
+  "max_loop_error": 0
+}

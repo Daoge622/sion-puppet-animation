@@ -1,0 +1,136 @@
+{
+ "watch": {
+  "codec_name": "vp9",
+  "width": 1280,
+  "height": 800,
+  "pix_fmt": "yuv420p",
+  "r_frame_rate": "60/1",
+  "tags": {
+   "alpha_mode": "1"
+  },
+  "bytes": 8252255,
+  "mtime": 1797461300731252700,
+  "frames_decoded": 606,
+  "alpha_range": [
+   0.4296955422794118,
+   0.45244746189491425
+  ],
+  "step_604_605_0_1": [
+   0.32488861083984377,
+   0.46160736083984377,
+   0.36637725830078127
+  ],
+  "max_delta": 0.5825637817382813,
+  "peak_frame": 9,
+  "enclosed_alpha_area": [
+   3642,
+   4115
+  ],
+  "area_peak_change": 98,
+  "mean_delta": 0.2511502860796333
+ },
+ "mesh": {
+  "codec_name": "vp9",
+  "width": 1280,
+  "height": 800,
+  "pix_fmt": "yuv420p",
+  "r_frame_rate": "60/1",
+  "tags": {
+   "alpha_mode": "1"
+  },
+  "bytes": 20203742,
+  "mtime": 1797461308922615800,
+  "frames_decoded": 606,
+  "alpha_range": [
+   0.4296955422794118,
+   0.45244746189491425
+  ],
+  "step_604_605_0_1": [
+   0.6213668823242188,
+   0.9224136352539063,
+   0.6794601440429687
+  ],
+  "max_delta": 1.2193283081054687,
+  "peak_frame": 7,
+  "enclosed_alpha_area": [
+   3642,
+   4115
+  ],
+  "area_peak_change": 98,
+  "mean_delta": 0.5789967905176748
+ },
+ "HD": {
+  "codec_name": "qtrle",
+  "width": 1920,
+  "height": 1200,
+  "pix_fmt": "argb",
+  "r_frame_rate": "60/1",
+  "duration": "10.100000",
+  "nb_frames": "606",
+  "tags": {},
+  "bytes": 971900832,
+  "mtime": 1797461326121652700,
+  "frames_decoded": 606,
+  "alpha_range": [
+   0.4297312538296569,
+   0.45248898973651963
+  ],
+  "step_604_605_0_1": [
+   0.3157196044921875,
+   0.31712493896484373,
+   0.3551727294921875
+  ],
+  "max_delta": 0.519866943359375,
+  "peak_frame": 11,
+  "enclosed_alpha_area": [
+   3642,
+   4113
+  ],
+  "area_peak_change": 93,
+  "mean_delta": 0.22115698081038573,
+  "lossless_frames_matched": [
+   0,
+   50,
+   119,
+   460,
+   605
+  ]
+ },
+ "4K": {
+  "codec_name": "qtrle",
+  "width": 3840,
+  "height": 2400,
+  "pix_fmt": "argb",
+  "r_frame_rate": "60/1",
+  "duration": "10.100000",
+  "nb_frames": "606",
+  "tags": {},
+  "bytes": 3611994985,
+  "mtime": 1797461392691349800,
+  "frames_decoded": 606,
+  "alpha_range": [
+   0.42972876455269604,
+   0.4524863329120711
+  ],
+  "step_604_605_0_1": [
+   0.31370391845703127,
+   0.31678466796875,
+   0.35408935546875
+  ],
+  "max_delta": 0.5185150146484375,
+  "peak_frame": 10,
+  "enclosed_alpha_area": [
+   3643,
+   4114
+  ],
+  "area_peak_change": 94,
+  "mean_delta": 0.21977699707836995,
+  "lossless_frames_matched": [
+   0,
+   50,
+   119,
+   460,
+   605
+  ]
+ }
+}

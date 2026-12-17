@@ -1,0 +1,64 @@
+{
+  "neutral_mae": [
+    0.3952957093715668,
+    0.5209121704101562,
+    0.531097412109375,
+    0.10488281399011612
+  ],
+  "changed_pixels": 2060,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.8762,
+        1.0933
+      ],
+      "area_ink": [
+        0.8762,
+        1.0933
+      ],
+      "peak_step": 0.066,
+      "seam": 0.053
+    },
+    {
+      "part": "silvery lock",
+      "area_all": [
+        0.877,
+        1.2331
+      ],
+      "area_ink": [
+        0.8795,
+        1.2324
+      ],
+      "peak_step": 0.44,
+      "seam": 0.252
+    },
+    {
+      "part": "long veil",
+      "area_all": [
+        0.6342,
+        1.2609
+      ],
+      "area_ink": [
+        0.6342,
+        1.2609
+      ],
+      "peak_step": 1.034,
+      "seam": 0.593
+    },
+    {
+      "part": "return lock",
+      "area_all": [
+        0.9331,
+        1.1172
+      ],
+      "area_ink": [
+        0.9331,
+        1.1172
+      ],
+      "peak_step": 0.376,
+      "seam": 0.218
+    }
+  ],
+  "max_loop_error": 0
+}

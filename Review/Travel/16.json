@@ -1,0 +1,154 @@
+{
+ "quiet": {
+  "body": {
+   "range": 61.21,
+   "times": [
+    501,
+    187
+   ],
+   "coord": [
+    176.0,
+    476.0
+   ],
+   "typical": 19.81
+  },
+  "left curl": {
+   "range": 66.54,
+   "times": [
+    227,
+    319
+   ],
+   "coord": [
+    52.0,
+    192.0
+   ],
+   "typical": 35.0
+  },
+  "velvet streamer": {
+   "range": 32.2,
+   "times": [
+    128,
+    21
+   ],
+   "coord": [
+    376.0,
+    564.0
+   ],
+   "typical": 26.88
+  },
+  "high light and fan": {
+   "range": 64.72,
+   "times": [
+    363,
+    255
+   ],
+   "coord": [
+    980.0,
+    636.0
+   ],
+   "typical": 38.39
+  },
+  "top filament": {
+   "range": 16.76,
+   "times": [
+    32,
+    111
+   ],
+   "coord": [
+    484.0,
+    8.0
+   ],
+   "typical": 14.62
+  }
+ },
+ "active": {
+  "body": {
+   "range": 70.95,
+   "times": [
+    501,
+    187
+   ],
+   "coord": [
+    176.0,
+    476.0
+   ],
+   "typical": 22.49
+  },
+  "left curl": {
+   "range": 85.63,
+   "times": [
+    226,
+    319
+   ],
+   "coord": [
+    44.0,
+    200.0
+   ],
+   "typical": 44.32
+  },
+  "velvet streamer": {
+   "range": 40.18,
+   "times": [
+    131,
+    21
+   ],
+   "coord": [
+    376.0,
+    564.0
+   ],
+   "typical": 33.33
+  },
+  "high light and fan": {
+   "range": 64.72,
+   "times": [
+    363,
+    255
+   ],
+   "coord": [
+    980.0,
+    636.0
+   ],
+   "typical": 38.44
+  },
+  "top filament": {
+   "range": 19.98,
+   "times": [
+    34,
+    111
+   ],
+   "coord": [
+    484.0,
+    8.0
+   ],
+   "typical": 17.26
+  }
+ },
+ "area": [
+  [
+   0.6201,
+   1.6953,
+   "body"
+  ],
+  [
+   0.5631,
+   1.4717,
+   "left curl"
+  ],
+  [
+   0.8683,
+   1.1197,
+   "velvet streamer"
+  ],
+  [
+   0.3445,
+   1.4971,
+   "high light and fan"
+  ],
+  [
+   0.7693,
+   1.32,
+   "top filament"
+  ]
+ ],
+ "arm": 0.067
+}

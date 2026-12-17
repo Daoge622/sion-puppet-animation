@@ -1,0 +1,183 @@
+{
+ "quiet": {
+  "body": {
+   "range": 24.23,
+   "times": [
+    502,
+    0
+   ],
+   "coord": [
+    284.0,
+    548.0
+   ],
+   "typical": 5.47
+  },
+  "fine backlit strands": {
+   "range": 55.03,
+   "times": [
+    561,
+    457
+   ],
+   "coord": [
+    544.0,
+    460.0
+   ],
+   "typical": 37.2
+  },
+  "shoulder and nape": {
+   "range": 18.03,
+   "times": [
+    245,
+    532
+   ],
+   "coord": [
+    600.0,
+    92.0
+   ],
+   "typical": 8.97
+  },
+  "temple loop": {
+   "range": 64.54,
+   "times": [
+    457,
+    352
+   ],
+   "coord": [
+    320.0,
+    456.0
+   ],
+   "typical": 55.48
+  },
+  "arched back lock": {
+   "range": 106.31,
+   "times": [
+    460,
+    364
+   ],
+   "coord": [
+    440.0,
+    576.0
+   ],
+   "typical": 50.36
+  },
+  "silvery outer tip": {
+   "range": 79.92,
+   "times": [
+    462,
+    363
+   ],
+   "coord": [
+    228.0,
+    420.0
+   ],
+   "typical": 70.58
+  }
+ },
+ "active": {
+  "body": {
+   "range": 24.23,
+   "times": [
+    502,
+    0
+   ],
+   "coord": [
+    284.0,
+    548.0
+   ],
+   "typical": 5.47
+  },
+  "fine backlit strands": {
+   "range": 69.23,
+   "times": [
+    561,
+    458
+   ],
+   "coord": [
+    544.0,
+    460.0
+   ],
+   "typical": 46.54
+  },
+  "shoulder and nape": {
+   "range": 18.05,
+   "times": [
+    245,
+    530
+   ],
+   "coord": [
+    600.0,
+    92.0
+   ],
+   "typical": 9.0
+  },
+  "temple loop": {
+   "range": 80.64,
+   "times": [
+    458,
+    352
+   ],
+   "coord": [
+    320.0,
+    456.0
+   ],
+   "typical": 69.22
+  },
+  "arched back lock": {
+   "range": 126.8,
+   "times": [
+    460,
+    365
+   ],
+   "coord": [
+    440.0,
+    576.0
+   ],
+   "typical": 60.23
+  },
+  "silvery outer tip": {
+   "range": 97.22,
+   "times": [
+    463,
+    365
+   ],
+   "coord": [
+    228.0,
+    420.0
+   ],
+   "typical": 85.87
+  }
+ },
+ "area": [
+  [
+   0.5642,
+   1.4176,
+   "body"
+  ],
+  [
+   0.7933,
+   1.3461,
+   "fine backlit strands"
+  ],
+  [
+   0.8034,
+   1.2105,
+   "shoulder and nape"
+  ],
+  [
+   0.8357,
+   1.2149,
+   "temple loop"
+  ],
+  [
+   0.6646,
+   1.25,
+   "arched back lock"
+  ],
+  [
+   0.8744,
+   1.2192,
+   "silvery outer tip"
+  ]
+ ],
+ "arm": 0.289
+}

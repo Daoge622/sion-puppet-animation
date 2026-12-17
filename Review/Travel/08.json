@@ -1,0 +1,125 @@
+{
+ "quiet": {
+  "body": {
+   "range": 75.83,
+   "times": [
+    501,
+    187
+   ],
+   "coord": [
+    1020.0,
+    408.0
+   ],
+   "typical": 23.5
+  },
+  "reaching sleeve and wrist": {
+   "range": 47.41,
+   "times": [
+    234,
+    392
+   ],
+   "coord": [
+    580.0,
+    432.0
+   ],
+   "typical": 32.0
+  },
+  "silver hook": {
+   "range": 41.61,
+   "times": [
+    325,
+    238
+   ],
+   "coord": [
+    740.0,
+    472.0
+   ],
+   "typical": 34.56
+  },
+  "far hair": {
+   "range": 78.12,
+   "times": [
+    238,
+    323
+   ],
+   "coord": [
+    1020.0,
+    320.0
+   ],
+   "typical": 41.53
+  }
+ },
+ "active": {
+  "body": {
+   "range": 75.83,
+   "times": [
+    501,
+    187
+   ],
+   "coord": [
+    1020.0,
+    408.0
+   ],
+   "typical": 23.5
+  },
+  "reaching sleeve and wrist": {
+   "range": 47.41,
+   "times": [
+    234,
+    392
+   ],
+   "coord": [
+    580.0,
+    432.0
+   ],
+   "typical": 32.0
+  },
+  "silver hook": {
+   "range": 50.58,
+   "times": [
+    326,
+    236
+   ],
+   "coord": [
+    740.0,
+    472.0
+   ],
+   "typical": 42.08
+  },
+  "far hair": {
+   "range": 87.19,
+   "times": [
+    239,
+    323
+   ],
+   "coord": [
+    1020.0,
+    320.0
+   ],
+   "typical": 46.18
+  }
+ },
+ "area": [
+  [
+   0.3531,
+   1.482,
+   "body"
+  ],
+  [
+   0.7704,
+   1.5046,
+   "reaching sleeve and wrist"
+  ],
+  [
+   0.45,
+   1.5002,
+   "silver hook"
+  ],
+  [
+   0.3361,
+   1.4442,
+   "far hair"
+  ]
+ ],
+ "arm": 0.343
+}

@@ -1,0 +1,96 @@
+{
+ "quiet": {
+  "body": {
+   "range": 12.17,
+   "times": [
+    566,
+    249
+   ],
+   "coord": [
+    668.0,
+    44.0
+   ],
+   "typical": 7.91
+  },
+  "crown curl": {
+   "range": 25.9,
+   "times": [
+    566,
+    247
+   ],
+   "coord": [
+    584.0,
+    0.0
+   ],
+   "typical": 21.22
+  },
+  "side spikes": {
+   "range": 23.01,
+   "times": [
+    49,
+    141
+   ],
+   "coord": [
+    448.0,
+    300.0
+   ],
+   "typical": 12.29
+  }
+ },
+ "active": {
+  "body": {
+   "range": 16.0,
+   "times": [
+    564,
+    249
+   ],
+   "coord": [
+    668.0,
+    44.0
+   ],
+   "typical": 10.35
+  },
+  "crown curl": {
+   "range": 33.55,
+   "times": [
+    566,
+    247
+   ],
+   "coord": [
+    584.0,
+    0.0
+   ],
+   "typical": 27.51
+  },
+  "side spikes": {
+   "range": 30.31,
+   "times": [
+    49,
+    143
+   ],
+   "coord": [
+    448.0,
+    300.0
+   ],
+   "typical": 16.12
+  }
+ },
+ "area": [
+  [
+   0.8148,
+   1.1886,
+   "body"
+  ],
+  [
+   0.3567,
+   1.6129,
+   "crown curl"
+  ],
+  [
+   0.5315,
+   1.9026,
+   "side spikes"
+  ]
+ ],
+ "arm": 0.804
+}

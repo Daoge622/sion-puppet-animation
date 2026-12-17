@@ -1,0 +1,24 @@
+{
+ "crop": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 1266672,
+  "delta_over_32": 4015,
+  "median": 0.0,
+  "mae": 0.5332974913789836,
+  "p95": 1.0,
+  "excludes_rock": false
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "pair of side tips",
+  "body",
+  "lit filament",
+  "sunlit forelock",
+  "dark trailing hook"
+ ]
+}

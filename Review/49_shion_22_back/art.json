@@ -1,0 +1,21 @@
+{
+ "crop": [
+  0.127228515625,
+  0.023878125000000007,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 240520,
+  "delta_over_32": 12352,
+  "median": 0.0,
+  "mae": 3.9409612506236487,
+  "p95": 35.0,
+  "excludes_rock": false
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "body",
+  "sunlit locks"
+ ]
+}

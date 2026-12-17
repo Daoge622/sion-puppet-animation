@@ -1,0 +1,39 @@
+{
+ "crop": [
+  0.23733333333333334,
+  0.5348359375,
+  0.8322459546925566,
+  1
+ ],
+ "atlas": {
+  "visible": 179686,
+  "delta_over_32": 3852,
+  "median": 0.0,
+  "mae": 2.159595071402335,
+  "p95": 7.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "starlit ends",
+  "body",
+  "scalloped jacket",
+  "bow",
+  "silver lock"
+ ],
+ "blink_frame": 114,
+ "lids": [
+  [
+   420,
+   1015,
+   33,
+   38
+  ],
+  [
+   460,
+   1001,
+   49,
+   40
+  ]
+ ]
+}

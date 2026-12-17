@@ -1,0 +1,38 @@
+{
+ "body": {
+  "range": 96.8,
+  "times": [
+   34,
+   533
+  ],
+  "coord": [
+   192.0,
+   636.0
+  ],
+  "typical": 12.22
+ },
+ "over the bow": {
+  "range": 49.92,
+  "times": [
+   52,
+   568
+  ],
+  "coord": [
+   597.0,
+   639.0
+  ],
+  "typical": 23.74
+ },
+ "sunlit thread": {
+  "range": 97.05,
+  "times": [
+   41,
+   534
+  ],
+  "coord": [
+   156.0,
+   639.0
+  ],
+  "typical": 82.31
+ }
+}

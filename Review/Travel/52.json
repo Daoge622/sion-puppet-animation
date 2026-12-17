@@ -1,0 +1,154 @@
+{
+ "quiet": {
+  "body": {
+   "range": 58.94,
+   "times": [
+    0,
+    502
+   ],
+   "coord": [
+    630.4,
+    636.8
+   ],
+   "typical": 33.65
+  },
+  "temple fan": {
+   "range": 102.58,
+   "times": [
+    242,
+    341
+   ],
+   "coord": [
+    185.6,
+    473.6
+   ],
+   "typical": 66.59
+  },
+  "back sweep": {
+   "range": 102.05,
+   "times": [
+    326,
+    238
+   ],
+   "coord": [
+    691.2,
+    636.8
+   ],
+   "typical": 77.02
+  },
+  "outer arc": {
+   "range": 57.44,
+   "times": [
+    327,
+    243
+   ],
+   "coord": [
+    742.4,
+    608.0
+   ],
+   "typical": 48.54
+  },
+  "cuff ringlet": {
+   "range": 60.73,
+   "times": [
+    339,
+    241
+   ],
+   "coord": [
+    601.6,
+    576.0
+   ],
+   "typical": 40.36
+  }
+ },
+ "active": {
+  "body": {
+   "range": 58.94,
+   "times": [
+    0,
+    502
+   ],
+   "coord": [
+    630.4,
+    636.8
+   ],
+   "typical": 33.65
+  },
+  "temple fan": {
+   "range": 102.58,
+   "times": [
+    242,
+    341
+   ],
+   "coord": [
+    185.6,
+    473.6
+   ],
+   "typical": 66.59
+  },
+  "back sweep": {
+   "range": 102.05,
+   "times": [
+    326,
+    238
+   ],
+   "coord": [
+    691.2,
+    636.8
+   ],
+   "typical": 77.02
+  },
+  "outer arc": {
+   "range": 57.44,
+   "times": [
+    327,
+    243
+   ],
+   "coord": [
+    742.4,
+    608.0
+   ],
+   "typical": 48.54
+  },
+  "cuff ringlet": {
+   "range": 60.73,
+   "times": [
+    339,
+    241
+   ],
+   "coord": [
+    601.6,
+    576.0
+   ],
+   "typical": 40.36
+  }
+ },
+ "area": [
+  [
+   0.6427,
+   1.5768,
+   "body"
+  ],
+  [
+   0.6814,
+   1.6127,
+   "temple fan"
+  ],
+  [
+   0.5788,
+   1.5531,
+   "back sweep"
+  ],
+  [
+   0.8265,
+   1.3085,
+   "outer arc"
+  ],
+  [
+   0.8756,
+   1.154,
+   "cuff ringlet"
+  ]
+ ],
+ "arm": 0.383
+}

@@ -1,0 +1,149 @@
+{
+ "canvas": [
+  2048,
+  1280
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/clothing/coat_back.png",
+   "id": "coat_back",
+   "z": 10,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    704,
+    379,
+    1477,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1090,
+    "y": 559
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/body/body_torso.png",
+   "id": "body_torso",
+   "z": 20,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    852,
+    316,
+    1250,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1050,
+    "y": 508
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/clothing/arm_R_and_card.png",
+   "id": "arm_R_and_card",
+   "z": 26,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    656,
+    252,
+    977,
+    747
+   ],
+   "pivot_hint": {
+    "x": 816,
+    "y": 350
+   }
+  },
+  {
+   "file": "part_003.png",
+   "source": "layers/clothing/coat_front_flaps.png",
+   "id": "coat_front_flaps",
+   "z": 32,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    704,
+    383,
+    1477,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1090,
+    "y": 562
+   }
+  },
+  {
+   "file": "part_004.png",
+   "source": "layers/hair/hair_back.png",
+   "id": "hair_back",
+   "z": 38,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    954,
+    140,
+    1196,
+    491
+   ],
+   "pivot_hint": {
+    "x": 1074,
+    "y": 210
+   }
+  },
+  {
+   "file": "part_005.png",
+   "source": "layers/face/head_base.png",
+   "id": "head_base",
+   "z": 44,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    686,
+    131,
+    1374,
+    1156
+   ],
+   "pivot_hint": {
+    "x": 1029,
+    "y": 335
+   }
+  },
+  {
+   "file": "part_006.png",
+   "source": "layers/hair/hair_front.png",
+   "id": "hair_front",
+   "z": 58,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    888,
+    132,
+    1195,
+    413
+   ],
+   "pivot_hint": {
+    "x": 1041,
+    "y": 188
+   }
+  }
+ ],
+ "use": "Source inventory. Runtime layer masks and draw order are defined in choreography.py."
+}

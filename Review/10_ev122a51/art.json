@@ -1,0 +1,39 @@
+{
+ "crop": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 2113248,
+  "delta_over_32": 1976,
+  "median": 0.0,
+  "mae": 0.10694722058177744,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "back cascade",
+  "rim stream",
+  "body",
+  "forelock over the collar",
+  "forelock"
+ ],
+ "blink_frame": 123,
+ "lids": [
+  [
+   614,
+   462,
+   368,
+   258
+  ],
+  [
+   1148,
+   460,
+   364,
+   244
+  ]
+ ]
+}

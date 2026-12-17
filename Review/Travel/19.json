@@ -1,0 +1,154 @@
+{
+ "quiet": {
+  "body": {
+   "range": 103.86,
+   "times": [
+    498,
+    186
+   ],
+   "coord": [
+    1020.0,
+    381.0
+   ],
+   "typical": 32.91
+  },
+  "twin ribbons": {
+   "range": 55.6,
+   "times": [
+    42,
+    122
+   ],
+   "coord": [
+    570.0,
+    105.0
+   ],
+   "typical": 29.35
+  },
+  "blue curl": {
+   "range": 77.8,
+   "times": [
+    570,
+    48
+   ],
+   "coord": [
+    558.0,
+    438.0
+   ],
+   "typical": 59.68
+  },
+  "crossing filament": {
+   "range": 8.3,
+   "times": [
+    49,
+    577
+   ],
+   "coord": [
+    495.0,
+    321.0
+   ],
+   "typical": 7.73
+  },
+  "windward fan": {
+   "range": 191.95,
+   "times": [
+    41,
+    117
+   ],
+   "coord": [
+    921.0,
+    258.0
+   ],
+   "typical": 88.1
+  }
+ },
+ "active": {
+  "body": {
+   "range": 103.86,
+   "times": [
+    498,
+    186
+   ],
+   "coord": [
+    1020.0,
+    381.0
+   ],
+   "typical": 32.91
+  },
+  "twin ribbons": {
+   "range": 69.1,
+   "times": [
+    46,
+    126
+   ],
+   "coord": [
+    570.0,
+    105.0
+   ],
+   "typical": 35.77
+  },
+  "blue curl": {
+   "range": 87.26,
+   "times": [
+    574,
+    49
+   ],
+   "coord": [
+    558.0,
+    438.0
+   ],
+   "typical": 68.71
+  },
+  "crossing filament": {
+   "range": 10.79,
+   "times": [
+    52,
+    580
+   ],
+   "coord": [
+    495.0,
+    321.0
+   ],
+   "typical": 10.04
+  },
+  "windward fan": {
+   "range": 191.95,
+   "times": [
+    41,
+    117
+   ],
+   "coord": [
+    921.0,
+    258.0
+   ],
+   "typical": 88.1
+  }
+ },
+ "area": [
+  [
+   0.4578,
+   1.4759,
+   "body"
+  ],
+  [
+   0.6145,
+   1.283,
+   "twin ribbons"
+  ],
+  [
+   0.5545,
+   1.2227,
+   "blue curl"
+  ],
+  [
+   0.8179,
+   1.1518,
+   "crossing filament"
+  ],
+  [
+   0.3351,
+   1.4629,
+   "windward fan"
+  ]
+ ],
+ "arm": 0.037
+}

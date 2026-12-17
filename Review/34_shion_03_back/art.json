@@ -1,0 +1,21 @@
+{
+ "crop": [
+  0.428658203125,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 208826,
+  "delta_over_32": 3220,
+  "median": 0.0,
+  "mae": 1.9932958539645447,
+  "p95": 9.0,
+  "excludes_rock": false
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "body",
+  "over shoulder"
+ ]
+}

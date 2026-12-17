@@ -1,0 +1,64 @@
+{
+  "neutral_mae": [
+    0.0012878418201580644,
+    0.0010879517067223787,
+    0.0011718750465661287,
+    0.0020278929732739925
+  ],
+  "changed_pixels": 21,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.4264,
+        1.8902
+      ],
+      "area_ink": [
+        0.4264,
+        1.8902
+      ],
+      "peak_step": 0.995,
+      "seam": 0.411
+    },
+    {
+      "part": "long upper hook",
+      "area_all": [
+        0.1686,
+        1.6926
+      ],
+      "area_ink": [
+        0.6202,
+        1.4259
+      ],
+      "peak_step": 2.169,
+      "seam": 1.254
+    },
+    {
+      "part": "warm satin",
+      "area_all": [
+        0.5298,
+        1.7228
+      ],
+      "area_ink": [
+        0.8791,
+        1.2323
+      ],
+      "peak_step": 0.376,
+      "seam": 0.028
+    },
+    {
+      "part": "loose left locks",
+      "area_all": [
+        0.6386,
+        1.3251
+      ],
+      "area_ink": [
+        0.7949,
+        1.3251
+      ],
+      "peak_step": 1.027,
+      "seam": 0.613
+    }
+  ],
+  "max_loop_error": 0
+}

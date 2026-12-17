@@ -1,0 +1,169 @@
+{
+ "canvas": [
+  2048,
+  1280
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/body/base_detail_patch.png",
+   "id": "base_detail_patch",
+   "z": 4,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    220,
+    0,
+    2048,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1133,
+    "y": 255
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/char_girl/girl_hair_back.png",
+   "id": "girl_hair_back",
+   "z": 10,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    225,
+    1,
+    2041,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1132,
+    "y": 256
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/char_girl/girl_body_uniform.png",
+   "id": "girl_body_uniform",
+   "z": 20,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    331,
+    409,
+    1956,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1143,
+    "y": 583
+   }
+  },
+  {
+   "file": "part_003.png",
+   "source": "layers/char_girl/girl_head_base.png",
+   "id": "girl_head_base",
+   "z": 32,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    654,
+    0,
+    1420,
+    693
+   ],
+   "pivot_hint": {
+    "x": 1036,
+    "y": 138
+   }
+  },
+  {
+   "file": "part_004.png",
+   "source": "layers/char_girl/girl_hair_sides.png",
+   "id": "girl_hair_sides",
+   "z": 42,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    222,
+    0,
+    1512,
+    1212
+   ],
+   "pivot_hint": {
+    "x": 866,
+    "y": 242
+   }
+  },
+  {
+   "file": "part_005.png",
+   "source": "layers/char_girl/girl_hair_front.png",
+   "id": "girl_hair_front",
+   "z": 48,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    479,
+    0,
+    1512,
+    1008
+   ],
+   "pivot_hint": {
+    "x": 995,
+    "y": 201
+   }
+  },
+  {
+   "file": "part_006.png",
+   "source": "layers/char_boy/boy_head_hair_fg.png",
+   "id": "boy_head_hair_fg",
+   "z": 58,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    671,
+    886,
+    1526,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1098,
+    "y": 964
+   }
+  },
+  {
+   "file": "part_007.png",
+   "source": "layers/char_girl/girl_hands_arms_fg.png",
+   "id": "girl_hands_arms_fg",
+   "z": 68,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    314,
+    805,
+    1957,
+    1280
+   ],
+   "pivot_hint": {
+    "x": 1135,
+    "y": 899
+   }
+  }
+ ],
+ "use": "Source inventory. Runtime layer masks and draw order are defined in choreography.py."
+}

@@ -1,0 +1,38 @@
+{
+ "crop": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 389270,
+  "delta_over_32": 159,
+  "median": 0.0,
+  "mae": 0.06031803118658001,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "body",
+  "high filament",
+  "nape wisps",
+  "loop across collar"
+ ],
+ "blink_frame": 67,
+ "lids": [
+  [
+   476,
+   271,
+   125,
+   103
+  ],
+  [
+   649,
+   267,
+   56,
+   86
+  ]
+ ]
+}

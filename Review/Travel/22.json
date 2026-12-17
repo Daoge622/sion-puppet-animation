@@ -1,0 +1,154 @@
+{
+ "quiet": {
+  "body": {
+   "range": 44.36,
+   "times": [
+    454,
+    331
+   ],
+   "coord": [
+    1020.0,
+    834.0
+   ],
+   "typical": 15.83
+  },
+  "lit filament": {
+   "range": 47.66,
+   "times": [
+    454,
+    339
+   ],
+   "coord": [
+    342.0,
+    1092.0
+   ],
+   "typical": 34.64
+  },
+  "sunlit forelock": {
+   "range": 129.08,
+   "times": [
+    455,
+    341
+   ],
+   "coord": [
+    540.0,
+    1236.0
+   ],
+   "typical": 62.61
+  },
+  "dark trailing hook": {
+   "range": 33.16,
+   "times": [
+    459,
+    358
+   ],
+   "coord": [
+    714.0,
+    1050.0
+   ],
+   "typical": 29.08
+  },
+  "pair of side tips": {
+   "range": 83.26,
+   "times": [
+    454,
+    336
+   ],
+   "coord": [
+    336.0,
+    864.0
+   ],
+   "typical": 35.3
+  }
+ },
+ "active": {
+  "body": {
+   "range": 51.19,
+   "times": [
+    455,
+    332
+   ],
+   "coord": [
+    1020.0,
+    834.0
+   ],
+   "typical": 18.05
+  },
+  "lit filament": {
+   "range": 63.95,
+   "times": [
+    456,
+    341
+   ],
+   "coord": [
+    342.0,
+    1092.0
+   ],
+   "typical": 46.58
+  },
+  "sunlit forelock": {
+   "range": 186.52,
+   "times": [
+    456,
+    343
+   ],
+   "coord": [
+    540.0,
+    1236.0
+   ],
+   "typical": 90.71
+  },
+  "dark trailing hook": {
+   "range": 45.04,
+   "times": [
+    459,
+    359
+   ],
+   "coord": [
+    714.0,
+    1050.0
+   ],
+   "typical": 39.34
+  },
+  "pair of side tips": {
+   "range": 110.1,
+   "times": [
+    456,
+    338
+   ],
+   "coord": [
+    336.0,
+    864.0
+   ],
+   "typical": 45.6
+  }
+ },
+ "area": [
+  [
+   0.7157,
+   1.3194,
+   "body"
+  ],
+  [
+   0.9171,
+   1.0549,
+   "lit filament"
+  ],
+  [
+   0.883,
+   1.123,
+   "sunlit forelock"
+  ],
+  [
+   0.8324,
+   1.2793,
+   "dark trailing hook"
+  ],
+  [
+   0.5972,
+   1.2985,
+   "pair of side tips"
+  ]
+ ],
+ "arm": 0.0
+}

@@ -1,0 +1,40 @@
+{
+ "crop": [
+  0.27927929687499997,
+  0.0015343749999999988,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 1026848,
+  "delta_over_32": 4223,
+  "median": 0.0,
+  "mae": 0.4404984963694724,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "body",
+  "porcelain lock",
+  "rose filament",
+  "ribbon of hair",
+  "left tie",
+  "right tie"
+ ],
+ "blink_frame": 64,
+ "lids": [
+  [
+   1078,
+   526,
+   190,
+   140
+  ],
+  [
+   1362,
+   484,
+   190,
+   134
+  ]
+ ]
+}

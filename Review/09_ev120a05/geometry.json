@@ -1,0 +1,77 @@
+{
+  "neutral_mae": [
+    0.06293869018554688,
+    0.06624527275562286,
+    0.07690353691577911,
+    0.09293250739574432
+  ],
+  "changed_pixels": 1606,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.6592,
+        1.6126
+      ],
+      "area_ink": [
+        0.6592,
+        1.6126
+      ],
+      "peak_step": 1.027,
+      "seam": 0.549
+    },
+    {
+      "part": "forelock over the collar",
+      "area_all": [
+        0.8399,
+        1.1586
+      ],
+      "area_ink": [
+        0.8562,
+        1.0959
+      ],
+      "peak_step": 0.694,
+      "seam": 0.331
+    },
+    {
+      "part": "forelock",
+      "area_all": [
+        0.8193,
+        1.281
+      ],
+      "area_ink": [
+        0.8473,
+        1.2464
+      ],
+      "peak_step": 1.297,
+      "seam": 0.616
+    },
+    {
+      "part": "rim stream",
+      "area_all": [
+        0.8005,
+        1.2209
+      ],
+      "area_ink": [
+        0.9636,
+        1.1112
+      ],
+      "peak_step": 3.412,
+      "seam": 2.283
+    },
+    {
+      "part": "back cascade",
+      "area_all": [
+        0.7722,
+        1.1146
+      ],
+      "area_ink": [
+        0.8074,
+        1.0969
+      ],
+      "peak_step": 2.093,
+      "seam": 1.669
+    }
+  ],
+  "max_loop_error": 0
+}

@@ -1,0 +1,42 @@
+{
+ "crop": [
+  0,
+  0,
+  0.941701171875,
+  1
+ ],
+ "atlas": {
+  "visible": 304451,
+  "delta_over_32": 2089,
+  "median": 0.0,
+  "mae": 0.7460642270841613,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "long undersweep",
+  "body",
+  "red ribbon",
+  "rose streamer",
+  "curl shade",
+  "painted curl",
+  "long sweep",
+  "crown wisp"
+ ],
+ "blink_frame": 54,
+ "lids": [
+  [
+   530,
+   158,
+   77,
+   87
+  ],
+  [
+   628,
+   226,
+   92,
+   84
+  ]
+ ]
+}

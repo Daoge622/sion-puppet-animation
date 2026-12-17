@@ -1,0 +1,96 @@
+{
+ "quiet": {
+  "body": {
+   "range": 35.75,
+   "times": [
+    292,
+    411
+   ],
+   "coord": [
+    84.0,
+    296.0
+   ],
+   "typical": 7.42
+  },
+  "single upper hair": {
+   "range": 66.01,
+   "times": [
+    45,
+    345
+   ],
+   "coord": [
+    196.0,
+    136.0
+   ],
+   "typical": 42.67
+  },
+  "hair above hem": {
+   "range": 88.67,
+   "times": [
+    35,
+    529
+   ],
+   "coord": [
+    28.0,
+    216.0
+   ],
+   "typical": 50.63
+  }
+ },
+ "active": {
+  "body": {
+   "range": 41.14,
+   "times": [
+    294,
+    411
+   ],
+   "coord": [
+    84.0,
+    296.0
+   ],
+   "typical": 8.16
+  },
+  "single upper hair": {
+   "range": 85.41,
+   "times": [
+    47,
+    347
+   ],
+   "coord": [
+    196.0,
+    136.0
+   ],
+   "typical": 54.86
+  },
+  "hair above hem": {
+   "range": 110.09,
+   "times": [
+    36,
+    529
+   ],
+   "coord": [
+    28.0,
+    216.0
+   ],
+   "typical": 61.45
+  }
+ },
+ "area": [
+  [
+   0.7246,
+   1.2477,
+   "body"
+  ],
+  [
+   0.8047,
+   1.1412,
+   "single upper hair"
+  ],
+  [
+   0.7636,
+   1.2845,
+   "hair above hem"
+  ]
+ ],
+ "arm": 0.813
+}

@@ -1,0 +1,136 @@
+{
+  "project": {
+    "name": "ryo_04_bust_puppet_v6",
+    "source_cn_name": "亮立绘4.png",
+    "canvas_width": 1024,
+    "canvas_height": 640,
+    "base_layer_count": 4,
+    "white_bg_mae": 0.57,
+    "white_bg_psnr_db": 30.47
+  },
+  "layers": [
+    {
+      "id": "hair_back",
+      "file": "hair/hair_back.png",
+      "category": "hair",
+      "parent": "head_base",
+      "z_order": 10,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 396,
+        "y_min": 7,
+        "x_max": 715,
+        "y_max": 302
+      },
+      "pivot": {
+        "x": 555,
+        "y": 66
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "body_clothes",
+      "file": "body/body_clothes.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 22,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 374,
+        "y_min": 305,
+        "x_max": 900,
+        "y_max": 639
+      },
+      "pivot": {
+        "x": 637,
+        "y": 371
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "head_base",
+      "file": "face/head_base.png",
+      "category": "face",
+      "parent": "body_clothes",
+      "z_order": 42,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 443,
+        "y_min": 45,
+        "x_max": 724,
+        "y_max": 508
+      },
+      "pivot": {
+        "x": 583,
+        "y": 137
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "hair_front",
+      "file": "hair/hair_front.png",
+      "category": "hair",
+      "parent": "head_base",
+      "z_order": 58,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 396,
+        "y_min": 8,
+        "x_max": 716,
+        "y_max": 302
+      },
+      "pivot": {
+        "x": 556,
+        "y": 66
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "eyes_closed",
+      "file": "expressions/blink/eyes_closed.png",
+      "z_order": 48
+    }
+  ]
+}

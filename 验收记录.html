@@ -1,0 +1,98 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>验收记录 · 风的间隙</title>
+<style>body{margin:0;background:#f3f0eb;color:#232835;font:16px/1.85 "Segoe UI","Microsoft YaHei",sans-serif}main{margin:auto;max-width:1130px;padding:30px 4vw 80px}nav{display:flex;gap:26px;align-items:center;padding-bottom:22px;border-bottom:1px solid #b9b5ae}nav span{color:#916140;font:13px Consolas;letter-spacing:1px;margin-left:auto}h1{font:600 32px/1.5 "STSong","SimSun",serif;margin:1.1em 0}h2{margin:1.5em 0 .7em;font-size:22px}p{margin:.6em 0 .95em}li{margin:.65em 0}pre{background:#252b37;color:#fffdfc;border-radius:6px;padding:18px;overflow:auto;line-height:1.6;font-size:14px}a{color:#85502e;text-underline-offset:4px}.scroll{overflow:auto}table{width:100%;font-size:14px;border-collapse:collapse;line-height:1.6}td,th{text-align:left;padding:10px 12px;border-bottom:1px solid #d9d4cc;vertical-align:top}th{background:#262e3b;color:white;white-space:nowrap}td:first-child,td:nth-child(2),td:nth-child(3){white-space:nowrap}tr:nth-child(even) td{background:#eae6df}td:last-child{min-width:225px} @media(max-width:630px){nav span{display:none}nav{gap:13px}h1{font-size:24px}} </style></head>
+<body><main><nav><a href="index.html">← 动画选集</a><a href="使用说明.html">使用说明</a><a href="验收记录.html">验收记录</a><span>SION　 /　52</span></nav>
+<h1>风的间隙　·　52 组交付检查</h1>
+<h2>36、37 鬓发补修</h2>
+<p><a href="七组修订.html">断点前后对照</a>　<a href="Review/鬓发衔接.jpg">母版放大</a></p>
+<ul>
+<li>左眼旁的发束分叉按完整轮廓绑定，左下的回弯发束在袖后独立摆动。袖后原本没有完整底稿，补齐了摆开时会露出的一小段发色。左侧为上次修手臂之后、此次补发之前的版本。</li>
+<li>每镜 606 帧分别单独渲染前发和袖后发束。前发取 25 个位置，后发取 9 个位置。以 1536×960 下透明度数值至少 18 的像素做连通检查，逐帧确认测点都落在各自的主体上。帧内测点容许两像素的采样误差。详情见两组 Review 目录下的 strand_test.json。另从两支 HD 透明母版逐帧提取透明通道，按透明度大于 16 计算，未检出与人物主体分离的 4 像素及以上碎片。</li>
+</ul>
+<h2>前后两轮涉及的七组</h2>
+<p><a href="七组修订.html">双片对照</a>　<a href="index.html#36">36 微启</a>　<a href="index.html#37">37 浅笑</a>　<a href="index.html#39">39 心口</a>　<a href="index.html#42">42 捧杯</a>　<a href="index.html#49">49 余晖</a>　<a href="index.html#51">51 墨裙</a>　<a href="index.html#52">52 笑意</a></p>
+<p><a href="Review/七组母版抽帧.jpg">七组母版局部抽帧</a> 来自逐镜 4K 透明母版。图中标明镜头编号与帧号，采用三种检查底色。</p>
+<ul>
+<li>上述七组各重新渲染 HD 和 4K 透明母版、透明样片、网格预览。28 个视频共 16,968 帧逐帧解码，14 个无损母版各取 5 帧检验像素摘要。旧版对照样片仅放在 Review/Previous7。其余 45 组保留原影片。</li>
+<li>36、37、39 将独立鬓发和前臂分开并清理袖边。在正常播放幅度下，新增前臂测点间距的最大变化为 1.202 像素，统一换算到画宽 1024。39 手背测点间距不变。部分袖口在发束让开时露出，底色来自分层。</li>
+<li>39 的眼角与鬓发共用小块纹理，统一了初始和眨眼恢复的取样内容。执行 python seekcheck.py 可检查七组的直接跳帧、眨眼恢复和逆序取帧。</li>
+<li>42 用 43 的同位置发色处理彩斑。49 反光烘焙在原图，局部估算发束暗面并保留细线，无法保证与未加光效的底稿完全相同。两处均能从控制文件恢复。</li>
+<li>51 右卷发可见网格抽样点的最大位移范围从 125.59 增至 165.20，按画宽 1024 折算。52 由一张网格改成躯干裙摆和四组独立发束，胸前发卷与袖口分开。两组都有重新检查发丝交叉位置和裙边，极细发丝末梢做过局部收尖。</li>
+<li>在相同画幅下关闭呼吸和表情，计算 606 帧同处最近网格点横纵跨度的合成值。52 左裙褶 (568, 1134) 从 8.69 增到 54.00，右裙褶 (1124, 1105) 从 15.21 增到 81.44，手部 (876, 755) 为 0，单位为 1920×1200 原图像素。数值用于判断摆动范围，不能代表弧线的自然程度。</li>
+</ul>
+<h2>33–52 批次记录</h2>
+<p><a href="Review/新作一览.png">新作一览</a> 取自各镜 4K 透明母版。</p>
+<p>从 <a href="index.html#52">52 笑意</a> 进入选集，点“新作 20”筛选。也可直接查看 <a href="index.html#44">44 回环</a>、<a href="index.html#46">46 暖杯</a>、<a href="index.html#47">47 裙风</a>、<a href="index.html#51">51 墨裙</a> 与 <a href="index.html#52">52 笑意</a>。检查底色只存在于预览界面及检查图中。</p>
+<ul>
+<li>新增 20 张原画、280 张分层，导出 40 个直通透明 MOV 和 40 个透明 WebM。合计 48,480 个视频帧逐帧解码。每组 606 帧，60 FPS，10.10 秒。第 606 帧用于测试回环，未重复写入片尾。</li>
+<li><a href="新作动作复核.csv">新作动作复核</a> 记录 34 组支撑点和每镜的最大网格移动范围。换算到画宽 1024，所有测点的最大间距变化为 1.305 像素。46 握杯、47 小腿和 51 双脚的测点位移均为 0。这是选定位置的几何检查，不能代替对线稿和遮挡的观察。</li>
+<li>逐组查看深浅底母版抽帧、眼部与局部放大图。每组 28 个姿态检查透明缺口、碎片和窄缝，参见 Review 内各组的 leaks.png。标记里也包含透明的指缝、发丝间隙、衣褶外沿和蕾丝。</li>
+<li>新作中性姿态与原图比较，以预乘 RGBA 任一通道差大于 32 计，占可见像素总数的 1.215%。差异包含 42 和 49 的彩斑校正、51 的对白框修补和各组侧发下方的遮挡补色。</li>
+<li>11 个旧包更新了 16 张眼部辅助图。按素材清单比对，原画和基础图层未变。工程已收录更新，前 32 组影片继续采用原绑定。旧版对照表和历史检查仍只覆盖原批次。</li>
+</ul>
+<h2>观察重点与局限</h2>
+<ul>
+<li>近景部分发束和蝴蝶结共用原画线条。34、36、37、39、45 等肩背处使用原有底层并局部延续暗色，风量继续调大可能暴露底色边界。画框截断的细丝仍然在边界内减速。44 的卷发回弯在袖口前方，末梢遮罩按原线条修正。</li>
+<li>35 清除了画面下沿重复的发梢，50 去掉发尖旁随动的袖子像素。40 的右侧发梢活动范围在裙摆上方结束。42 的杯子随人物轻移，46 的桌沿与杯子固定。47 仅驱动悬空的布料，50 原本闭眼。52 眼部补间限于眼周。</li>
+<li>51 的原素材有对白框直接压在裙边、袜子和鞋面。使用另一侧现有纹理配准补全，细看明暗仍有差别。保留完整原图，可在 Studio/51/controls.json 关闭 restore_dialogue。未合成新背景，46 保留桌沿。</li>
+<li>横构图 33–50 的原画只有 1024×640。4K 版本按更高输出尺寸逐帧绘制，原始细节受原图限制。透明 WebM 为有损预览，白色细丝在暗底时请以 MOV 为准。</li>
+</ul>
+<h2>全集验证</h2>
+<p>52 组共 208 个视频，分别包含 42.13 GB 的 HD、157.20 GB 的 4K 与 2.01 GB 的 WebM。见 <a href="文件清单.csv">文件清单</a>。解压源工程后在本机重新渲染，每个母版复核第 0、50、119、460、605 帧，共 520 次 RGBA 摘要比对。各镜四种输出在时间点 606 均回到第 0 帧。实际 4K 影片跨缝帧差与相邻两段帧差均值之比为 0.679 至 1.002。逐帧几何检查未见可见三角形翻转。</p>
+<p>源工程 Sion_Studio_52.zip 共 1102 个文件，SHA-256 为 213de5c8fba3acd5f70c885410ad7eed375da1d16070344ba01e35f272000ba6。本机版本和图形驱动相同是逐像素复现的条件。更换 GPU 或采样库版本可能产生取整差异。</p>
+<h2>逐镜记录</h2>
+<div class="scroll"><table>
+<tr><th>编号</th><th>原素材</th><th>批次</th><th>4K 尺寸</th><th>网格</th><th>跨缝比</th><th>动作与限制</th></tr>
+<tr><td><a href="index.html#33">33　蓝绸</a></td><td>shion_02_uniform</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.946</td><td>发梢沿左肩外侧摆开，蓝蝴蝶结慢半拍回落，眨眼时略带笑意。 肩前发片贴近制服，摆幅小于外侧长发。</td></tr>
+<tr><td><a href="index.html#34">34　背风</a></td><td>shion_03_back</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.944</td><td>头发从肩背前掠过，外层随风抬高，内侧两绺垂发再跟上。 人物背对画面，发尾在右边界和下沿出画。</td></tr>
+<tr><td><a href="index.html#35">35　粉纱</a></td><td>shion_04_side</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.949</td><td>身子轻倾，肩后的银发沿弧线向左舒展，缎带末端微动。 左缘留白窄，最外侧碎发贴近画框。</td></tr>
+<tr><td><a href="index.html#36">36　微启</a></td><td>shion_06_bust</td><td>新作</td><td>3840×2400</td><td>4</td><td>0.955</td><td>眼旁的细发顺着鬓角拂过肩头，下面的回弯发束从袖后掠过。 左袖随身体轻移，发梢越过袖口时能看到下方的衣褶。</td></tr>
+<tr><td><a href="index.html#37">37　浅笑</a></td><td>shion_07_bust</td><td>新作</td><td>3840×2400</td><td>4</td><td>0.949</td><td>鬓角两缕细发与长发一起回落，袖后的发弧稍后跟上。 鬓发与前臂分开，保留与 36 不同的眼神、嘴线和眨眼节拍。</td></tr>
+<tr><td><a href="index.html#38">38　探身</a></td><td>shion_08_bust</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.948</td><td>斜向发束依次掠过左侧，肩膀和上臂随呼吸一起抬起。 近身的鬓发压在衣料上，避开胸口拉扯。</td></tr>
+<tr><td><a href="index.html#39">39　心口</a></td><td>shion_09_bust</td><td>新作</td><td>3840×2400</td><td>3</td><td>0.947</td><td>外侧发梢向两边散开，手背与锁骨一起微升。 手指停在胸前，左袖不再跟随鬓发向外摆。</td></tr>
+<tr><td><a href="index.html#40">40　回眸</a></td><td>shion_10_stand</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.951</td><td>发尾先向外舒展，裙边的褶子随后扬起。 保留袖口的小手，露出的指尖不单独摆动。</td></tr>
+<tr><td><a href="index.html#41">41　轻步</a></td><td>shion_11_stand</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.950</td><td>散发从肩后向右展开，宽松外套的左摆和衬裙先后起落。 衣摆牵连处和右手限制变形。</td></tr>
+<tr><td><a href="index.html#42">42　捧杯</a></td><td>shion_12_cup</td><td>新作</td><td>3840×2400</td><td>3</td><td>0.954</td><td>浅发滑向杯沿后方，杯子和手随呼吸共同起伏。 用 43 同一位置的发色去掉左下彩斑，保留原有线状发亮处。</td></tr>
+<tr><td><a href="index.html#43">43　无言</a></td><td>shion_13_bust</td><td>新作</td><td>3840×2400</td><td>3</td><td>0.955</td><td>垂发在脸侧慢慢分开，后发略晚回落。 保留近景的倾斜视角，头顶留白很小。</td></tr>
+<tr><td><a href="index.html#44">44　回环</a></td><td>shion_15_bow</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.951</td><td>右侧长发先扬起，再沿回弯滑过袖口，左侧头发和发带相继回落。 回弯末梢沿原墨线拆出，右下碎发保留原裁切。</td></tr>
+<tr><td><a href="index.html#45">45　蓝结</a></td><td>shion_16_back</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.949</td><td>蝴蝶结轻颤，肩前的亮色发束掠过深色制服。 柔焦来自原图，背影没有眨眼。</td></tr>
+<tr><td><a href="index.html#46">46　暖杯</a></td><td>shion_18_table</td><td>新作</td><td>3840×2400</td><td>3</td><td>0.942</td><td>轻微呼吸，外侧发丝分开，手肘和杯子始终放在桌上。 保留原画的桌沿和杯子，桌外区域透明。</td></tr>
+<tr><td><a href="index.html#47">47　裙风</a></td><td>shion_19_skirt</td><td>新作</td><td>3840×2400</td><td>1</td><td>0.679</td><td>大裙摆的两边以不同节奏翻起，粉色花边轻轻回落。 原画只有裙摆和小腿，不启用被完全挡住的整片后发。</td></tr>
+<tr><td><a href="index.html#48">48　迎风</a></td><td>shion_20_wind</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.950</td><td>额前的手保持贴合，右侧发梢沿斜线扬起，粉色衣摆稍后跟随。 细发在衣摆后穿过，保留画面最右侧的裁边。</td></tr>
+<tr><td><a href="index.html#49">49　余晖</a></td><td>shion_22_back</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.951</td><td>后发越过肩背，侧面细发向左散开。 右下彩斑已局部校色，保留穿过发梢的细亮线。原画没有无光斑的对应层。</td></tr>
+<tr><td><a href="index.html#50">50　闭目</a></td><td>shion_23_side</td><td>新作</td><td>3840×2400</td><td>2</td><td>0.946</td><td>闭眼迎风，肩前发梢从手臂上方掠过，背后的长发向斜下方展开。 保持原画闭眼的表情，未使用睁眼替换图。</td></tr>
+<tr><td><a href="index.html#51">51　墨裙</a></td><td>shion_25_gothic</td><td>新作</td><td>2160×4530</td><td>3</td><td>0.916</td><td>两侧发卷分别转弯，深色裙边扬起，内褶稍后跟上。 双脚固定。鞋袜和裙边的旧对白框修补仍有轻微色差。</td></tr>
+<tr><td><a href="index.html#52">52　笑意</a></td><td>shion_26_sit</td><td>新作</td><td>3840×2400</td><td>5</td><td>0.930</td><td>四束头发依次转弯，卷梢从袖口掠过，裙褶随风展开再收拢。 手指留在胸前。原画在下沿截断，裙摆主要向两侧摆。</td></tr>
+<tr><td><a href="index.html#01">01　回眸</a></td><td>C003_0003_0015</td><td>保留</td><td>3840×2400</td><td>4</td><td>0.951</td><td>长发分上下两股回落，袖中前臂与手掌连成一体，风留在背后的发梢和下摆。 留意深色发尾与暖色衣褶的交界。</td></tr>
+<tr><td><a href="index.html#02">02　正面</a></td><td>C013_0007_0015</td><td>保留</td><td>3840×2400</td><td>6</td><td>0.979</td><td>肩线、领口和胸前褶线一起呼吸。领结固定，两条松开的带尾分别回落。 画面右下方的发束与斜向细发交错回摆。</td></tr>
+<tr><td><a href="index.html#03">03　迎风</a></td><td>ev007a05</td><td>保留</td><td>2318×3840</td><td>5</td><td>0.966</td><td>小腿固定，风从裙边两侧经过。左侧发梢和右侧长发错开回落。 原图上方保留留白。小腿上的草叶已用同一处上方的纹理补齐。</td></tr>
+<tr><td><a href="index.html#04">04　怀抱</a></td><td>ev055a51</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.998</td><td>闭眼微笑，颈侧头发在肩线外轻扬，手掌仍贴着头发。 原画只给出半身和头顶裁口。</td></tr>
+<tr><td><a href="index.html#05">05　疾行</a></td><td>ev062a02</td><td>保留</td><td>3840×2400</td><td>4</td><td>0.954</td><td>高马尾划出弧线，前襟跟随胸口，风只带动伸展的发丝和外侧裙褶。 前臂和衣摆的运动受原画边界限制。</td></tr>
+<tr><td><a href="index.html#06">06　举手</a></td><td>ev081b02</td><td>保留</td><td>3840×2400</td><td>1</td><td>0.911</td><td>前臂带着手腕和卡片抬起，躯干保持稳定，外套下方缓慢摆动。 手中物件与手指同动，脸部在原图占比较小。</td></tr>
+<tr><td><a href="index.html#07">07　掠影</a></td><td>ev085a02_open</td><td>保留</td><td>3840×2400</td><td>4</td><td>0.952</td><td>后脑发带与侧面的长发接续摆动，胸前领结贴住衣料。 横向线条和局部柔焦已经画在原图内。</td></tr>
+<tr><td><a href="index.html#08">08　相距</a></td><td>ev109b04</td><td>保留</td><td>3840×2400</td><td>4</td><td>0.953</td><td>前景手腕与远处人物各有节拍。交叠的双臂保持贴合，后发与裙边各自展开。 两个轮廓本来就是分开的，手没有相接。</td></tr>
+<tr><td><a href="index.html#09">09　夜色</a></td><td>ev120a05</td><td>保留</td><td>3840×2400</td><td>5</td><td>0.977</td><td>将搭在右肩的浅色发束单独提起。肩线和衣领只随呼吸整体移动。 右侧亮发、肩后长发和领前发束分开摆动。</td></tr>
+<tr><td><a href="index.html#10">10　晨光</a></td><td>ev122a51</td><td>保留</td><td>3840×2400</td><td>5</td><td>0.979</td><td>两次眨眼之间视线轻移，右侧后发与暖色发尾先后经过肩和衣领。 源包缺少闭眼 PNG。由原眼形和睫毛生成闭合过程。</td></tr>
+<tr><td><a href="index.html#11">11　仰望</a></td><td>ev125a01</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.909</td><td>两人呼吸稍微错开，长发从肩后拖出，裙褶在固定的小腿前掠过。 双人占画布较小，建议切到主体视图。</td></tr>
+<tr><td><a href="index.html#12">12　蓝裙</a></td><td>ev128a03</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.961</td><td>双臂和手腕保持原来的角度，蓝发、发带与裙褶依次展开。 右下方裙摆沿着画幅边界收住。</td></tr>
+<tr><td><a href="index.html#13">13　相拥</a></td><td>ev131c01</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.981</td><td>托举的前臂保持贴合，小腿固定。风从悬空的裙边和银色长发之间经过。 下缘保留原有裁口。头发之间的空隙会随风变化。</td></tr>
+<tr><td><a href="index.html#14">14　俯身</a></td><td>ev132a02_open</td><td>保留</td><td>3840×2400</td><td>4</td><td>0.973</td><td>轻微低头后眨眼，手指维持接触，外侧细束与肩后的长发错开。 手指贴在原来的位置，不做大幅抓握。</td></tr>
+<tr><td><a href="index.html#15">15　裙摆</a></td><td>ev142a02</td><td>保留</td><td>2560×3840</td><td>7</td><td>0.947</td><td>小腿保持原位，裙摆环绕膝部展开，外套边缘的缎带和远侧发丝随后回落。 保留高画布与小腿裁口。部分裙边用邻近织物颜色延展。</td></tr>
+<tr><td><a href="index.html#16">16　伸手</a></td><td>ev144a01</td><td>保留</td><td>3840×2400</td><td>5</td><td>0.947</td><td>伸出的手掌随手腕整体转动。两侧卷发和外层衣料向外舒展。 掌心与刘海的前后关系固定，发尾保留原画细线。</td></tr>
+<tr><td><a href="index.html#17">17　捧杯</a></td><td>ev153b03</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.948</td><td>杯子、双手、前臂与肩膀随呼吸整体起伏，两侧发束向外舒展。 杯口与手指保持接触，头顶沿原画裁切。</td></tr>
+<tr><td><a href="index.html#18">18　交叠</a></td><td>ev153d01</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.947</td><td>双手贴在胸前，前臂与肩线同步，左右长发的摆幅和回程不同。 从同名原画提取一小笔嘴线，恢复原有表情。</td></tr>
+<tr><td><a href="index.html#19">19　月下</a></td><td>ev203b01</td><td>保留</td><td>3840×2400</td><td>5</td><td>0.959</td><td>袖内的手臂保持原形。双带和细发越过胸前，背后几束长发与外侧裙褶错开转向。 发梢的高光和深色细线均取自原图。</td></tr>
+<tr><td><a href="index.html#20">20　长风</a></td><td>ev221b02_mugai_a2</td><td>保留</td><td>3840×2400</td><td>8</td><td>0.956</td><td>长发向左扬起，前卷越过胸前，蝴蝶结和左下方松开的袖边分开回落。 推荐用半速观察卷发与衣襟的前后关系。</td></tr>
+<tr><td><a href="index.html#21">21　垂首</a></td><td>ev224a01</td><td>保留</td><td>3840×2400</td><td>8</td><td>0.955</td><td>保留闭眼神情，头部轻垂，细卷发、胸前主束和逆光细丝先后掠过蝴蝶结，左侧发梢稍晚回摆。 右侧亮发沿肩缘滑动，左侧两条背光发丝补齐，前发移开时露出的领口沿原线补绘。</td></tr>
+<tr><td><a href="index.html#22">22　低阳</a></td><td>ev244b06</td><td>保留</td><td>2488×3840</td><td>5</td><td>0.951</td><td>搭在肩上的手和肩膀一同下沉，受光发尖和下方裙边缓慢回落。 面容被遮住。暖色光斑与暗部属于原人物像素。</td></tr>
+<tr><td><a href="index.html#23">23　相握</a></td><td>hands_hold_01</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.995</td><td>拇指压下后，下方手掌稍迟回应。指间保留微小动作，掌面维持形状。 动作集中在指尖、手腕和袖口，幅度有意收小。</td></tr>
+<tr><td><a href="index.html#24">24　拉住</a></td><td>hands_hold_02</td><td>保留</td><td>3840×2400</td><td>1</td><td>0.997</td><td>握点带动两侧手腕，袖口和垂下的手指稍迟回弹。 原图右侧速度线与手袖合在同一画面中。</td></tr>
+<tr><td><a href="index.html#25">25　肩章</a></td><td>ryo_01_back</td><td>保留</td><td>3840×2400</td><td>4</td><td>0.986</td><td>轻微转颈，肩章与衣领跟随肩线，额发与后颈发梢分开回摆。 上边缘的几缕短发在画外相连。</td></tr>
+<tr><td><a href="index.html#26">26　白衫</a></td><td>ryo_02_back</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.993</td><td>白衫与肩背整体起伏，领口和褶线保持原形，鬓发扫过脸侧。 保留头顶、后脑和右肩的原始裁口。</td></tr>
+<tr><td><a href="index.html#27">27　摊手</a></td><td>ryo_03_hand</td><td>保留</td><td>3840×2400</td><td>2</td><td>0.863</td><td>前臂向前送，手掌略微翻起，指尖稍迟舒展，袖口跟随手腕。 源图带有运动模糊，指尖不会像清晰特写一样锐利。</td></tr>
+<tr><td><a href="index.html#28">28　侧望</a></td><td>ryo_04_bust</td><td>保留</td><td>3840×2400</td><td>3</td><td>0.990</td><td>视线轻转后眨眼，头顶的翘发和鬓发错开回落，衬衫随上身整体移动。 原脸处在高亮阴影交界，保留原有对比度。</td></tr>
+<tr><td><a href="index.html#29">29　回身</a></td><td>shion_01_full</td><td>保留</td><td>2560×3840</td><td>7</td><td>0.899</td><td>支撑脚保持稳定，肩臂贴身，发结后方的长发、胸前的发束和裙边依次回摆。 可在网格视图观察发结、手腕、裙边与鞋的相对运动。</td></tr>
+<tr><td><a href="index.html#30">30　指尖</a></td><td>shion_hand_01</td><td>保留</td><td>3840×2400</td><td>6</td><td>1.002</td><td>手掌从腕部抬起，拇指先移开，另外四指以不同幅度舒展再收回。 指缝本身透明，腕部下方沿原画裁切。</td></tr>
+<tr><td><a href="index.html#31">31　并肩</a></td><td>twilight_01_couple</td><td>保留</td><td>3840×2400</td><td>6</td><td>0.940</td><td>两人轻靠，肩部保持接触，细发越过衬衫，坐姿衣摆只在两侧起伏。 依照无背景要求移除原石块，原始石块层仍在工程内。</td></tr>
+<tr><td><a href="index.html#32">32　泪光</a></td><td>twilight_02_side</td><td>保留</td><td>3840×2400</td><td>5</td><td>0.943</td><td>侧脸与下颌维持轮廓，泪光沿脸颊滑落，淡出后再凝起，外侧发尖依次回落。 沿用被刘海遮住的眼睛和原有暖光。</td></tr>
+</table></div>
+</main></body></html>

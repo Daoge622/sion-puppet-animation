@@ -1,0 +1,4 @@
+interface:
+  display_name: "诗音 · 二维木偶动画"
+  short_description: "用新立绘和透明拆层重绑长发、衣物与表情，制作透明循环动画"
+  default_prompt: "请用 $sion-puppet 按诗音工作流处理这组新立绘和拆层素材，实际渲染、检查并交付透明动画。"

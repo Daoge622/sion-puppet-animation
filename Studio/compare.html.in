@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风的间隙 · 动作对照</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--paper:#f5eadf;--ink:#afbac7;--line:#333947;--mint:#99e3cd;--bg:#374354;--accent:#f3c39d}
+body{margin:0;background:#12151b;color:var(--paper);font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+main,header{margin:auto;max-width:1850px;padding:0 clamp(14px,3vw,56px)}
+header,.row,nav,.transport,.tags,figcaption{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{padding-block:15px;border-bottom:1px solid var(--line)}h1{font:600 23px/1.35 SimSun,serif;letter-spacing:.11em;margin:0 8px 0 0}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #646b77}a:hover{color:var(--accent)}
+span,small,p{color:var(--ink)}small{font-size:12px}.spacer{flex:1}nav{margin:16px 0 7px}
+button,select{font:inherit;border:1px solid var(--line);color:inherit;padding:6px 12px;border-radius:7px;background:#1f2530;cursor:pointer}
+button:hover,select:hover{border-color:#97a2b4}button[aria-pressed=true]{color:var(--accent);border-color:#94735d;background:#352c2a}
+#shot{font-size:17px;font-weight:600;padding:5px 12px}#play{background:#e7c1a4;color:#251c19;font-weight:600;min-width:70px}
+#views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure{margin:0}
+figcaption{font-size:13px;padding:6px 1px 9px;justify-content:space-between;color:var(--ink)}
+strong,output{font:16px/1.3 Consolas,monospace;font-variant-numeric:tabular-nums}#a{color:var(--accent)}#b,#current{color:var(--mint)}
+.frame{position:relative;overflow:hidden;border-radius:8px;height:clamp(245px,calc(100svh - 365px),54vw);background:var(--bg)}
+video{position:absolute;display:block;pointer-events:none;max-width:none}
+.transport{padding:14px 0;border-bottom:1px solid var(--line)}input{accent-color:var(--accent);flex:1;min-width:110px;cursor:pointer}
+#note{margin:14px 0 6px;font-size:15px;color:var(--paper)}.tags{margin:17px 0 24px}.tags button{padding:5px 9px;font:14px Consolas,monospace}
+#state{color:#f7ae83}#count{font:13px Consolas,monospace}
+@media(max-width:740px){header{padding-block:10px}header span{display:none}h1{font-size:19px}nav{gap:6px}button,select{padding:5px 9px}
+#views{display:block}.frame{height:clamp(144px,24svh,290px)}figcaption{padding:4px 0}input{flex-basis:100%;order:-1}.transport{gap:7px}#note{font-size:13px}.spacer{display:none}}
+</style></head><body>
+<header><h1>风的间隙</h1><span>动作对照　/　32 镜</span><i class="spacer"></i><a id="home" href="index.html">看片页 ↗</a><a href="动作复核.csv" download>测量表 ↓</a></header>
+<main><nav>
+<select id="shot" aria-label="选择镜头"></select><select id="region" aria-label="检查部位"></select>
+<button id="focus" aria-pressed="true">局部</button><button id="all" aria-pressed="false">原构图</button>
+<i class="spacer"></i><small>底色</small><select id="bg" aria-label="测试底色"><option value="#374354">灰蓝</option><option value="#f0e8dd">米白</option><option value="#0d0f16">深黑</option><option value="grid">方格</option></select>
+</nav>
+<div id="views">
+<figure><figcaption>上版 <strong id="a"></strong></figcaption><div class="frame"><video playsinline muted loop preload="auto"></video></div></figure>
+<figure><figcaption><b id="current">修订版</b><strong id="b"></strong></figcaption><div class="frame"><video playsinline muted loop preload="auto"></video></div></figure>
+</div>
+<div class="transport"><button id="play">播放</button><button id="prev" aria-label="前一帧">−1</button><button id="next" aria-label="后一帧">+1</button>
+<input type="range" id="seek" min="0" max="605" step="1" value="0" aria-label="帧">
+<output id="count">000 / 605</output><select aria-label="速度" id="rate"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select><button id="peak">上版拉伸峰值</button></div>
+<p id="note"></p><div id="state" role="status"></div>
+<small id="info"></small>
+<div class="tags" id="chips"></div>
+</main>
+<script>
+const data=__DATA__, q=id=>document.getElementById(id), pair=[...document.querySelectorAll('video')], lead=pair[1]
+let item, area, focus=true, running=false, f=0, epoch=0, last=0
+const fps=60, duration=10.1
+function layout(){
+ if(!area)return
+ const W=1024,H=W*item.canvas[1]/item.canvas[0], [x,y,w,h]=focus?area.roi:[W/2,H/2,W,H]
+ for(const v of pair){
+ const a=v.parentNode.clientWidth,b=v.parentNode.clientHeight,s=Math.min(a/w,b/h)
+ const offset=(dim,full,at)=>full*s<=dim?(dim-full*s)/2:Math.min(0,Math.max(dim-full*s,dim/2-at*s))
+ Object.assign(v.style,{width:W*s+'px',height:H*s+'px',left:offset(a,W,x)+'px',top:offset(b,H,y)+'px'})
+ }
+}
+function frame(n){f=(n+606)%606;q('seek').value=f;q('count').value=String(f).padStart(3,'0')+' / 605'}
+function stop(){running=false;pair.forEach(v=>v.pause());q('play').textContent='播放'}
+function seek(n){
+ stop();frame(n)
+ for(const v of pair) v.currentTime=(f+.1)/fps
+}
+function start(){
+ const token=epoch;running=true
+ q('play').textContent='暂停'
+ for(const v of pair){v.playbackRate=Number(q('rate').value);v.play().catch(e=>{if(token===epoch&&running&&e.name!=='AbortError'){stop();q('state').textContent='点击播放以启动两侧预览。'}})}
+}
+function tick(now){
+ if(running&&pair.every(v=>v.readyState>=2&&!v.seeking)){
+  frame(Math.min(605,Math.floor(lead.currentTime*fps+.02)))
+  const other=pair[0],diff=(lead.currentTime-other.currentTime+duration*1.5)%duration-duration*.5
+  if(now-last>240){last=now
+   if(Math.abs(diff)>.075) other.currentTime=lead.currentTime
+   other.playbackRate=Number(q('rate').value)*(Math.abs(diff)>.01?1+Math.max(-.12,Math.min(.12,diff*1.4)):1)
+  }
+ }
+ requestAnimationFrame(tick)
+}
+function region(){
+ area=item.regions[+q('region').value]
+ q('a').textContent=area.before.toFixed(2)+' px'
+ q('b').textContent=area.after.toFixed(2)+' px'
+ q('info').textContent='数值为'+area.label+'的 '+area.count+' 个网格点在 606 帧中，相对静止姿势的最大两点间距变化，按画宽 1024 像素折算。整体平移和转动不计入拉伸。播放时两路视频可能相差少数帧，暂停可对齐。'
+ q('peak').textContent='上版峰值 · '+String(area.f).padStart(3,'0')+' F'
+ layout()
+}
+function choose(id){
+ const ticket=++epoch
+ stop();frame(0)
+ item=data.find(d=>d.id===id)||data[1]
+ location.hash=item.id
+ q('home').href='index.html#'+item.id;q('shot').value=item.id
+ q('region').replaceChildren(...item.regions.map((r,i)=>new Option(r.label,i)))
+ q('note').textContent=(item.id==='24'?'本镜按原版保留。':'')+item.motion
+ q('current').textContent=item.id==='24'?'原样保留':'修订版'
+ q('state').textContent='';region()
+ for(let t of q('chips').children)t.setAttribute('aria-pressed',t.textContent===item.id)
+ let ready=0
+ pair.forEach((v,i)=>{
+ v.muted=true
+ v.onloadeddata=()=>{if(ticket===epoch&&++ready===2){layout();if(running) start()}}
+ v.onerror=()=>{if(ticket===epoch){stop();q('state').textContent='预览未加载。请检查两个视频文件是否都已解压，建议用 Edge 或 Chrome 打开。'}}
+ v.src=i?'Films/'+item.tag+'/'+item.tag+'_watch.webm':'Review/Before/'+item.id+'.webm'
+ })
+ running=true;q('play').textContent='暂停'
+}
+for(const d of data){
+ q('shot').add(new Option(d.id+'　'+d.title,d.id))
+ const el=document.createElement('button');el.textContent=d.id;el.title=d.title;el.onclick=()=>choose(d.id);q('chips').append(el)
+}
+q('play').onclick=()=>{if(running)seek(f);else {q('state').textContent='';start()}}
+q('region').onchange=region;q('shot').onchange=e=>choose(e.target.value)
+q('prev').onclick=()=>seek(f-1);q('next').onclick=()=>seek(f+1);q('seek').oninput=e=>seek(+e.target.value)
+q('rate').onchange=()=>pair.forEach(v=>v.playbackRate=+q('rate').value)
+q('peak').onclick=()=>seek(area.f)
+q('bg').onchange=e=>document.documentElement.style.setProperty('--bg',e.target.value==='grid'?'repeating-conic-gradient(#344354 0 25%,#445467 0 50%) 0 0/24px 24px':e.target.value)
+for(const k of ['focus','all'])q(k).onclick=()=>{focus=k==='focus';q('focus').setAttribute('aria-pressed',focus);q('all').setAttribute('aria-pressed',!focus);layout()}
+addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT')return
+ if(e.code==='Space'){e.preventDefault();q('play').click()}
+ if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();seek(f+(e.code==='ArrowLeft'?-1:1))}
+})
+addEventListener('hashchange',()=>{if(item.id!==location.hash.slice(1)) choose(location.hash.slice(1))})
+new ResizeObserver(layout).observe(pair[0].parentNode)
+choose(location.hash.slice(1));requestAnimationFrame(tick)
+</script></body></html>

@@ -1,0 +1,22 @@
+{
+ "crop": [
+  0.028902343750000004,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 1661644,
+  "delta_over_32": 7388,
+  "median": 0.0,
+  "mae": 0.6098965843465869,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": false,
+ "draw_order": [
+  "body",
+  "left tassel",
+  "collar lock"
+ ]
+}

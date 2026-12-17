@@ -1,0 +1,116 @@
+{
+  "neutral_mae": [
+    2.674025058746338,
+    1.842980146408081,
+    1.3855937719345093,
+    2.864253282546997
+  ],
+  "changed_pixels": 60475,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.7078,
+        1.4666
+      ],
+      "area_ink": [
+        0.7078,
+        1.4666
+      ],
+      "peak_step": 1.582,
+      "seam": 0.916
+    },
+    {
+      "part": "sunlit thread",
+      "area_all": [
+        0.8793,
+        1.0936
+      ],
+      "area_ink": [
+        0.8836,
+        1.057
+      ],
+      "peak_step": 2.857,
+      "seam": 1.592
+    },
+    {
+      "part": "fine cheek curl",
+      "area_all": [
+        0.8897,
+        1.0822
+      ],
+      "area_ink": [
+        0.9274,
+        1.0563
+      ],
+      "peak_step": 1.304,
+      "seam": 0.689
+    },
+    {
+      "part": "over the bow",
+      "area_all": [
+        0.7329,
+        1.2064
+      ],
+      "area_ink": [
+        0.8513,
+        1.1642
+      ],
+      "peak_step": 1.551,
+      "seam": 1.046
+    },
+    {
+      "part": "thread of light",
+      "area_all": [
+        0.8429,
+        1.1493
+      ],
+      "area_ink": [
+        0.9424,
+        1.0304
+      ],
+      "peak_step": 1.337,
+      "seam": 0.7
+    },
+    {
+      "part": "copper glint",
+      "area_all": [
+        0.8335,
+        1.1
+      ],
+      "area_ink": [
+        0.9647,
+        1.0451
+      ],
+      "peak_step": 1.5,
+      "seam": 0.747
+    },
+    {
+      "part": "rim wisp",
+      "area_all": [
+        0.765,
+        1.1551
+      ],
+      "area_ink": [
+        0.826,
+        1.1118
+      ],
+      "peak_step": 0.84,
+      "seam": 0.203
+    },
+    {
+      "part": "amber wisp",
+      "area_all": [
+        0.507,
+        2.2626
+      ],
+      "area_ink": [
+        0.7992,
+        1.2032
+      ],
+      "peak_step": 0.766,
+      "seam": 0.359
+    }
+  ],
+  "max_loop_error": 0
+}

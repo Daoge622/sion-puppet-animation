@@ -1,0 +1,217 @@
+{
+  "project": {
+    "name": "ev125a01_puppet_v6",
+    "source_cn_name": "诗音与亮2.png",
+    "canvas_width": 1024,
+    "canvas_height": 640,
+    "base_layer_count": 7,
+    "white_bg_mae": 0.32,
+    "white_bg_psnr_db": 34.71
+  },
+  "layers": [
+    {
+      "id": "boy_body_full",
+      "file": "char_boy/boy_body_full.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 10,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 544,
+        "y_min": 67,
+        "x_max": 623,
+        "y_max": 493
+      },
+      "pivot": {
+        "x": 583,
+        "y": 152
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "boy_head_hair",
+      "file": "char_boy/boy_head_hair.png",
+      "category": "face",
+      "parent": "boy_body_full",
+      "z_order": 16,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 544,
+        "y_min": 6,
+        "x_max": 614,
+        "y_max": 75
+      },
+      "pivot": {
+        "x": 579,
+        "y": 19
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_hair_back",
+      "file": "char_girl/girl_hair_back.png",
+      "category": "hair",
+      "parent": "girl_head_face",
+      "z_order": 24,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 362,
+        "y_min": 91,
+        "x_max": 529,
+        "y_max": 296
+      },
+      "pivot": {
+        "x": 445,
+        "y": 132
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "girl_legs",
+      "file": "char_girl/girl_legs.png",
+      "category": "body",
+      "parent": "root",
+      "z_order": 28,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 377,
+        "y_min": 343,
+        "x_max": 471,
+        "y_max": 483
+      },
+      "pivot": {
+        "x": 424,
+        "y": 371
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_dress",
+      "file": "char_girl/girl_dress.png",
+      "category": "clothing",
+      "parent": "root",
+      "z_order": 34,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 374,
+        "y_min": 75,
+        "x_max": 568,
+        "y_max": 377
+      },
+      "pivot": {
+        "x": 471,
+        "y": 135
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    },
+    {
+      "id": "girl_head_face",
+      "file": "char_girl/girl_head_face.png",
+      "category": "face",
+      "parent": "girl_dress",
+      "z_order": 44,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 362,
+        "y_min": 91,
+        "x_max": 520,
+        "y_max": 296
+      },
+      "pivot": {
+        "x": 441,
+        "y": 132
+      },
+      "suggested_bones": 2,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "none"
+    },
+    {
+      "id": "girl_hair_front",
+      "file": "char_girl/girl_hair_front.png",
+      "category": "hair",
+      "parent": "girl_head_face",
+      "z_order": 56,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "size": {
+        "width": 1024,
+        "height": 640
+      },
+      "content_bbox": {
+        "x_min": 480,
+        "y_min": 92,
+        "x_max": 521,
+        "y_max": 246
+      },
+      "pivot": {
+        "x": 500,
+        "y": 122
+      },
+      "suggested_bones": 6,
+      "mesh_density": "high",
+      "deformation": "flexible_mesh",
+      "physics": "spring_damper"
+    }
+  ],
+  "expressions": []
+}

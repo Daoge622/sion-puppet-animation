@@ -1,0 +1,149 @@
+{
+ "canvas": [
+  1024,
+  640
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/char_boy/boy_body_full.png",
+   "id": "boy_body_full",
+   "z": 10,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    544,
+    67,
+    624,
+    494
+   ],
+   "pivot_hint": {
+    "x": 583,
+    "y": 152
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/char_boy/boy_head_hair.png",
+   "id": "boy_head_hair",
+   "z": 16,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    544,
+    6,
+    615,
+    76
+   ],
+   "pivot_hint": {
+    "x": 579,
+    "y": 19
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/char_girl/girl_hair_back.png",
+   "id": "girl_hair_back",
+   "z": 24,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    362,
+    91,
+    530,
+    297
+   ],
+   "pivot_hint": {
+    "x": 445,
+    "y": 132
+   }
+  },
+  {
+   "file": "part_003.png",
+   "source": "layers/char_girl/girl_legs.png",
+   "id": "girl_legs",
+   "z": 28,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    377,
+    343,
+    472,
+    484
+   ],
+   "pivot_hint": {
+    "x": 424,
+    "y": 371
+   }
+  },
+  {
+   "file": "part_004.png",
+   "source": "layers/char_girl/girl_dress.png",
+   "id": "girl_dress",
+   "z": 34,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    374,
+    75,
+    569,
+    378
+   ],
+   "pivot_hint": {
+    "x": 471,
+    "y": 135
+   }
+  },
+  {
+   "file": "part_005.png",
+   "source": "layers/char_girl/girl_head_face.png",
+   "id": "girl_head_face",
+   "z": 44,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    362,
+    91,
+    521,
+    297
+   ],
+   "pivot_hint": {
+    "x": 441,
+    "y": 132
+   }
+  },
+  {
+   "file": "part_006.png",
+   "source": "layers/char_girl/girl_hair_front.png",
+   "id": "girl_hair_front",
+   "z": 56,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    480,
+    92,
+    522,
+    247
+   ],
+   "pivot_hint": {
+    "x": 500,
+    "y": 122
+   }
+  }
+ ],
+ "use": "Source inventory. Runtime layer masks and draw order are defined in choreography.py."
+}

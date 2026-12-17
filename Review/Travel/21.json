@@ -1,0 +1,229 @@
+{
+ "quiet": {
+  "body": {
+   "range": 71.25,
+   "times": [
+    45,
+    540
+   ],
+   "coord": [
+    177.0,
+    639.0
+   ],
+   "typical": 12.87
+  },
+  "sunlit thread": {
+   "range": 117.43,
+   "times": [
+    42,
+    535
+   ],
+   "coord": [
+    159.0,
+    639.0
+   ],
+   "typical": 82.79
+  },
+  "fine cheek curl": {
+   "range": 50.67,
+   "times": [
+    54,
+    565
+   ],
+   "coord": [
+    579.0,
+    639.0
+   ],
+   "typical": 33.13
+  },
+  "over the bow": {
+   "range": 65.74,
+   "times": [
+    47,
+    554
+   ],
+   "coord": [
+    597.0,
+    639.0
+   ],
+   "typical": 28.44
+  },
+  "thread of light": {
+   "range": 47.76,
+   "times": [
+    48,
+    542
+   ],
+   "coord": [
+    636.0,
+    582.0
+   ],
+   "typical": 34.12
+  },
+  "rim wisp": {
+   "range": 35.83,
+   "times": [
+    472,
+    585
+   ],
+   "coord": [
+    21.0,
+    567.0
+   ],
+   "typical": 26.27
+  },
+  "amber wisp": {
+   "range": 32.72,
+   "times": [
+    49,
+    563
+   ],
+   "coord": [
+    27.0,
+    561.0
+   ],
+   "typical": 31.73
+  }
+ },
+ "active": {
+  "body": {
+   "range": 71.38,
+   "times": [
+    45,
+    540
+   ],
+   "coord": [
+    210.0,
+    639.0
+   ],
+   "typical": 14.2
+  },
+  "sunlit thread": {
+   "range": 129.11,
+   "times": [
+    42,
+    534
+   ],
+   "coord": [
+    159.0,
+    639.0
+   ],
+   "typical": 89.77
+  },
+  "fine cheek curl": {
+   "range": 61.01,
+   "times": [
+    54,
+    565
+   ],
+   "coord": [
+    579.0,
+    639.0
+   ],
+   "typical": 39.96
+  },
+  "over the bow": {
+   "range": 74.06,
+   "times": [
+    48,
+    557
+   ],
+   "coord": [
+    597.0,
+    639.0
+   ],
+   "typical": 31.78
+  },
+  "thread of light": {
+   "range": 60.28,
+   "times": [
+    48,
+    542
+   ],
+   "coord": [
+    636.0,
+    582.0
+   ],
+   "typical": 43.06
+  },
+  "copper glint": {
+   "range": 67.4,
+   "times": [
+    56,
+    557
+   ],
+   "coord": [
+    1173.0,
+    747.0
+   ],
+   "typical": 49.36
+  },
+  "rim wisp": {
+   "range": 38.88,
+   "times": [
+    474,
+    589
+   ],
+   "coord": [
+    21.0,
+    567.0
+   ],
+   "typical": 28.64
+  },
+  "amber wisp": {
+   "range": 32.25,
+   "times": [
+    50,
+    567
+   ],
+   "coord": [
+    33.0,
+    552.0
+   ],
+   "typical": 30.97
+  }
+ },
+ "area": [
+  [
+   0.7078,
+   1.4666,
+   "body"
+  ],
+  [
+   0.8836,
+   1.057,
+   "sunlit thread"
+  ],
+  [
+   0.9274,
+   1.0563,
+   "fine cheek curl"
+  ],
+  [
+   0.8513,
+   1.1642,
+   "over the bow"
+  ],
+  [
+   0.9424,
+   1.0304,
+   "thread of light"
+  ],
+  [
+   0.9647,
+   1.0451,
+   "copper glint"
+  ],
+  [
+   0.826,
+   1.1118,
+   "rim wisp"
+  ],
+  [
+   0.7992,
+   1.2032,
+   "amber wisp"
+  ]
+ ],
+ "arm": 1.009
+}

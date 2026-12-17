@@ -1,0 +1,30 @@
+{
+ "wind": 1.0,
+ "cloth": 1.0,
+ "life": 1.0,
+ "blinks": [],
+ "partner": [],
+ "looks": [],
+ "accent": {
+  "head": 1.5,
+  "turn": 1.5,
+  "breath": 1,
+  "parts": {
+   "body": [
+    1.4,
+    1,
+    1
+   ],
+   "loose fringe": [
+    1.55,
+    1,
+    3
+   ],
+   "temple on cheek": [
+    1.55,
+    1,
+    3
+   ]
+  }
+ }
+}

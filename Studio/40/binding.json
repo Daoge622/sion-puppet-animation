@@ -1,0 +1,332 @@
+{
+ "canvas": [
+  1024,
+  640
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/hair/hair_back_main.png",
+   "id": "hair_back_main",
+   "z": 10,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    277,
+    135,
+    647,
+    550
+   ],
+   "pivot_hint": {
+    "x": 461,
+    "y": 217
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/hair/hair_back_strands.png",
+   "id": "hair_back_strands",
+   "z": 14,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    276,
+    325,
+    646,
+    532
+   ],
+   "pivot_hint": {
+    "x": 460,
+    "y": 366
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/body/body_and_inner_dress.png",
+   "id": "body_and_inner_dress",
+   "z": 20,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    336,
+    262,
+    632,
+    640
+   ],
+   "pivot_hint": {
+    "x": 483,
+    "y": 337
+   }
+  },
+  {
+   "file": "part_003.png",
+   "source": "layers/clothing/cloth_skirt_flow.png",
+   "id": "cloth_skirt_flow",
+   "z": 24,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    336,
+    479,
+    632,
+    640
+   ],
+   "pivot_hint": {
+    "x": 483,
+    "y": 511
+   }
+  },
+  {
+   "file": "part_004.png",
+   "source": "layers/clothing/cloth_cardigan_sleeves.png",
+   "id": "cloth_cardigan_sleeves",
+   "z": 28,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    373,
+    283,
+    625,
+    603
+   ],
+   "pivot_hint": {
+    "x": 498,
+    "y": 346
+   }
+  },
+  {
+   "file": "part_005.png",
+   "source": "layers/clothing/cloth_ribbons_bow.png",
+   "id": "cloth_ribbons_bow",
+   "z": 34,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    489,
+    323,
+    549,
+    434
+   ],
+   "pivot_hint": {
+    "x": 518,
+    "y": 345
+   }
+  },
+  {
+   "file": "part_006.png",
+   "source": "layers/face/head_base.png",
+   "id": "head_base",
+   "z": 42,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    436,
+    145,
+    549,
+    288
+   ],
+   "pivot_hint": {
+    "x": 492,
+    "y": 173
+   }
+  },
+  {
+   "file": "part_007.png",
+   "source": "layers/eyes/char_eye_R_white.png",
+   "id": "char_eye_R_white",
+   "z": 45,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    456,
+    217,
+    487,
+    243
+   ],
+   "pivot_hint": {
+    "x": 471,
+    "y": 222
+   }
+  },
+  {
+   "file": "part_008.png",
+   "source": "layers/eyes/char_eye_L_white.png",
+   "id": "char_eye_L_white",
+   "z": 45,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    510,
+    230,
+    534,
+    253
+   ],
+   "pivot_hint": {
+    "x": 521,
+    "y": 234
+   }
+  },
+  {
+   "file": "part_009.png",
+   "source": "layers/eyes/char_eye_R_iris.png",
+   "id": "char_eye_R_iris",
+   "z": 46,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    458,
+    218,
+    484,
+    243
+   ],
+   "pivot_hint": {
+    "x": 470,
+    "y": 222
+   }
+  },
+  {
+   "file": "part_010.png",
+   "source": "layers/eyes/char_eye_L_iris.png",
+   "id": "char_eye_L_iris",
+   "z": 46,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    510,
+    230,
+    532,
+    253
+   ],
+   "pivot_hint": {
+    "x": 520,
+    "y": 234
+   }
+  },
+  {
+   "file": "part_011.png",
+   "source": "layers/eyes/char_eye_R_lids.png",
+   "id": "char_eye_R_lids",
+   "z": 47,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    455,
+    217,
+    488,
+    244
+   ],
+   "pivot_hint": {
+    "x": 471,
+    "y": 222
+   }
+  },
+  {
+   "file": "part_012.png",
+   "source": "layers/eyes/char_eye_L_lids.png",
+   "id": "char_eye_L_lids",
+   "z": 47,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    510,
+    229,
+    536,
+    254
+   ],
+   "pivot_hint": {
+    "x": 522,
+    "y": 233
+   }
+  },
+  {
+   "file": "part_013.png",
+   "source": "layers/hair/hair_side_R.png",
+   "id": "hair_side_R",
+   "z": 56,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    430,
+    143,
+    496,
+    422
+   ],
+   "pivot_hint": {
+    "x": 462,
+    "y": 198
+   }
+  },
+  {
+   "file": "part_014.png",
+   "source": "layers/hair/hair_side_L.png",
+   "id": "hair_side_L",
+   "z": 58,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    528,
+    159,
+    599,
+    432
+   ],
+   "pivot_hint": {
+    "x": 563,
+    "y": 213
+   }
+  },
+  {
+   "file": "part_015.png",
+   "source": "layers/hair/hair_front_bangs.png",
+   "id": "hair_front_bangs",
+   "z": 64,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    419,
+    135,
+    572,
+    251
+   ],
+   "pivot_hint": {
+    "x": 495,
+    "y": 158
+   }
+  }
+ ],
+ "expressions": [
+  "expressions/blink/eyes_half.png",
+  "expressions/blink/eyes_closed.png"
+ ]
+}

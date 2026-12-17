@@ -1,0 +1,96 @@
+{
+ "quiet": {
+  "body": {
+   "range": 37.42,
+   "times": [
+    320,
+    40
+   ],
+   "coord": [
+    944.0,
+    384.0
+   ],
+   "typical": 6.78
+  },
+  "forelock over the collar": {
+   "range": 10.65,
+   "times": [
+    551,
+    48
+   ],
+   "coord": [
+    676.0,
+    636.0
+   ],
+   "typical": 6.87
+  },
+  "forelock": {
+   "range": 40.68,
+   "times": [
+    23,
+    112
+   ],
+   "coord": [
+    60.0,
+    636.0
+   ],
+   "typical": 30.94
+  }
+ },
+ "active": {
+  "body": {
+   "range": 55.89,
+   "times": [
+    321,
+    40
+   ],
+   "coord": [
+    944.0,
+    384.0
+   ],
+   "typical": 10.11
+  },
+  "forelock over the collar": {
+   "range": 22.29,
+   "times": [
+    555,
+    48
+   ],
+   "coord": [
+    676.0,
+    636.0
+   ],
+   "typical": 14.04
+  },
+  "forelock": {
+   "range": 59.84,
+   "times": [
+    23,
+    112
+   ],
+   "coord": [
+    60.0,
+    636.0
+   ],
+   "typical": 44.27
+  }
+ },
+ "area": [
+  [
+   0.5524,
+   1.5817,
+   "body"
+  ],
+  [
+   0.9115,
+   1.0719,
+   "forelock over the collar"
+  ],
+  [
+   0.8585,
+   1.2095,
+   "forelock"
+  ]
+ ],
+ "arm": 0.879
+}

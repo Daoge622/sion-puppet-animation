@@ -1,0 +1,90 @@
+{
+  "neutral_mae": [
+    17.225330352783203,
+    12.3679780960083,
+    9.911750793457031,
+    39.75267791748047
+  ],
+  "changed_pixels": 103032,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.5427,
+        1.4176
+      ],
+      "area_ink": [
+        0.5642,
+        1.4176
+      ],
+      "peak_step": 0.205,
+      "seam": 0.018
+    },
+    {
+      "part": "fine backlit strands",
+      "area_all": [
+        0.7761,
+        1.3776
+      ],
+      "area_ink": [
+        0.7933,
+        1.3461
+      ],
+      "peak_step": 0.681,
+      "seam": 0.419
+    },
+    {
+      "part": "shoulder and nape",
+      "area_all": [
+        0.7942,
+        1.2105
+      ],
+      "area_ink": [
+        0.8034,
+        1.2105
+      ],
+      "peak_step": 0.083,
+      "seam": 0.044
+    },
+    {
+      "part": "temple loop",
+      "area_all": [
+        0.7724,
+        1.2505
+      ],
+      "area_ink": [
+        0.8357,
+        1.2149
+      ],
+      "peak_step": 0.828,
+      "seam": 0.478
+    },
+    {
+      "part": "arched back lock",
+      "area_all": [
+        0.5606,
+        1.3169
+      ],
+      "area_ink": [
+        0.6646,
+        1.25
+      ],
+      "peak_step": 1.171,
+      "seam": 0.717
+    },
+    {
+      "part": "silvery outer tip",
+      "area_all": [
+        0.3692,
+        1.5017
+      ],
+      "area_ink": [
+        0.8744,
+        1.2192
+      ],
+      "peak_step": 1.06,
+      "seam": 0.515
+    }
+  ],
+  "max_loop_error": 0
+}

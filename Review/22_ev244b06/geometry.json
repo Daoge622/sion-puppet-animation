@@ -1,0 +1,77 @@
+{
+  "neutral_mae": [
+    0.25218290090560913,
+    0.3152301609516144,
+    0.35093986988067627,
+    0.03412224352359772
+  ],
+  "changed_pixels": 4015,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        0.7157,
+        1.3194
+      ],
+      "area_ink": [
+        0.7157,
+        1.3194
+      ],
+      "peak_step": 0.566,
+      "seam": 0.313
+    },
+    {
+      "part": "lit filament",
+      "area_all": [
+        0.8866,
+        1.1662
+      ],
+      "area_ink": [
+        0.9171,
+        1.0549
+      ],
+      "peak_step": 0.622,
+      "seam": 0.413
+    },
+    {
+      "part": "sunlit forelock",
+      "area_all": [
+        0.875,
+        1.1302
+      ],
+      "area_ink": [
+        0.883,
+        1.123
+      ],
+      "peak_step": 1.851,
+      "seam": 1.203
+    },
+    {
+      "part": "dark trailing hook",
+      "area_all": [
+        0.7801,
+        1.371
+      ],
+      "area_ink": [
+        0.8324,
+        1.2793
+      ],
+      "peak_step": 0.411,
+      "seam": 0.312
+    },
+    {
+      "part": "pair of side tips",
+      "area_all": [
+        0.4595,
+        1.51
+      ],
+      "area_ink": [
+        0.5972,
+        1.2985
+      ],
+      "peak_step": 1.136,
+      "seam": 0.639
+    }
+  ],
+  "max_loop_error": 0
+}

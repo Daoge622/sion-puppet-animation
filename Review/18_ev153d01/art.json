@@ -1,0 +1,37 @@
+{
+ "crop": [
+  0.14190234375,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 1066509,
+  "delta_over_32": 5270,
+  "median": 0.0,
+  "mae": 0.5664180986752104,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "right fan",
+  "left fan",
+  "body"
+ ],
+ "blink_frame": 102,
+ "lids": [
+  [
+   888,
+   334,
+   168,
+   140
+  ],
+  [
+   1148,
+   266,
+   166,
+   140
+  ]
+ ]
+}

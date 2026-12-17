@@ -1,0 +1,73 @@
+{
+  "rest_premul_rgba_mae": [
+    0.04198760986328125,
+    0.0424530029296875,
+    0.03980865478515625,
+    0.024420166015625
+  ],
+  "loop_0_720_max": 0,
+  "Afterglow_4K.mp4": {
+    "codec_name": "h264",
+    "width": 3840,
+    "height": 2400,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720",
+    "step_mean_718_719_0_1": [
+      0.3699554443359375,
+      0.482855224609375,
+      0.40274658203125
+    ],
+    "median_step": 0.30369415283203127
+  },
+  "Afterglow_FHD.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720",
+    "step_mean_718_719_0_1": [
+      0.337103271484375,
+      0.5812042236328125,
+      0.3781402587890625
+    ],
+    "median_step": 0.2929107666015625
+  },
+  "Afterglow_RGBA.mov": {
+    "codec_name": "qtrle",
+    "width": 1920,
+    "height": 1200,
+    "pix_fmt": "argb",
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720",
+    "transparent_fraction_range": [
+      0.508526611328125,
+      0.528814697265625
+    ],
+    "step_mean_718_719_0_1": [
+      0.5386474609375,
+      0.5421142578125,
+      0.5445541381835938
+    ],
+    "median_step": 0.38896026611328127
+  },
+  "Rig_check.mp4": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1200,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "60/1",
+    "duration": "12.000000",
+    "nb_frames": "720",
+    "step_mean_718_719_0_1": [
+      0.4850189208984375,
+      0.7273651123046875,
+      0.5374710083007812
+    ],
+    "median_step": 0.36719207763671874
+  }
+}

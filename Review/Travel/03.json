@@ -1,0 +1,154 @@
+{
+ "quiet": {
+  "body": {
+   "range": 88.64,
+   "times": [
+    187,
+    498
+   ],
+   "coord": [
+    752.0,
+    1396.0
+   ],
+   "typical": 32.32
+  },
+  "scalloped jacket": {
+   "range": 72.36,
+   "times": [
+    405,
+    501
+   ],
+   "coord": [
+    600.0,
+    1324.0
+   ],
+   "typical": 46.39
+  },
+  "bow": {
+   "range": 28.31,
+   "times": [
+    124,
+    17
+   ],
+   "coord": [
+    424.0,
+    1216.0
+   ],
+   "typical": 17.85
+  },
+  "silver lock": {
+   "range": 57.76,
+   "times": [
+    42,
+    534
+   ],
+   "coord": [
+    400.0,
+    1200.0
+   ],
+   "typical": 28.07
+  },
+  "starlit ends": {
+   "range": 138.11,
+   "times": [
+    555,
+    48
+   ],
+   "coord": [
+    680.0,
+    1320.0
+   ],
+   "typical": 78.73
+  }
+ },
+ "active": {
+  "body": {
+   "range": 88.64,
+   "times": [
+    187,
+    498
+   ],
+   "coord": [
+    752.0,
+    1396.0
+   ],
+   "typical": 32.32
+  },
+  "scalloped jacket": {
+   "range": 72.36,
+   "times": [
+    405,
+    501
+   ],
+   "coord": [
+    600.0,
+    1324.0
+   ],
+   "typical": 46.39
+  },
+  "bow": {
+   "range": 34.53,
+   "times": [
+    128,
+    21
+   ],
+   "coord": [
+    424.0,
+    1216.0
+   ],
+   "typical": 21.62
+  },
+  "silver lock": {
+   "range": 81.65,
+   "times": [
+    43,
+    534
+   ],
+   "coord": [
+    400.0,
+    1200.0
+   ],
+   "typical": 39.34
+  },
+  "starlit ends": {
+   "range": 170.77,
+   "times": [
+    557,
+    48
+   ],
+   "coord": [
+    680.0,
+    1320.0
+   ],
+   "typical": 97.83
+  }
+ },
+ "area": [
+  [
+   0.4295,
+   1.8897,
+   "body"
+  ],
+  [
+   0.3858,
+   1.5923,
+   "scalloped jacket"
+  ],
+  [
+   0.882,
+   1.0816,
+   "bow"
+  ],
+  [
+   0.8192,
+   1.2985,
+   "silver lock"
+  ],
+  [
+   0.4837,
+   2.0133,
+   "starlit ends"
+  ]
+ ],
+ "arm": 1.162
+}

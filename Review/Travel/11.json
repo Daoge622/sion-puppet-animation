@@ -1,0 +1,96 @@
+{
+ "quiet": {
+  "body": {
+   "range": 35.07,
+   "times": [
+    500,
+    186
+   ],
+   "coord": [
+    392.0,
+    348.0
+   ],
+   "typical": 8.01
+  },
+  "left tips": {
+   "range": 61.67,
+   "times": [
+    47,
+    546
+   ],
+   "coord": [
+    368.0,
+    284.0
+   ],
+   "typical": 37.32
+  },
+  "legs behind pleats": {
+   "range": 0.0,
+   "times": [
+    0,
+    0
+   ],
+   "coord": [
+    428.0,
+    342.0
+   ],
+   "typical": 0.0
+  }
+ },
+ "active": {
+  "body": {
+   "range": 40.98,
+   "times": [
+    500,
+    186
+   ],
+   "coord": [
+    392.0,
+    348.0
+   ],
+   "typical": 8.94
+  },
+  "left tips": {
+   "range": 75.7,
+   "times": [
+    47,
+    545
+   ],
+   "coord": [
+    368.0,
+    284.0
+   ],
+   "typical": 46.17
+  },
+  "legs behind pleats": {
+   "range": 0.0,
+   "times": [
+    0,
+    0
+   ],
+   "coord": [
+    428.0,
+    342.0
+   ],
+   "typical": 0.0
+  }
+ },
+ "area": [
+  [
+   0.6537,
+   1.3549,
+   "body"
+  ],
+  [
+   0.4697,
+   1.4829,
+   "left tips"
+  ],
+  [
+   1.0,
+   1.0,
+   "legs behind pleats"
+  ]
+ ],
+ "arm": 0.115
+}

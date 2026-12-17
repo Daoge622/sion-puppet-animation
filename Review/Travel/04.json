@@ -1,0 +1,96 @@
+{
+ "quiet": {
+  "body": {
+   "range": 69.8,
+   "times": [
+    468,
+    370
+   ],
+   "coord": [
+    1000.0,
+    316.0
+   ],
+   "typical": 6.37
+  },
+  "left tassel": {
+   "range": 125.99,
+   "times": [
+    447,
+    327
+   ],
+   "coord": [
+    116.0,
+    536.0
+   ],
+   "typical": 64.56
+  },
+  "collar lock": {
+   "range": 31.55,
+   "times": [
+    20,
+    523
+   ],
+   "coord": [
+    704.0,
+    500.0
+   ],
+   "typical": 16.96
+  }
+ },
+ "active": {
+  "body": {
+   "range": 79.32,
+   "times": [
+    58,
+    371
+   ],
+   "coord": [
+    1000.0,
+    316.0
+   ],
+   "typical": 9.09
+  },
+  "left tassel": {
+   "range": 190.11,
+   "times": [
+    448,
+    328
+   ],
+   "coord": [
+    116.0,
+    536.0
+   ],
+   "typical": 98.09
+  },
+  "collar lock": {
+   "range": 57.41,
+   "times": [
+    20,
+    521
+   ],
+   "coord": [
+    704.0,
+    500.0
+   ],
+   "typical": 29.0
+  }
+ },
+ "area": [
+  [
+   0.3704,
+   1.8238,
+   "body"
+  ],
+  [
+   0.5777,
+   2.1141,
+   "left tassel"
+  ],
+  [
+   0.8872,
+   1.1235,
+   "collar lock"
+  ]
+ ],
+ "arm": 0.007
+}

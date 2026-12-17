@@ -1,0 +1,109 @@
+{
+ "canvas": [
+  1024,
+  640
+ ],
+ "layers": [
+  {
+   "file": "part_000.png",
+   "source": "layers/body/base_detail_patch.png",
+   "id": "base_detail_patch",
+   "z": 4,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    910,
+    194,
+    1002,
+    301
+   ],
+   "pivot_hint": {
+    "x": 955,
+    "y": 216
+   }
+  },
+  {
+   "file": "part_001.png",
+   "source": "layers/hair/hair_back_main.png",
+   "id": "hair_back_main",
+   "z": 12,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    506,
+    0,
+    1024,
+    359
+   ],
+   "pivot_hint": {
+    "x": 764,
+    "y": 71
+   }
+  },
+  {
+   "file": "part_002.png",
+   "source": "layers/hair/hair_back_strands.png",
+   "id": "hair_back_strands",
+   "z": 18,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    506,
+    0,
+    1024,
+    360
+   ],
+   "pivot_hint": {
+    "x": 764,
+    "y": 71
+   }
+  },
+  {
+   "file": "part_003.png",
+   "source": "layers/body/body_and_clothes.png",
+   "id": "body_and_clothes",
+   "z": 26,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    266,
+    0,
+    1024,
+    640
+   ],
+   "pivot_hint": {
+    "x": 644,
+    "y": 127
+   }
+  },
+  {
+   "file": "part_004.png",
+   "source": "layers/clothing/cloth_skirt_or_coat.png",
+   "id": "cloth_skirt_or_coat",
+   "z": 34,
+   "offset": [
+    0,
+    0
+   ],
+   "bbox_local": [
+    269,
+    293,
+    1023,
+    640
+   ],
+   "pivot_hint": {
+    "x": 645,
+    "y": 362
+   }
+  }
+ ],
+ "use": "Source inventory. Runtime layer masks and draw order are defined in choreography.py."
+}

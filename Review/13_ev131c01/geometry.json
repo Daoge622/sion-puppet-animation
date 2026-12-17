@@ -1,0 +1,51 @@
+{
+  "neutral_mae": [
+    0.02707519568502903,
+    0.02982635423541069,
+    0.03383026272058487,
+    0.0482940673828125
+  ],
+  "changed_pixels": 311,
+  "meshes": [
+    {
+      "part": "body",
+      "area_all": [
+        -0.1697,
+        1.753
+      ],
+      "area_ink": [
+        0.7246,
+        1.2477
+      ],
+      "peak_step": 0.321,
+      "seam": 0.066
+    },
+    {
+      "part": "single upper hair",
+      "area_all": [
+        0.7891,
+        1.2489
+      ],
+      "area_ink": [
+        0.8047,
+        1.1412
+      ],
+      "peak_step": 0.811,
+      "seam": 0.558
+    },
+    {
+      "part": "hair above hem",
+      "area_all": [
+        0.4846,
+        1.4729
+      ],
+      "area_ink": [
+        0.7636,
+        1.2845
+      ],
+      "peak_step": 1.088,
+      "seam": 0.635
+    }
+  ],
+  "max_loop_error": 0
+}

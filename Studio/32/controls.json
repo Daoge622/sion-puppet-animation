@@ -1,0 +1,41 @@
+{
+ "wind": 1,
+ "cloth": 1,
+ "life": 1,
+ "blinks": [],
+ "looks": [],
+ "partner": [],
+ "tear": 1,
+ "accent": {
+  "head": 1.39,
+  "turn": 1.39,
+  "breath": 1,
+  "parts": {
+   "body": [
+    1.12,
+    1,
+    1
+   ],
+   "outside golden point": [
+    1.42,
+    1,
+    2
+   ],
+   "split point": [
+    1.39,
+    1,
+    2
+   ],
+   "wide third sweep": [
+    1.39,
+    1,
+    2
+   ],
+   "amber interior point": [
+    1.4,
+    1,
+    3
+   ]
+  }
+ }
+}

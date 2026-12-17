@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风的间隙 · 动作对照</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--paper:#f5eadf;--ink:#afbac7;--line:#333947;--mint:#99e3cd;--bg:#374354;--accent:#f3c39d}
+body{margin:0;background:#12151b;color:var(--paper);font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+main,header{margin:auto;max-width:1850px;padding:0 clamp(14px,3vw,56px)}
+header,.row,nav,.transport,.tags,figcaption{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{padding-block:15px;border-bottom:1px solid var(--line)}h1{font:600 23px/1.35 SimSun,serif;letter-spacing:.11em;margin:0 8px 0 0}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #646b77}a:hover{color:var(--accent)}
+span,small,p{color:var(--ink)}small{font-size:12px}.spacer{flex:1}nav{margin:16px 0 7px}
+button,select{font:inherit;border:1px solid var(--line);color:inherit;padding:6px 12px;border-radius:7px;background:#1f2530;cursor:pointer}
+button:hover,select:hover{border-color:#97a2b4}button[aria-pressed=true]{color:var(--accent);border-color:#94735d;background:#352c2a}
+#shot{font-size:17px;font-weight:600;padding:5px 12px}#play{background:#e7c1a4;color:#251c19;font-weight:600;min-width:70px}
+#views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure{margin:0}
+figcaption{font-size:13px;padding:6px 1px 9px;justify-content:space-between;color:var(--ink)}
+strong,output{font:16px/1.3 Consolas,monospace;font-variant-numeric:tabular-nums}#a{color:var(--accent)}#b,#current{color:var(--mint)}
+.frame{position:relative;overflow:hidden;border-radius:8px;height:clamp(245px,calc(100svh - 365px),54vw);background:var(--bg)}
+video{position:absolute;display:block;pointer-events:none;max-width:none}
+.transport{padding:14px 0;border-bottom:1px solid var(--line)}input{accent-color:var(--accent);flex:1;min-width:110px;cursor:pointer}
+#note{margin:14px 0 6px;font-size:15px;color:var(--paper)}.tags{margin:17px 0 24px}.tags button{padding:5px 9px;font:14px Consolas,monospace}
+#state{color:#f7ae83}#count{font:13px Consolas,monospace}
+@media(max-width:740px){header{padding-block:10px}header span{display:none}h1{font-size:19px}nav{gap:6px}button,select{padding:5px 9px}
+#views{display:block}.frame{height:clamp(144px,24svh,290px)}figcaption{padding:4px 0}input{flex-basis:100%;order:-1}.transport{gap:7px}#note{font-size:13px}.spacer{display:none}}
+</style></head><body>
+<header><h1>风的间隙</h1><span>动作对照　/　32 镜</span><i class="spacer"></i><a id="home" href="index.html">看片页 ↗</a><a href="动作复核.csv" download>测量表 ↓</a></header>
+<main><nav>
+<select id="shot" aria-label="选择镜头"></select><select id="region" aria-label="检查部位"></select>
+<button id="focus" aria-pressed="true">局部</button><button id="all" aria-pressed="false">原构图</button>
+<i class="spacer"></i><small>底色</small><select id="bg" aria-label="测试底色"><option value="#374354">灰蓝</option><option value="#f0e8dd">米白</option><option value="#0d0f16">深黑</option><option value="grid">方格</option></select>
+</nav>
+<div id="views">
+<figure><figcaption>上版 <strong id="a"></strong></figcaption><div class="frame"><video playsinline muted loop preload="auto"></video></div></figure>
+<figure><figcaption><b id="current">修订版</b><strong id="b"></strong></figcaption><div class="frame"><video playsinline muted loop preload="auto"></video></div></figure>
+</div>
+<div class="transport"><button id="play">播放</button><button id="prev" aria-label="前一帧">−1</button><button id="next" aria-label="后一帧">+1</button>
+<input type="range" id="seek" min="0" max="605" step="1" value="0" aria-label="帧">
+<output id="count">000 / 605</output><select aria-label="速度" id="rate"><option value="1">1×</option><option value=".5">0.5×</option><option value=".25">0.25×</option></select><button id="peak">上版拉伸峰值</button></div>
+<p id="note"></p><div id="state" role="status"></div>
+<small id="info"></small>
+<div class="tags" id="chips"></div>
+</main>
+<script>
+const data=[{"id": "01", "title": "回眸", "tag": "01_C003_0003_0015", "motion": "长发分上下两股回落，袖中前臂与手掌连成一体，风留在背后的发梢和下摆。", "canvas": [1024, 640], "regions": [{"label": "肩臂", "roi": [346.0, 402.0, 353, 245.0], "before": 3.096, "after": 0.0, "f": 481, "now": 601, "count": 5}, {"label": "手", "roi": [158.0, 566.0, 353, 216], "before": 1.39, "after": 0.001, "f": 417, "now": 98, "count": 3}]}, {"id": "02", "title": "正面", "tag": "02_C013_0007_0015", "motion": "肩线、领口和胸前褶线一起呼吸。领结固定，两条松开的带尾分别回落。", "canvas": [2048, 1280], "regions": [{"label": "肩胸", "roi": [699.0, 519.0, 502.0, 247.0], "before": 16.868, "after": 0.688, "f": 39, "now": 383, "count": 9}]}, {"id": "03", "title": "迎风", "tag": "03_ev007a05", "motion": "小腿固定，风从裙边两侧经过。左侧发梢和右侧长发错开回落。", "canvas": [1024, 1696], "regions": [{"label": "肩胸", "roi": [492.0, 1142.0, 360.0, 229.0], "before": 4.088, "after": 1.162, "f": 78, "now": 127, "count": 5}, {"label": "小腿", "roi": [558.0, 1598.0, 353, 237.0], "before": 0.307, "after": 0.0, "f": 501, "now": 0, "count": 4}]}, {"id": "04", "title": "怀抱", "tag": "04_ev055a51", "motion": "闭眼微笑，颈侧头发在肩线外轻扬，手掌仍贴着头发。", "canvas": [2048, 1280], "regions": [{"label": "肩颈", "roi": [666.0, 462.0, 660.0, 285.0], "before": 8.155, "after": 0.007, "f": 498, "now": 143, "count": 5}, {"label": "手掌", "roi": [478.0, 512.0, 356.0, 216], "before": 0.566, "after": 0.0, "f": 142, "now": 168, "count": 4}]}, {"id": "05", "title": "疾行", "tag": "05_ev062a02", "motion": "高马尾划出弧线，前襟跟随胸口，风只带动伸展的发丝和外侧裙褶。", "canvas": [2048, 1280], "regions": [{"label": "衣襟与胸口", "roi": [412.5, 331.5, 385.0, 298.0], "before": 14.157, "after": 0.735, "f": 506, "now": 429, "count": 7}, {"label": "手腕", "roi": [765.0, 399.0, 364.0, 235.0], "before": 4.513, "after": 0.185, "f": 94, "now": 101, "count": 4}]}, {"id": "06", "title": "举手", "tag": "06_ev081b02", "motion": "前臂带着手腕和卡片抬起，躯干保持稳定，外套下方缓慢摆动。", "canvas": [2048, 1280], "regions": [{"label": "肩胸", "roi": [565.0, 294.0, 390.0, 257.0], "before": 2.57, "after": 0.028, "f": 97, "now": 348, "count": 6}, {"label": "手与卡片", "roi": [359.0, 174.0, 353, 217.0], "before": 0.434, "after": 0.0, "f": 132, "now": 205, "count": 5}]}, {"id": "07", "title": "掠影", "tag": "07_ev085a02_open", "motion": "后脑发带与侧面的长发接续摆动，胸前领结贴住衣料。", "canvas": [1024, 640], "regions": [{"label": "肩胸", "roi": [510.0, 556.0, 500.0, 249.0], "before": 27.269, "after": 1.0, "f": 246, "now": 64, "count": 6}]}, {"id": "08", "title": "相距", "tag": "08_ev109b04", "motion": "前景手腕与远处人物各有节拍。交叠的双臂保持贴合，后发与裙边各自展开。", "canvas": [1024, 640], "regions": [{"label": "女主上身", "roi": [764.0, 276.0, 353, 225.0], "before": 9.574, "after": 0.222, "f": 302, "now": 349, "count": 6}, {"label": "前景手掌", "roi": [488.0, 438.0, 353, 237.0], "before": 0.343, "after": 0.343, "f": 240, "now": 240, "count": 5}]}, {"id": "09", "title": "夜色", "tag": "09_ev120a05", "motion": "将搭在右肩的浅色发束单独提起。肩线和衣领只随呼吸整体移动。", "canvas": [2048, 1280], "regions": [{"label": "肩胸", "roi": [614.0, 518.0, 788.0, 309.0], "before": 27.024, "after": 0.837, "f": 57, "now": 9, "count": 8}]}, {"id": "10", "title": "晨光", "tag": "10_ev122a51", "motion": "两次眨眼之间视线轻移，肩侧的暖色发尾在衣领前回摆。", "canvas": [2048, 1280], "regions": [{"label": "肩胸", "roi": [614.0, 518.0, 788.0, 309.0], "before": 29.394, "after": 0.88, "f": 46, "now": 405, "count": 8}]}, {"id": "11", "title": "仰望", "tag": "11_ev125a01", "motion": "两人呼吸稍微错开，长发从肩后拖出，裙褶在固定的小腿前掠过。", "canvas": [1024, 640], "regions": [{"label": "男主肩臂", "roi": [587.0, 183.0, 353, 291.0], "before": 1.805, "after": 0.115, "f": 502, "now": 224, "count": 5}, {"label": "女主小腿", "roi": [426.0, 414.0, 353, 217.0], "before": 2.081, "after": 0.0, "f": 32, "now": 0, "count": 4}]}, {"id": "12", "title": "蓝裙", "tag": "12_ev128a03", "motion": "双臂和手腕保持原来的角度，蓝发、发带与裙褶依次展开。", "canvas": [2048, 1280], "regions": [{"label": "手臂与上身", "roi": [406.5, 300.0, 409.0, 253.0], "before": 3.979, "after": 0.004, "f": 510, "now": 351, "count": 7}]}, {"id": "13", "title": "相拥", "tag": "13_ev131c01", "motion": "托举的前臂保持贴合，小腿固定。风从悬空的裙边和银色长发之间经过。", "canvas": [1024, 640], "regions": [{"label": "女主小腿", "roi": [64.0, 574.0, 353, 216], "before": 15.527, "after": 0.0, "f": 501, "now": 0, "count": 6}, {"label": "托举前臂", "roi": [448.0, 386.0, 424.0, 221.0], "before": 3.559, "after": 0.813, "f": 98, "now": 469, "count": 4}]}, {"id": "14", "title": "俯身", "tag": "14_ev132a02_open", "motion": "轻微低头后眨眼，手指维持接触，独立发束滑过肩头。", "canvas": [2048, 1280], "regions": [{"label": "肩胸", "roi": [622.0, 510.0, 732.0, 325.0], "before": 14.386, "after": 0.99, "f": 466, "now": 113, "count": 8}, {"label": "手", "roi": [96.0, 588.0, 353, 216], "before": 4.422, "after": 0.464, "f": 427, "now": 113, "count": 4}]}, {"id": "15", "title": "裙摆", "tag": "15_ev142a02", "motion": "小腿保持原位，裙摆环绕膝部展开，外套边缘的缎带和远侧发丝随后回落。", "canvas": [1993, 2990], "regions": [{"label": "肩胸", "roi": [494.7877571500251, 984.9513296537882, 353, 216], "before": 4.668, "after": 0.516, "f": 500, "now": 127, "count": 5}, {"label": "小腿", "roi": [557.9849473156046, 1424.2488710486703, 353, 299.13948820873054], "before": 0.606, "after": 0.0, "f": 501, "now": 0, "count": 4}]}, {"id": "16", "title": "伸手", "tag": "16_ev144a01", "motion": "伸出的手掌随手腕整体转动。两侧卷发和外层衣料向外舒展。", "canvas": [1024, 640], "regions": [{"label": "手掌", "roi": [352.0, 130.0, 353, 269.0], "before": 5.246, "after": 0.067, "f": 102, "now": 101, "count": 6}, {"label": "肩胸", "roi": [440.0, 382.0, 416.0, 285.0], "before": 3.004, "after": 0.067, "f": 509, "now": 105, "count": 6}]}, {"id": "17", "title": "捧杯", "tag": "17_ev153b03", "motion": "杯子、双手、前臂与肩膀随呼吸整体起伏，两侧发束向外舒展。", "canvas": [2048, 1280], "regions": [{"label": "肩臂", "roi": [552.0, 453.0, 538.0, 307.0], "before": 21.809, "after": 0.282, "f": 500, "now": 32, "count": 7}, {"label": "手与杯", "roi": [556.5, 408.0, 355.0, 277.0], "before": 3.617, "after": 0.0, "f": 345, "now": 0, "count": 5}]}, {"id": "18", "title": "交叠", "tag": "18_ev153d01", "motion": "双手贴在胸前，前臂与肩线同步，左右长发的摆幅和回程不同。", "canvas": [2048, 1280], "regions": [{"label": "肩臂", "roi": [546.0, 453.0, 556.0, 313.0], "before": 22.592, "after": 0.342, "f": 489, "now": 428, "count": 7}, {"label": "手掌", "roi": [544.5, 402.0, 353, 265.0], "before": 4.01, "after": 0.0, "f": 218, "now": 0, "count": 4}]}, {"id": "19", "title": "月下", "tag": "19_ev203b01", "motion": "袖内的手臂保持原形。双带和细发越过胸前，背后几束长发与外侧裙褶错开转向。", "canvas": [2048, 1280], "regions": [{"label": "肩臂与胸口", "roi": [415.5, 369.0, 445.0, 265.0], "before": 17.504, "after": 0.001, "f": 497, "now": 86, "count": 7}, {"label": "袖中小臂", "roi": [447.0, 556.5, 353, 232.0], "before": 0.757, "after": 0.037, "f": 96, "now": 402, "count": 3}]}, {"id": "20", "title": "长风", "tag": "20_ev221b02_mugai_a2", "motion": "长发向左扬起，前卷越过胸前，蝴蝶结和左下方松开的袖边分开回落。", "canvas": [1024, 640], "regions": [{"label": "肩胸", "roi": [464.0, 434.0, 480.0, 285.0], "before": 10.486, "after": 0.661, "f": 509, "now": 546, "count": 7}]}, {"id": "21", "title": "垂首", "tag": "21_ev224a01", "motion": "保留闭眼神情，头部轻垂，细卷发、胸前主束和逆光细丝先后掠过蝴蝶结，左侧发梢稍晚回摆。", "canvas": [2048, 1280], "regions": [{"label": "颈肩", "roi": [658.5, 540.0, 697.0, 271.0], "before": 15.604, "after": 1.009, "f": 111, "now": 346, "count": 8}]}, {"id": "22", "title": "低阳", "tag": "22_ev244b06", "motion": "搭在肩上的手和肩膀一同下沉，受光发尖和下方裙边缓慢回落。", "canvas": [1024, 1581], "regions": [{"label": "肩上手掌", "roi": [459.0, 537.0, 353, 259.0], "before": 5.182, "after": 0.0, "f": 253, "now": 0, "count": 5}, {"label": "上身", "roi": [459.0, 714.0, 382.0, 349.0], "before": 12.397, "after": 0.0, "f": 268, "now": 0, "count": 5}]}, {"id": "23", "title": "相握", "tag": "23_hands_hold_01", "motion": "拇指压下后，下方手掌稍迟回应。指间保留微小动作，掌面维持形状。", "canvas": [1024, 640], "regions": [{"label": "上方手掌", "roi": [512.0, 282.0, 472.0, 293.0], "before": 3.617, "after": 1.268, "f": 238, "now": 297, "count": 6}]}, {"id": "24", "title": "拉住", "tag": "24_hands_hold_02", "motion": "握点带动两侧手腕，袖口和垂下的手指稍迟回弹。", "canvas": [1024, 640], "regions": [{"label": "握点", "roi": [516.0, 225.0, 376.0, 271.0], "before": 8.353, "after": 8.353, "f": 163, "now": 163, "count": 5}]}, {"id": "25", "title": "肩章", "tag": "25_ryo_01_back", "motion": "轻微转颈，肩章与衣领跟随肩线，额发与后颈发梢分开回摆。", "canvas": [1024, 640], "regions": [{"label": "肩线", "roi": [612.0, 464.0, 720.0, 361.0], "before": 11.076, "after": 0.878, "f": 241, "now": 54, "count": 8}]}, {"id": "26", "title": "白衫", "tag": "26_ryo_02_back", "motion": "白衫与肩背整体起伏，领口和褶线保持原形，鬓发扫过脸侧。", "canvas": [1024, 640], "regions": [{"label": "肩线", "roi": [748.0, 456.0, 552.0, 385.0], "before": 9.281, "after": 1.034, "f": 138, "now": 26, "count": 8}]}, {"id": "27", "title": "摊手", "tag": "27_ryo_03_hand", "motion": "前臂向前送，手掌略微翻起，指尖稍迟舒展，袖口跟随手腕。", "canvas": [1024, 640], "regions": [{"label": "伸出手", "roi": [490.0, 482.0, 353, 216], "before": 2.167, "after": 0.863, "f": 160, "now": 162, "count": 5}]}, {"id": "28", "title": "侧望", "tag": "28_ryo_04_bust", "motion": "视线轻转后眨眼，头顶的翘发和鬓发错开回落，衬衫随上身整体移动。", "canvas": [1024, 640], "regions": [{"label": "肩胸", "roi": [628.0, 506.0, 616.0, 293.0], "before": 5.61, "after": 0.804, "f": 506, "now": 395, "count": 8}]}, {"id": "29", "title": "回身", "tag": "29_shion_01_full", "motion": "支撑脚保持稳定，肩臂贴身，发结后方的长发、胸前的发束和裙边依次回摆。", "canvas": [1024, 1536], "regions": [{"label": "肩臂", "roi": [448.0, 468.0, 353, 241.0], "before": 5.255, "after": 0.0, "f": 204, "now": 591, "count": 5}, {"label": "支撑脚", "roi": [478.0, 1320.0, 353, 216], "before": 0.0, "after": 0.0, "f": 0, "now": 0, "count": 3}]}, {"id": "30", "title": "指尖", "tag": "30_shion_hand_01", "motion": "手掌从腕部抬起，拇指先移开，另外四指以不同幅度舒展再收回。", "canvas": [1024, 640], "regions": [{"label": "掌心", "roi": [496.0, 408.0, 353, 273.0], "before": 4.497, "after": 0.152, "f": 199, "now": 122, "count": 6}]}, {"id": "31", "title": "并肩", "tag": "31_twilight_01_couple", "motion": "两人轻靠，肩部保持接触，细发越过衬衫，坐姿衣摆只在两侧起伏。", "canvas": [1024, 640], "regions": [{"label": "男主背部", "roi": [610.0, 318.0, 353, 285.0], "before": 2.153, "after": 0.289, "f": 292, "now": 292, "count": 6}, {"label": "女主肩臂", "roi": [406.0, 368.0, 353, 216], "before": 3.685, "after": 0.002, "f": 292, "now": 261, "count": 4}]}, {"id": "32", "title": "泪光", "tag": "32_twilight_02_side", "motion": "侧脸与下颌维持轮廓，泪光沿脸颊滑落，淡出后再凝起，外侧发尖依次回落。", "canvas": [1024, 640], "regions": [{"label": "侧脸", "roi": [592.0, 356.0, 353, 281.0], "before": 3.101, "after": 0.469, "f": 457, "now": 243, "count": 5}]}], q=id=>document.getElementById(id), pair=[...document.querySelectorAll('video')], lead=pair[1]
+let item, area, focus=true, running=false, f=0, epoch=0, last=0
+const fps=60, duration=10.1
+function layout(){
+ if(!area)return
+ const W=1024,H=W*item.canvas[1]/item.canvas[0], [x,y,w,h]=focus?area.roi:[W/2,H/2,W,H]
+ for(const v of pair){
+ const a=v.parentNode.clientWidth,b=v.parentNode.clientHeight,s=Math.min(a/w,b/h)
+ const offset=(dim,full,at)=>full*s<=dim?(dim-full*s)/2:Math.min(0,Math.max(dim-full*s,dim/2-at*s))
+ Object.assign(v.style,{width:W*s+'px',height:H*s+'px',left:offset(a,W,x)+'px',top:offset(b,H,y)+'px'})
+ }
+}
+function frame(n){f=(n+606)%606;q('seek').value=f;q('count').value=String(f).padStart(3,'0')+' / 605'}
+function stop(){running=false;pair.forEach(v=>v.pause());q('play').textContent='播放'}
+function seek(n){
+ stop();frame(n)
+ for(const v of pair) v.currentTime=(f+.1)/fps
+}
+function start(){
+ const token=epoch;running=true
+ q('play').textContent='暂停'
+ for(const v of pair){v.playbackRate=Number(q('rate').value);v.play().catch(e=>{if(token===epoch&&running&&e.name!=='AbortError'){stop();q('state').textContent='点击播放以启动两侧预览。'}})}
+}
+function tick(now){
+ if(running&&pair.every(v=>v.readyState>=2&&!v.seeking)){
+  frame(Math.min(605,Math.floor(lead.currentTime*fps+.02)))
+  const other=pair[0],diff=(lead.currentTime-other.currentTime+duration*1.5)%duration-duration*.5
+  if(now-last>240){last=now
+   if(Math.abs(diff)>.075) other.currentTime=lead.currentTime
+   other.playbackRate=Number(q('rate').value)*(Math.abs(diff)>.01?1+Math.max(-.12,Math.min(.12,diff*1.4)):1)
+  }
+ }
+ requestAnimationFrame(tick)
+}
+function region(){
+ area=item.regions[+q('region').value]
+ q('a').textContent=area.before.toFixed(2)+' px'
+ q('b').textContent=area.after.toFixed(2)+' px'
+ q('info').textContent='数值为'+area.label+'的 '+area.count+' 个网格点在 606 帧中，相对静止姿势的最大两点间距变化，按画宽 1024 像素折算。整体平移和转动不计入拉伸。播放时两路视频可能相差少数帧，暂停可对齐。'
+ q('peak').textContent='上版峰值 · '+String(area.f).padStart(3,'0')+' F'
+ layout()
+}
+function choose(id){
+ const ticket=++epoch
+ stop();frame(0)
+ item=data.find(d=>d.id===id)||data[1]
+ location.hash=item.id
+ q('home').href='index.html#'+item.id;q('shot').value=item.id
+ q('region').replaceChildren(...item.regions.map((r,i)=>new Option(r.label,i)))
+ q('note').textContent=(item.id==='24'?'本镜按原版保留。':'')+item.motion
+ q('current').textContent=item.id==='24'?'原样保留':'修订版'
+ q('state').textContent='';region()
+ for(let t of q('chips').children)t.setAttribute('aria-pressed',t.textContent===item.id)
+ let ready=0
+ pair.forEach((v,i)=>{
+ v.muted=true
+ v.onloadeddata=()=>{if(ticket===epoch&&++ready===2){layout();if(running) start()}}
+ v.onerror=()=>{if(ticket===epoch){stop();q('state').textContent='预览未加载。请检查两个视频文件是否都已解压，建议用 Edge 或 Chrome 打开。'}}
+ v.src=i?'Films/'+item.tag+'/'+item.tag+'_watch.webm':'Review/Before/'+item.id+'.webm'
+ })
+ running=true;q('play').textContent='暂停'
+}
+for(const d of data){
+ q('shot').add(new Option(d.id+'　'+d.title,d.id))
+ const el=document.createElement('button');el.textContent=d.id;el.title=d.title;el.onclick=()=>choose(d.id);q('chips').append(el)
+}
+q('play').onclick=()=>{if(running)seek(f);else {q('state').textContent='';start()}}
+q('region').onchange=region;q('shot').onchange=e=>choose(e.target.value)
+q('prev').onclick=()=>seek(f-1);q('next').onclick=()=>seek(f+1);q('seek').oninput=e=>seek(+e.target.value)
+q('rate').onchange=()=>pair.forEach(v=>v.playbackRate=+q('rate').value)
+q('peak').onclick=()=>seek(area.f)
+q('bg').onchange=e=>document.documentElement.style.setProperty('--bg',e.target.value==='grid'?'repeating-conic-gradient(#344354 0 25%,#445467 0 50%) 0 0/24px 24px':e.target.value)
+for(const k of ['focus','all'])q(k).onclick=()=>{focus=k==='focus';q('focus').setAttribute('aria-pressed',focus);q('all').setAttribute('aria-pressed',!focus);layout()}
+addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT')return
+ if(e.code==='Space'){e.preventDefault();q('play').click()}
+ if(['ArrowLeft','ArrowRight'].includes(e.code)){e.preventDefault();seek(f+(e.code==='ArrowLeft'?-1:1))}
+})
+addEventListener('hashchange',()=>{if(item.id!==location.hash.slice(1)) choose(location.hash.slice(1))})
+new ResizeObserver(layout).observe(pair[0].parentNode)
+choose(location.hash.slice(1));requestAnimationFrame(tick)
+</script></body></html>

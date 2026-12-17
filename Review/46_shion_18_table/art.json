@@ -1,0 +1,37 @@
+{
+ "crop": [
+  0,
+  0,
+  1,
+  1
+ ],
+ "atlas": {
+  "visible": 286369,
+  "delta_over_32": 429,
+  "median": 0.0,
+  "mae": 0.1216612133296551,
+  "p95": 0.0,
+  "excludes_rock": false
+ },
+ "eye_animation": true,
+ "draw_order": [
+  "trailing",
+  "lead",
+  "body"
+ ],
+ "blink_frame": 151,
+ "lids": [
+  [
+   438,
+   159,
+   94,
+   80
+  ],
+  [
+   569,
+   126,
+   93,
+   81
+  ]
+ ]
+}
