@@ -1,4 +1,19 @@
-# 风的间隙 · 诗音二维木偶动画
+# 风的间隙 · 《eden*》诗音同人作品与素材集
+
+在 [52 组动态立绘](catalog/README.md) 里看发梢随风摆动，也可以翻看 [静态画册](Eden/README.md) 或听听诗音说“早上好”。
+
+| 想找什么 | 从这里开始 |
+|---|---|
+| 动态立绘 | [52 组透明动画与网格预览](https://github.com/Daoge622/sion-puppet-animation/releases/tag/films-v1) · [拆层与工程](https://github.com/Daoge622/sion-puppet-animation/releases/tag/workshop-v1) |
+| 2,393 张静态图 | [按包看图与下载](Eden/README.md#静态图像) · [表情差分示例](Eden/Events-03/README.md) · [场景](Eden/Scenery/README.md) |
+| 52 张透明立绘 | [查看缩略图](Eden/Portraits/README.md) · [下载 PNG 合集](https://github.com/Daoge622/sion-puppet-animation/releases/download/eden-gallery-v1/Eden-Portraits.zip) |
+| 5,053 条日语原声 | [按角色选包](Eden/README.md#日语原声) · [诗音分章目录](Eden/Voice/Voice-sio.md) · [下载诗音语音](https://github.com/Daoge622/sion-puppet-animation/releases/download/eden-gallery-v1/Eden-Voice-sio.zip) |
+
+**[离线浏览器](https://github.com/Daoge622/sion-puppet-animation/releases/download/eden-gallery-v1/Eden-Album.zip)** 和 [素材包](https://github.com/Daoge622/sion-puppet-animation/releases/tag/eden-gallery-v1) 解压到同一目录，打开 `Eden/index.html`。试试搜索 `诗音 C005`，播放 `sio-C005-0003.ogg`。只下载源码 ZIP 不包含这些录音。
+
+**非商业同人交流学习，借用请署名，严禁商用。** 美术版权归 minori。新增素材已筛除成人剧情，含主线剧透。详见[收录与使用说明](Eden/README.md#收录范围)。
+
+## 诗音二维木偶动画
 
 52 组透明循环动画与可编辑工程，包括原画、拆层、逐镜绑定、曲线、渲染器和制作记录。每镜 **10.10 秒 · 60 fps · 606 帧**，固定机位，无附加背景和声音。以长发、眼睑与裙褶为主，动作从发根、关节、手背和袖口等支撑位置出发。
 
@@ -45,4 +60,8 @@ python editor.py 20
 
 ### 素材与使用范围
 
-这是制作项目的公开存档。原作《eden*》及相关角色、美术等权利归原权利人所有。公开展示不代表取得素材的再授权，使用、改编或再发布前请自行确认权利。未另行声明的代码与资料保留其原有权利。
+本项目为同人二次创作与素材整理，允许非商业公开分享、交流和学习。**借用请署名，严禁商用。**
+
+建议署名为「原作《eden*》及美术版权归 minori，同人制作与整理 Daoge622」，并附[项目链接](https://github.com/Daoge622/sion-puppet-animation)。
+
+原声等权利归各自权利人。以上说明适用于发布者有权许可的部分，不代表原权利方作出额外授权。如有侵权，请通过 [Issues](https://github.com/Daoge622/sion-puppet-animation/issues) 联系，核实后删除。
